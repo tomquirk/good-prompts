@@ -62,6 +62,27 @@
       <category>algorithms</category>
     </item>
     <item>
+      <title>Audit your MCP servers for long-running tasks and unconfirmed destructive actions</title>
+      <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#mcp-tasks-elicitation-audit</link>
+      <guid isPermaLink="false">urn:prompt-collection:mcp-tasks-elicitation-audit</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You want to know which connected MCP servers or your own MCP code still run irreversible actions without asking, or block on long-running tools instead of returning tasks.&lt;/p&gt;&lt;pre&gt;Read the MCP tasks and elicitation sections of this doc: https://code.claude.com/docs/en/mcp
+
+Then check the MCP servers I&amp;#x27;m connected to, and any MCP server code in this repo (say so if there isn&amp;#x27;t any). Find three kinds of problems:
+1. Tools that run for minutes (builds, test runs, exports, research): for my own code, tell me how to make them return a task; for other people&amp;#x27;s servers, tell me whether they support tasks.
+2. Tools that fill in missing parameters on their own, or do something irreversible without confirming: they should ask me first through an elicitation. If an Elicitation hook I&amp;#x27;ve set up would confirm these for me automatically, flag that too.
+3. Anything in my setup that keeps tasks from working: go through the conditions the doc lists one by one, including version, environment variables, third-party providers, subagents and claude -p.
+
+For each problem, name the tool or setting, what happens now, and the smallest change.
+
+Show me your recommendations first. Don&amp;#x27;t change anything yet.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/Voxyz_ai/status/2125302499548750250"&gt;@Voxyz_ai&lt;/a&gt; (verified)&lt;/p&gt;&lt;p&gt;Anthropic MCP update post: &lt;a href="https://claude.com/blog/skills-over-mcp-tasks-and-more"&gt;https://claude.com/blog/skills-over-mcp-tasks-and-more&lt;/a&gt; (unverified)&lt;/p&gt;</description>
+      <category>Agent workflows and retrospectives</category>
+      <category>mcp</category>
+      <category>claude-code</category>
+      <category>audit</category>
+      <category>safety</category>
+    </item>
+    <item>
       <title>Audit your app's buttons for icons, chevrons and ellipses</title>
       <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#audit-app-buttons</link>
       <guid isPermaLink="false">urn:prompt-collection:audit-app-buttons</guid>

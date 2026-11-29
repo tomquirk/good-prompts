@@ -1002,6 +1002,29 @@ Back up every file before touching it. Apply nothing until I approve.
 
 Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2103469567964254587) (verified)
 
+<a id="mcp-tasks-elicitation-audit"></a>
+
+### Audit your MCP servers for long-running tasks and unconfirmed destructive actions
+
+You want to know which connected MCP servers or your own MCP code still run irreversible actions without asking, or block on long-running tools instead of returning tasks.
+
+```text
+Read the MCP tasks and elicitation sections of this doc: https://code.claude.com/docs/en/mcp
+
+Then check the MCP servers I'm connected to, and any MCP server code in this repo (say so if there isn't any). Find three kinds of problems:
+1. Tools that run for minutes (builds, test runs, exports, research): for my own code, tell me how to make them return a task; for other people's servers, tell me whether they support tasks.
+2. Tools that fill in missing parameters on their own, or do something irreversible without confirming: they should ask me first through an elicitation. If an Elicitation hook I've set up would confirm these for me automatically, flag that too.
+3. Anything in my setup that keeps tasks from working: go through the conditions the doc lists one by one, including version, environment variables, third-party providers, subagents and claude -p.
+
+For each problem, name the tool or setting, what happens now, and the smallest change.
+
+Show me your recommendations first. Don't change anything yet.
+```
+
+Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2125302499548750250) (verified)
+
+Anthropic MCP update post: [https://claude.com/blog/skills-over-mcp-tasks-and-more](https://claude.com/blog/skills-over-mcp-tasks-and-more) (unverified)
+
 ## Product
 
 <a id="customer-feedback-what-to-fix-next"></a>
