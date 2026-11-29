@@ -7,6 +7,40 @@
   "language": "en",
   "items": [
     {
+      "id": "urn:prompt-collection:optimise-dockerfile-layer-caching",
+      "url": "https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#optimise-dockerfile-layer-caching",
+      "title": "Optimise a Dockerfile for layer caching",
+      "content_text": "Review my Dockerfile and optimise it for layer caching. Minimise invalidation so small changes don't force full rebuilds.",
+      "summary": "Small code changes force slow, full Docker image rebuilds.",
+      "date_published": "2026-11-30T00:00:00+00:00",
+      "tags": [
+        "Performance",
+        "docker",
+        "build",
+        "caching",
+        "performance"
+      ],
+      "_prompt": {
+        "id": "optimise-dockerfile-layer-caching",
+        "category": "Performance",
+        "use_when": "Small code changes force slow, full Docker image rebuilds.",
+        "scope": "project",
+        "added_on": "2026-11-30",
+        "source": {
+          "url": "https://x.com/DanielLockyer/status/2127105345688359231",
+          "author": "@DanielLockyer",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/DanielLockyer/status/2127105345688359231",
+      "authors": [
+        {
+          "name": "@DanielLockyer"
+        }
+      ]
+    },
+    {
       "id": "urn:prompt-collection:delete-half-the-codebase",
       "url": "https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#delete-half-the-codebase",
       "title": "Delete half the codebase without breaking anything",

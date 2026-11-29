@@ -589,6 +589,18 @@ make this 100x faster
 
 Source: [@poteto](https://x.com/poteto/status/2126754224843473374) (verified)
 
+<a id="optimise-dockerfile-layer-caching"></a>
+
+### Optimise a Dockerfile for layer caching
+
+Small code changes force slow, full Docker image rebuilds.
+
+```text
+Review my Dockerfile and optimise it for layer caching. Minimise invalidation so small changes don't force full rebuilds.
+```
+
+Source: [@DanielLockyer](https://x.com/DanielLockyer/status/2127105345688359231) (verified)
+
 ## Security and system cleanup
 
 <a id="security-audit-dashboard"></a>

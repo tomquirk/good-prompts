@@ -7,6 +7,18 @@
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/tomquirk/good-prompts/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Optimise a Dockerfile for layer caching</title>
+      <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#optimise-dockerfile-layer-caching</link>
+      <guid isPermaLink="false">urn:prompt-collection:optimise-dockerfile-layer-caching</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Small code changes force slow, full Docker image rebuilds.&lt;/p&gt;&lt;pre&gt;Review my Dockerfile and optimise it for layer caching. Minimise invalidation so small changes don&amp;#x27;t force full rebuilds.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/DanielLockyer/status/2127105345688359231"&gt;@DanielLockyer&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Performance</category>
+      <category>docker</category>
+      <category>build</category>
+      <category>caching</category>
+      <category>performance</category>
+    </item>
+    <item>
       <title>Delete half the codebase without breaking anything</title>
       <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#delete-half-the-codebase</link>
       <guid isPermaLink="false">urn:prompt-collection:delete-half-the-codebase</guid>
