@@ -988,6 +988,44 @@
         "author": "@poteto",
         "status": "verified"
       }
+    },
+    {
+      "id": "make-this-100x-faster",
+      "title": "Make this 100x faster",
+      "category": "Performance",
+      "tags": [
+        "performance",
+        "optimization",
+        "ambitious-goals"
+      ],
+      "use_when": "You want the agent to aim for an order-of-magnitude speedup instead of small tweaks.",
+      "scope": "project",
+      "added_on": "2026-11-29",
+      "prompt": "make this 100x faster",
+      "source": {
+        "url": "https://x.com/poteto/status/2126754224843473374",
+        "author": "@poteto",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "delete-half-the-codebase",
+      "title": "Delete half the codebase without breaking anything",
+      "category": "Codebase audits and simplification",
+      "tags": [
+        "simplification",
+        "dead-code",
+        "refactoring"
+      ],
+      "use_when": "You want an aggressive simplification pass that removes as much code as possible while keeping behavior intact.",
+      "scope": "project",
+      "added_on": "2026-11-29",
+      "prompt": "delete half the codebase without breaking anything",
+      "source": {
+        "url": "https://x.com/poteto/status/2126754224843473374",
+        "author": "@poteto",
+        "status": "verified"
+      }
     }
   ]
 }

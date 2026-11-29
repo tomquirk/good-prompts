@@ -7,6 +7,138 @@
   "language": "en",
   "items": [
     {
+      "id": "urn:prompt-collection:delete-half-the-codebase",
+      "url": "https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#delete-half-the-codebase",
+      "title": "Delete half the codebase without breaking anything",
+      "content_text": "delete half the codebase without breaking anything",
+      "summary": "You want an aggressive simplification pass that removes as much code as possible while keeping behavior intact.",
+      "date_published": "2026-11-29T00:00:00+00:00",
+      "tags": [
+        "Codebase audits and simplification",
+        "simplification",
+        "dead-code",
+        "refactoring"
+      ],
+      "_prompt": {
+        "id": "delete-half-the-codebase",
+        "category": "Codebase audits and simplification",
+        "use_when": "You want an aggressive simplification pass that removes as much code as possible while keeping behavior intact.",
+        "scope": "project",
+        "added_on": "2026-11-29",
+        "source": {
+          "url": "https://x.com/poteto/status/2126754224843473374",
+          "author": "@poteto",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/poteto/status/2126754224843473374",
+      "authors": [
+        {
+          "name": "@poteto"
+        }
+      ]
+    },
+    {
+      "id": "urn:prompt-collection:make-this-100x-faster",
+      "url": "https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#make-this-100x-faster",
+      "title": "Make this 100x faster",
+      "content_text": "make this 100x faster",
+      "summary": "You want the agent to aim for an order-of-magnitude speedup instead of small tweaks.",
+      "date_published": "2026-11-29T00:00:00+00:00",
+      "tags": [
+        "Performance",
+        "performance",
+        "optimization",
+        "ambitious-goals"
+      ],
+      "_prompt": {
+        "id": "make-this-100x-faster",
+        "category": "Performance",
+        "use_when": "You want the agent to aim for an order-of-magnitude speedup instead of small tweaks.",
+        "scope": "project",
+        "added_on": "2026-11-29",
+        "source": {
+          "url": "https://x.com/poteto/status/2126754224843473374",
+          "author": "@poteto",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/poteto/status/2126754224843473374",
+      "authors": [
+        {
+          "name": "@poteto"
+        }
+      ]
+    },
+    {
+      "id": "urn:prompt-collection:prove-implicit-invariants",
+      "url": "https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#prove-implicit-invariants",
+      "title": "Find and prove implicit invariants",
+      "content_text": "find all implicit invariants, formally prove them or find counterexamples",
+      "summary": "You want the unstated assumptions in your code surfaced and either proven or broken with a counterexample.",
+      "date_published": "2026-11-29T00:00:00+00:00",
+      "tags": [
+        "State machines and semantics",
+        "invariants",
+        "formal-verification",
+        "correctness"
+      ],
+      "_prompt": {
+        "id": "prove-implicit-invariants",
+        "category": "State machines and semantics",
+        "use_when": "You want the unstated assumptions in your code surfaced and either proven or broken with a counterexample.",
+        "scope": "project",
+        "added_on": "2026-11-29",
+        "source": {
+          "url": "https://x.com/poteto/status/2126754224843473374",
+          "author": "@poteto",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/poteto/status/2126754224843473374",
+      "authors": [
+        {
+          "name": "@poteto"
+        }
+      ]
+    },
+    {
+      "id": "urn:prompt-collection:turn-fixed-bugs-into-property-tests",
+      "url": "https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#turn-fixed-bugs-into-property-tests",
+      "title": "Turn every fixed bug into a property test",
+      "content_text": "turn every bug we've ever fixed into a property test",
+      "summary": "You want past bug fixes locked in by property-based tests so the same class of bug can't come back.",
+      "date_published": "2026-11-29T00:00:00+00:00",
+      "tags": [
+        "Testing and verification",
+        "testing",
+        "property-based-testing",
+        "regressions"
+      ],
+      "_prompt": {
+        "id": "turn-fixed-bugs-into-property-tests",
+        "category": "Testing and verification",
+        "use_when": "You want past bug fixes locked in by property-based tests so the same class of bug can't come back.",
+        "scope": "project",
+        "added_on": "2026-11-29",
+        "source": {
+          "url": "https://x.com/poteto/status/2126754224843473374",
+          "author": "@poteto",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/poteto/status/2126754224843473374",
+      "authors": [
+        {
+          "name": "@poteto"
+        }
+      ]
+    },
+    {
       "id": "urn:prompt-collection:find-accidentally-quadratic-code",
       "url": "https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#find-accidentally-quadratic-code",
       "title": "Find accidentally quadratic code",

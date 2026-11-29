@@ -150,6 +150,18 @@ Every applicable state has been rendered, every confirmed problem has been fixed
 
 Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2092688531705729210) (verified)
 
+<a id="turn-fixed-bugs-into-property-tests"></a>
+
+### Turn every fixed bug into a property test
+
+You want past bug fixes locked in by property-based tests so the same class of bug can't come back.
+
+```text
+turn every bug we've ever fixed into a property test
+```
+
+Source: [@poteto](https://x.com/poteto/status/2126754224843473374) (verified)
+
 ## Codebase audits and simplification
 
 <a id="single-source-of-truth"></a>
@@ -253,6 +265,18 @@ Preserve meaningful coverage, run relevant checks, and report changes and remain
 
 Source: [@emanueledpt](https://x.com/emanueledpt/status/2111457244311347691) (verified)
 
+<a id="delete-half-the-codebase"></a>
+
+### Delete half the codebase without breaking anything
+
+You want an aggressive simplification pass that removes as much code as possible while keeping behavior intact.
+
+```text
+delete half the codebase without breaking anything
+```
+
+Source: [@poteto](https://x.com/poteto/status/2126754224843473374) (verified)
+
 ## State machines and semantics
 
 <a id="find-state-machines"></a>
@@ -314,6 +338,18 @@ Find the app’s explicit and implicit state machines and document their states,
 ```
 
 Source: [@trevin](https://x.com/trevin/status/2118690987153186845) (verified)
+
+<a id="prove-implicit-invariants"></a>
+
+### Find and prove implicit invariants
+
+You want the unstated assumptions in your code surfaced and either proven or broken with a counterexample.
+
+```text
+find all implicit invariants, formally prove them or find counterexamples
+```
+
+Source: [@poteto](https://x.com/poteto/status/2126754224843473374) (verified)
 
 ## Design and experience
 
@@ -540,6 +576,18 @@ find all the accidentally quadratic code in my app
 ```
 
 Source: [@gunnarmorling](https://x.com/gunnarmorling/status/2126046184129396925) (verified)
+
+<a id="make-this-100x-faster"></a>
+
+### Make this 100x faster
+
+You want the agent to aim for an order-of-magnitude speedup instead of small tweaks.
+
+```text
+make this 100x faster
+```
+
+Source: [@poteto](https://x.com/poteto/status/2126754224843473374) (verified)
 
 ## Security and system cleanup
 

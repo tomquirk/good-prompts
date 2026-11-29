@@ -7,6 +7,50 @@
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/tomquirk/good-prompts/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Delete half the codebase without breaking anything</title>
+      <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#delete-half-the-codebase</link>
+      <guid isPermaLink="false">urn:prompt-collection:delete-half-the-codebase</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You want an aggressive simplification pass that removes as much code as possible while keeping behavior intact.&lt;/p&gt;&lt;pre&gt;delete half the codebase without breaking anything&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/poteto/status/2126754224843473374"&gt;@poteto&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Codebase audits and simplification</category>
+      <category>simplification</category>
+      <category>dead-code</category>
+      <category>refactoring</category>
+    </item>
+    <item>
+      <title>Make this 100x faster</title>
+      <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#make-this-100x-faster</link>
+      <guid isPermaLink="false">urn:prompt-collection:make-this-100x-faster</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You want the agent to aim for an order-of-magnitude speedup instead of small tweaks.&lt;/p&gt;&lt;pre&gt;make this 100x faster&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/poteto/status/2126754224843473374"&gt;@poteto&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Performance</category>
+      <category>performance</category>
+      <category>optimization</category>
+      <category>ambitious-goals</category>
+    </item>
+    <item>
+      <title>Find and prove implicit invariants</title>
+      <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#prove-implicit-invariants</link>
+      <guid isPermaLink="false">urn:prompt-collection:prove-implicit-invariants</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You want the unstated assumptions in your code surfaced and either proven or broken with a counterexample.&lt;/p&gt;&lt;pre&gt;find all implicit invariants, formally prove them or find counterexamples&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/poteto/status/2126754224843473374"&gt;@poteto&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>State machines and semantics</category>
+      <category>invariants</category>
+      <category>formal-verification</category>
+      <category>correctness</category>
+    </item>
+    <item>
+      <title>Turn every fixed bug into a property test</title>
+      <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#turn-fixed-bugs-into-property-tests</link>
+      <guid isPermaLink="false">urn:prompt-collection:turn-fixed-bugs-into-property-tests</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You want past bug fixes locked in by property-based tests so the same class of bug can&amp;#x27;t come back.&lt;/p&gt;&lt;pre&gt;turn every bug we&amp;#x27;ve ever fixed into a property test&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/poteto/status/2126754224843473374"&gt;@poteto&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Testing and verification</category>
+      <category>testing</category>
+      <category>property-based-testing</category>
+      <category>regressions</category>
+    </item>
+    <item>
       <title>Find accidentally quadratic code</title>
       <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#find-accidentally-quadratic-code</link>
       <guid isPermaLink="false">urn:prompt-collection:find-accidentally-quadratic-code</guid>
