@@ -1046,25 +1046,6 @@
         "author": "@DanielLockyer",
         "status": "verified"
       }
-    },
-    {
-      "id": "rearchitect-for-human-maintenance",
-      "title": "Re-architect so a human can maintain it without AI",
-      "category": "Codebase audits and simplification",
-      "tags": [
-        "architecture",
-        "maintainability",
-        "simplification"
-      ],
-      "use_when": "An AI-built codebase has grown too complex for you to maintain by hand.",
-      "scope": "project",
-      "added_on": "2026-11-30",
-      "prompt": "Bad news: they're making AI illegal in six weeks :( How would you re-architect this so that I can maintain it myself?",
-      "source": {
-        "url": "https://x.com/steveruizok/status/2126792722509918263",
-        "author": "@steveruizok",
-        "status": "verified"
-      }
     }
   ]
 }
