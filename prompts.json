@@ -1026,6 +1026,26 @@
         "author": "@poteto",
         "status": "verified"
       }
+    },
+    {
+      "id": "optimise-dockerfile-layer-caching",
+      "title": "Optimise a Dockerfile for layer caching",
+      "category": "Performance",
+      "tags": [
+        "docker",
+        "build",
+        "caching",
+        "performance"
+      ],
+      "use_when": "Small code changes force slow, full Docker image rebuilds.",
+      "scope": "project",
+      "added_on": "2026-11-30",
+      "prompt": "Review my Dockerfile and optimise it for layer caching. Minimise invalidation so small changes don't force full rebuilds.",
+      "source": {
+        "url": "https://x.com/DanielLockyer/status/2127105345688359231",
+        "author": "@DanielLockyer",
+        "status": "verified"
+      }
     }
   ]
 }
