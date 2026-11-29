@@ -950,6 +950,82 @@
         "author": "@gunnarmorling",
         "status": "verified"
       }
+    },
+    {
+      "id": "turn-fixed-bugs-into-property-tests",
+      "title": "Turn every fixed bug into a property test",
+      "category": "Testing and verification",
+      "tags": [
+        "testing",
+        "property-based-testing",
+        "regressions"
+      ],
+      "use_when": "You want past bug fixes locked in by property-based tests so the same class of bug can't come back.",
+      "scope": "project",
+      "added_on": "2026-11-29",
+      "prompt": "turn every bug we've ever fixed into a property test",
+      "source": {
+        "url": "https://x.com/poteto/status/2126754224843473374",
+        "author": "@poteto",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "prove-implicit-invariants",
+      "title": "Find and prove implicit invariants",
+      "category": "State machines and semantics",
+      "tags": [
+        "invariants",
+        "formal-verification",
+        "correctness"
+      ],
+      "use_when": "You want the unstated assumptions in your code surfaced and either proven or broken with a counterexample.",
+      "scope": "project",
+      "added_on": "2026-11-29",
+      "prompt": "find all implicit invariants, formally prove them or find counterexamples",
+      "source": {
+        "url": "https://x.com/poteto/status/2126754224843473374",
+        "author": "@poteto",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "make-this-100x-faster",
+      "title": "Make this 100x faster",
+      "category": "Performance",
+      "tags": [
+        "performance",
+        "optimization",
+        "ambitious-goals"
+      ],
+      "use_when": "You want the agent to aim for an order-of-magnitude speedup instead of small tweaks.",
+      "scope": "project",
+      "added_on": "2026-11-29",
+      "prompt": "make this 100x faster",
+      "source": {
+        "url": "https://x.com/poteto/status/2126754224843473374",
+        "author": "@poteto",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "delete-half-the-codebase",
+      "title": "Delete half the codebase without breaking anything",
+      "category": "Codebase audits and simplification",
+      "tags": [
+        "simplification",
+        "dead-code",
+        "refactoring"
+      ],
+      "use_when": "You want an aggressive simplification pass that removes as much code as possible while keeping behavior intact.",
+      "scope": "project",
+      "added_on": "2026-11-29",
+      "prompt": "delete half the codebase without breaking anything",
+      "source": {
+        "url": "https://x.com/poteto/status/2126754224843473374",
+        "author": "@poteto",
+        "status": "verified"
+      }
     }
   ]
 }
