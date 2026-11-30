@@ -4,7 +4,7 @@ Good one-shot prompts from viral X.com posts, ranked by likes. For when you got 
 
 Ahhh, I'm collectinggg!
 
-[RSS](https://raw.githubusercontent.com/tomquirk/good-prompts/main/feed.xml) · [JSON Feed](https://raw.githubusercontent.com/tomquirk/good-prompts/main/feed.json) · [prompts.json](prompts.json)
+[Website](https://goodprompts.tomquirk.me) · [RSS](https://raw.githubusercontent.com/tomquirk/good-prompts/main/feed.xml) · [JSON Feed](https://raw.githubusercontent.com/tomquirk/good-prompts/main/feed.json) · [prompts.json](prompts.json)
 
 ## Add a prompt
 
@@ -37,7 +37,7 @@ cd site && pnpm install && pnpm dev   # http://localhost:3000
 pnpm check                            # Biome + strict TypeScript, as CI runs it
 ```
 
-On Vercel, set Root Directory to `site`. Every push to `main` redeploys.
+Live at https://goodprompts.tomquirk.me. [`.github/workflows/pages.yml`](.github/workflows/pages.yml) builds the site and deploys it to GitHub Pages on every push to `main`.
 
 ## Get a prompt picked for your project
 

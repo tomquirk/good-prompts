@@ -1,8 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // Static export: Vercel serves the files in out/. Response headers (CSP,
-  // framing, HSTS) live in vercel.json because export ignores headers().
+  // Static export: GitHub Pages serves the files in out/. Pages can't set
+  // response headers, so scripts/csp.mjs adds the CSP as a <meta> tag.
   output: "export",
   images: { unoptimized: true },
   reactStrictMode: true,

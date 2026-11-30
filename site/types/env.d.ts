@@ -1,6 +1,6 @@
 declare namespace NodeJS {
   interface ProcessEnv {
-    /** Set by Vercel: the production domain, without a scheme. */
-    readonly VERCEL_PROJECT_PRODUCTION_URL?: string;
+    /** Overrides the site origin, e.g. "http://localhost:3000". Defaults to the production domain. */
+    readonly SITE_URL?: string;
   }
 }

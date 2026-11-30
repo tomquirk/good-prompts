@@ -31,7 +31,7 @@ const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/u;
 const HANDLE = /^@\w{1,15}$/u;
 
 /**
- * Vercel builds main without running CI, so the site refuses anything that
+ * The Pages deploy builds main without waiting for CI, so the site refuses anything that
  * would turn into an unsafe link or path, even if it slipped past review.
  */
 function check(p: Prompt) {

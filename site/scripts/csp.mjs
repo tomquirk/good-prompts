@@ -1,7 +1,7 @@
 // Adds a strict Content-Security-Policy to every exported page. A static export
 // has no server to mint nonces, so each page's inline scripts (Next's RSC
 // payload and bootstrap) are allowed by hash instead of 'unsafe-inline'.
-// frame-ancestors can't be set from a <meta> tag; vercel.json sends it as a header.
+// frame-ancestors can't be set from a <meta> tag, and GitHub Pages can't send headers.
 import { createHash } from "node:crypto";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
