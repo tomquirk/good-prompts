@@ -1,4 +1,3 @@
-import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -44,10 +43,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`dark ${geistSans.variable} ${geistMono.variable} antialiased`} data-theme="dark">
-      <body className="min-h-dvh">
-        {children}
-        <Analytics />
-      </body>
+      <body className="min-h-dvh">{children}</body>
     </html>
   );
 }

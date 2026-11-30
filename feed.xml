@@ -2,7 +2,7 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>Good Prompts</title>
-    <link>https://github.com/tomquirk/good-prompts</link>
+    <link>https://goodprompts.tomquirk.me</link>
     <description>Prompts collected from X for context-aware suggestions.</description>
     <language>en</language>
     <atom:link href="https://raw.githubusercontent.com/tomquirk/good-prompts/main/feed.xml" rel="self" type="application/rss+xml" />

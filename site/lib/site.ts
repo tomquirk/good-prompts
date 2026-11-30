@@ -3,9 +3,9 @@ import type { Prompt } from "@/lib/prompts";
 
 export const SITE_NAME = "Good Prompts";
 
-export const SITE_URL = process.env.VERCEL_PROJECT_PRODUCTION_URL
-  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-  : "http://localhost:3000";
+// Served by GitHub Pages (see .github/workflows/pages.yml and public/CNAME).
+// Set SITE_URL to build for another origin.
+export const SITE_URL = process.env.SITE_URL ?? "https://goodprompts.tomquirk.me";
 
 export const SITE_DESCRIPTION =
   "Good one-shot prompts for Claude Code, Codex and other coding agents, from viral X.com posts and ranked by likes. For when you got tokens to burn.";

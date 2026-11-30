@@ -2,7 +2,7 @@
   "version": "https://jsonfeed.org/version/1.1",
   "title": "Good Prompts",
   "description": "Prompts collected from X for context-aware suggestions.",
-  "home_page_url": "https://github.com/tomquirk/good-prompts",
+  "home_page_url": "https://goodprompts.tomquirk.me",
   "feed_url": "https://raw.githubusercontent.com/tomquirk/good-prompts/main/feed.json",
   "language": "en",
   "items": [

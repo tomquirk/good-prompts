@@ -44,7 +44,7 @@ Keep it short:
 > <content_text exactly as written>
 > ```
 >
-> From <author> · <popularity> · [source](<external_url>) · More at https://good-prompts.vercel.app
+> From <author> · <popularity> · [source](<external_url>) · More at https://goodprompts.tomquirk.me
 >
 > Want me to run it?
 
