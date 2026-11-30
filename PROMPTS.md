@@ -601,6 +601,18 @@ Review my Dockerfile and optimise it for layer caching. Minimise invalidation so
 
 Source: [@DanielLockyer](https://x.com/DanielLockyer/status/2127105345688359231) (verified)
 
+<a id="find-missing-indexes-n-plus-1"></a>
+
+### Find missing indexes, N+1 queries and full table scans
+
+API endpoints are slow and you suspect missing indexes, N+1 queries or full table scans.
+
+```text
+Go through my API routes and trace every database query they run. Find the tables that are missing indexes, any N+1 queries and anything that does a full table scan, then add the right indexes so the slow endpoints get faster
+```
+
+Source: [@pontusab](https://x.com/pontusab/status/2127465377127178293) (verified)
+
 ## Security and system cleanup
 
 <a id="security-audit-dashboard"></a>
