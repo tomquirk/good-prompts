@@ -8,7 +8,7 @@
   "items": [
     {
       "id": "urn:prompt-collection:optimise-dockerfile-layer-caching",
-      "url": "https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#optimise-dockerfile-layer-caching",
+      "url": "https://goodprompts.bot/prompts/optimise-dockerfile-layer-caching",
       "title": "Optimise a Dockerfile for layer caching",
       "content_text": "Review my Dockerfile and optimise it for layer caching. Minimise invalidation so small changes don't force full rebuilds.",
       "summary": "Small code changes force slow, full Docker image rebuilds.",
@@ -42,7 +42,7 @@
     },
     {
       "id": "urn:prompt-collection:delete-half-the-codebase",
-      "url": "https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#delete-half-the-codebase",
+      "url": "https://goodprompts.bot/prompts/delete-half-the-codebase",
       "title": "Delete half the codebase without breaking anything",
       "content_text": "delete half the codebase without breaking anything",
       "summary": "You want an aggressive simplification pass that removes as much code as possible while keeping behavior intact.",
@@ -75,7 +75,7 @@
     },
     {
       "id": "urn:prompt-collection:make-this-100x-faster",
-      "url": "https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#make-this-100x-faster",
+      "url": "https://goodprompts.bot/prompts/make-this-100x-faster",
       "title": "Make this 100x faster",
       "content_text": "make this 100x faster",
       "summary": "You want the agent to aim for an order-of-magnitude speedup instead of small tweaks.",
@@ -108,7 +108,7 @@
     },
     {
       "id": "urn:prompt-collection:prove-implicit-invariants",
-      "url": "https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#prove-implicit-invariants",
+      "url": "https://goodprompts.bot/prompts/prove-implicit-invariants",
       "title": "Find and prove implicit invariants",
       "content_text": "find all implicit invariants, formally prove them or find counterexamples",
       "summary": "You want the unstated assumptions in your code surfaced and either proven or broken with a counterexample.",
@@ -141,7 +141,7 @@
     },
     {
       "id": "urn:prompt-collection:turn-fixed-bugs-into-property-tests",
-      "url": "https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#turn-fixed-bugs-into-property-tests",
+      "url": "https://goodprompts.bot/prompts/turn-fixed-bugs-into-property-tests",
       "title": "Turn every fixed bug into a property test",
       "content_text": "turn every bug we've ever fixed into a property test",
       "summary": "You want past bug fixes locked in by property-based tests so the same class of bug can't come back.",
@@ -174,7 +174,7 @@
     },
     {
       "id": "urn:prompt-collection:find-accidentally-quadratic-code",
-      "url": "https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#find-accidentally-quadratic-code",
+      "url": "https://goodprompts.bot/prompts/find-accidentally-quadratic-code",
       "title": "Find accidentally quadratic code",
       "content_text": "find all the accidentally quadratic code in my app",
       "summary": "An app slows down as data grows and you suspect nested loops or repeated scans hiding O(n²) work.",
@@ -207,7 +207,7 @@
     },
     {
       "id": "urn:prompt-collection:audit-app-buttons",
-      "url": "https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#audit-app-buttons",
+      "url": "https://goodprompts.bot/prompts/audit-app-buttons",
       "title": "Audit your app's buttons for icons, chevrons and ellipses",
       "content_text": "Audit my app's buttons. First match wins:\n\n1. opens options or navigates → trailing chevron\n2. familiar symbol → leading icon\n3. in a group of actions → leading icon\n4. needs more input → ellipsis…\n5. anything else → plain text",
       "summary": "You want consistent button treatment: a trailing chevron for navigation or options, a leading icon only when it helps, an ellipsis when more input is needed, and plain text otherwise.",

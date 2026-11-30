@@ -8,7 +8,7 @@
     <atom:link href="https://goodprompts.bot/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Optimise a Dockerfile for layer caching</title>
-      <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#optimise-dockerfile-layer-caching</link>
+      <link>https://goodprompts.bot/prompts/optimise-dockerfile-layer-caching</link>
       <guid isPermaLink="false">urn:prompt-collection:optimise-dockerfile-layer-caching</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>&lt;p&gt;Small code changes force slow, full Docker image rebuilds.&lt;/p&gt;&lt;pre&gt;Review my Dockerfile and optimise it for layer caching. Minimise invalidation so small changes don&amp;#x27;t force full rebuilds.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/DanielLockyer/status/2127105345688359231"&gt;@DanielLockyer&lt;/a&gt; (verified)&lt;/p&gt;</description>
@@ -20,7 +20,7 @@
     </item>
     <item>
       <title>Delete half the codebase without breaking anything</title>
-      <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#delete-half-the-codebase</link>
+      <link>https://goodprompts.bot/prompts/delete-half-the-codebase</link>
       <guid isPermaLink="false">urn:prompt-collection:delete-half-the-codebase</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>&lt;p&gt;You want an aggressive simplification pass that removes as much code as possible while keeping behavior intact.&lt;/p&gt;&lt;pre&gt;delete half the codebase without breaking anything&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/poteto/status/2126754224843473374"&gt;@poteto&lt;/a&gt; (verified)&lt;/p&gt;</description>
@@ -31,7 +31,7 @@
     </item>
     <item>
       <title>Make this 100x faster</title>
-      <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#make-this-100x-faster</link>
+      <link>https://goodprompts.bot/prompts/make-this-100x-faster</link>
       <guid isPermaLink="false">urn:prompt-collection:make-this-100x-faster</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>&lt;p&gt;You want the agent to aim for an order-of-magnitude speedup instead of small tweaks.&lt;/p&gt;&lt;pre&gt;make this 100x faster&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/poteto/status/2126754224843473374"&gt;@poteto&lt;/a&gt; (verified)&lt;/p&gt;</description>
@@ -42,7 +42,7 @@
     </item>
     <item>
       <title>Find and prove implicit invariants</title>
-      <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#prove-implicit-invariants</link>
+      <link>https://goodprompts.bot/prompts/prove-implicit-invariants</link>
       <guid isPermaLink="false">urn:prompt-collection:prove-implicit-invariants</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>&lt;p&gt;You want the unstated assumptions in your code surfaced and either proven or broken with a counterexample.&lt;/p&gt;&lt;pre&gt;find all implicit invariants, formally prove them or find counterexamples&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/poteto/status/2126754224843473374"&gt;@poteto&lt;/a&gt; (verified)&lt;/p&gt;</description>
@@ -53,7 +53,7 @@
     </item>
     <item>
       <title>Turn every fixed bug into a property test</title>
-      <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#turn-fixed-bugs-into-property-tests</link>
+      <link>https://goodprompts.bot/prompts/turn-fixed-bugs-into-property-tests</link>
       <guid isPermaLink="false">urn:prompt-collection:turn-fixed-bugs-into-property-tests</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>&lt;p&gt;You want past bug fixes locked in by property-based tests so the same class of bug can&amp;#x27;t come back.&lt;/p&gt;&lt;pre&gt;turn every bug we&amp;#x27;ve ever fixed into a property test&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/poteto/status/2126754224843473374"&gt;@poteto&lt;/a&gt; (verified)&lt;/p&gt;</description>
@@ -64,7 +64,7 @@
     </item>
     <item>
       <title>Find accidentally quadratic code</title>
-      <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#find-accidentally-quadratic-code</link>
+      <link>https://goodprompts.bot/prompts/find-accidentally-quadratic-code</link>
       <guid isPermaLink="false">urn:prompt-collection:find-accidentally-quadratic-code</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>&lt;p&gt;An app slows down as data grows and you suspect nested loops or repeated scans hiding O(n²) work.&lt;/p&gt;&lt;pre&gt;find all the accidentally quadratic code in my app&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/gunnarmorling/status/2126046184129396925"&gt;@gunnarmorling&lt;/a&gt; (verified)&lt;/p&gt;</description>
@@ -75,7 +75,7 @@
     </item>
     <item>
       <title>Audit your app's buttons for icons, chevrons and ellipses</title>
-      <link>https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md#audit-app-buttons</link>
+      <link>https://goodprompts.bot/prompts/audit-app-buttons</link>
       <guid isPermaLink="false">urn:prompt-collection:audit-app-buttons</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
       <description>&lt;p&gt;You want consistent button treatment: a trailing chevron for navigation or options, a leading icon only when it helps, an ellipsis when more input is needed, and plain text otherwise.&lt;/p&gt;&lt;pre&gt;Audit my app&amp;#x27;s buttons. First match wins:
