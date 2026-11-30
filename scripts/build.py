@@ -72,7 +72,7 @@ def published(p):
     return datetime.combine(date.fromisoformat(p["added_on"]), datetime.min.time(), timezone.utc)
 
 
-def build(data, base_url, home_url=None, catalog_url=None):
+def build(data, base_url, home_url=None, catalog_url=None, item_url=None):
     validate(data)
     parsed = urlsplit(base_url)
     if parsed.scheme not in ("http", "https") or not parsed.netloc or parsed.query or parsed.fragment:
@@ -84,6 +84,8 @@ def build(data, base_url, home_url=None, catalog_url=None):
         parsed_url = urlsplit(url)
         if parsed_url.scheme not in ("http", "https") or not parsed_url.netloc or parsed_url.fragment:
             raise ValueError("home-url and catalog-url must be absolute HTTP(S) URLs without fragments")
+    if item_url is not None and (urlsplit(item_url).scheme != "https" or "{id}" not in item_url):
+        raise ValueError("item-url must be an absolute HTTPS URL template containing {id}")
     # Stable ordering within each collection date; builds do not invent new dates.
     entries = sorted(data["prompts"], key=lambda p: p["id"])
     entries.sort(key=lambda p: p["added_on"], reverse=True)
@@ -103,7 +105,7 @@ def build(data, base_url, home_url=None, catalog_url=None):
     ET.SubElement(channel, f"{{{ATOM}}}link", href=base + "/feed.xml", rel="self", type="application/rss+xml")
     for p in entries:
         identity = "urn:prompt-collection:" + p["id"]
-        url = catalog_url + "#" + p["id"]
+        url = item_url.format(id=p["id"]) if item_url else catalog_url + "#" + p["id"]
         item = {
             "id": identity,
             "url": url,
@@ -165,13 +167,15 @@ def main():
     parser.add_argument("--base-url", help="Override the feed hosting root from feed-config.json")
     parser.add_argument("--home-url", help="Override the human-readable collection URL")
     parser.add_argument("--catalog-url", help="Override the readable catalog URL, without a fragment")
+    parser.add_argument("--item-url", help="Override the per-prompt page URL template, e.g. https://example.com/prompts/{id}")
     args = parser.parse_args()
     data = json.loads((ROOT / "prompts.json").read_text())
     config = json.loads((ROOT / "feed-config.json").read_text())
     base = args.base_url or config["base_url"]
     home = args.home_url or (None if args.base_url else config.get("home_url"))
     catalog = args.catalog_url or (None if args.base_url else config.get("catalog_url"))
-    for name, content in build(data, base, home, catalog).items():
+    item = args.item_url or (None if args.base_url else config.get("item_url"))
+    for name, content in build(data, base, home, catalog, item).items():
         (ROOT / name).write_text(content, encoding="utf-8")
     print(f"Built {len(data['prompts'])} prompts into feed.xml, feed.json, and PROMPTS.md")
 

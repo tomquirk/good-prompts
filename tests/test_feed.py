@@ -58,9 +58,9 @@ class FeedTests(unittest.TestCase):
         self.assertEqual([i["id"] for i in self.feed["items"]], [i["id"] for i in other["items"]])
         self.assertEqual([i["date_published"] for i in self.feed["items"]], [i["date_published"] for i in other["items"]])
 
-    def test_hosted_feeds_link_to_readable_github_catalog(self):
+    def test_hosted_feeds_link_to_prompt_pages(self):
         config = json.loads((ROOT / "feed-config.json").read_text())
-        outputs = builder.build(self.data, config["base_url"], config["home_url"], config["catalog_url"])
+        outputs = builder.build(self.data, config["base_url"], config["home_url"], config.get("catalog_url"), config["item_url"])
         feed = json.loads(outputs["feed.json"])
         rss = ET.fromstring(outputs["feed.xml"])
         self.assertEqual(feed["feed_url"], config["base_url"] + "/feed.json")
@@ -68,7 +68,7 @@ class FeedTests(unittest.TestCase):
         self.assertEqual(rss.findtext("channel/link"), config["home_url"])
         self.assertEqual(rss.find("channel/{http://www.w3.org/2005/Atom}link").attrib["href"], config["base_url"] + "/feed.xml")
         for item in feed["items"]:
-            self.assertEqual(item["url"], config["catalog_url"] + "#" + item["_prompt"]["id"])
+            self.assertEqual(item["url"], config["item_url"].format(id=item["_prompt"]["id"]))
         self.assertNotIn("localhost", outputs["feed.json"])
         self.assertNotIn("localhost", outputs["feed.xml"])
 

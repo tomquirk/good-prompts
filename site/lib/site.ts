@@ -3,9 +3,7 @@ import type { Prompt } from "@/lib/prompts";
 
 export const SITE_NAME = "Good Prompts";
 
-export const SITE_URL = process.env.VERCEL_PROJECT_PRODUCTION_URL
-  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-  : "http://localhost:3000";
+export const SITE_URL = process.env.NODE_ENV === "production" ? "https://goodprompts.bot" : "http://localhost:3000";
 
 export const SITE_DESCRIPTION =
   "Good one-shot prompts for Claude Code, Codex and other coding agents, from viral X.com posts and ranked by likes. For when you got tokens to burn.";
