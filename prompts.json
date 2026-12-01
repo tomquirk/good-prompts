@@ -1087,27 +1087,6 @@
         "author": "@emilkowalski",
         "status": "verified"
       }
-    },
-    {
-      "id": "adversarial-staff-engineer-audit",
-      "title": "Adversarial Staff+ engineer audit of the codebase",
-      "category": "Codebase audits and simplification",
-      "tags": [
-        "audit",
-        "correctness",
-        "security",
-        "performance",
-        "architecture"
-      ],
-      "use_when": "You want a ranked, evidence-backed list of the highest-impact bugs, vulnerabilities, scaling cliffs and design flaws, not lint.",
-      "scope": "project",
-      "added_on": "2026-12-02",
-      "prompt": "You are conducting an adversarial, deep-dive technical audit of this codebase as a Staff+ Engineer and Security Researcher. Your job is to find the highest-impact flaws that actually break correctness, security, performance at scale, or long-term evolvability.\n\nGround Rules (Strict)\nNo filler or lint. Do NOT report formatting, naming, missing comments, generic \"add more tests\", minor DRY violations, or hypothetical edge cases that cannot actually be reached.\nTrace across boundaries. Do not review files in isolation. Trace data flow, control flow, state transitions, concurrency, and trust boundaries across modules, layers, configs, and external I/O.\nVerify before claiming (self-falsification). Before reporting any bug or vulnerability, inspect callers, middleware, schemas, types, locks, and configuration to confirm the invariant isn't already enforced elsewhere. If you are uncertain, explicitly state what you could not verify.\nEvidence over opinions. Every finding must cite exact file:line references, symbol names, and a concrete failure trace (exact input, call sequence, timing interleaving, or load condition that triggers it).\nRank by real-world blast radius. Fewer, undeniable, high-severity findings beat a long list of weak ones.\nAudit Scope & Required Output\n1. System Mental Model & Hidden Assumptions (Max 15 lines)\nSummarize the actual architecture as implemented (not as documented): entry points, state ownership, persistence/cache boundaries, async/background flows, and trust boundaries.\nIdentify the top 3 implicit invariants the codebase relies on without enforcing them in types, schemas, or runtime checks.\n2. Critical Bugs & Correctness Failures\nFocus on defects that cause data corruption, silent wrong results, deadlocks, crashes, or broken state machines:\n\nRace conditions, TOCTOU bugs, non-atomic read-modify-write sequences, missing idempotency, partial failure / half-written state.\nSubtle logic errors, off-by-ones, timezone/encoding/precision bugs, lifecycle/cleanup leaks (connections, listeners, file handles, timers, subscriptions).\nError handling that swallows failures, retries non-idempotent operations, or leaves inconsistent state on rollback.\n3. Security & Trust-Boundary Vulnerabilities\nFocus on exploitable paths, not generic checklists:\n\nAuthN/AuthZ bypasses, IDOR / broken object-level access control, privilege escalation, tenant isolation leaks.\nInjection vectors (SQL/NoSQL, command, template, SSRF, path traversal, prototype pollution, unsafe deserialization).\nCryptographic misuse, weak randomness, secret/PII leakage in logs/errors/responses, unsafe defaults, CSRF/CORS/webhook verification gaps, DoS amplification vectors.\n4. Performance & Scalability Cliffs\nIdentify what breaks first at 10x–100x load or data size:\n\nAlgorithmic complexity traps ($O(n^2)$+), N+1 queries, missing/ineffective indexes, unbounded queries/pagination, lock contention, hot-path blocking I/O.\nUnbounded memory growth (caches without eviction, buffering full streams/payloads in RAM, retained closures/references).\nFan-out storms, retry storms, missing timeouts/backpressure/circuit breaking.\n5. Architectural & Structural Flaws\nCritique the design at the system level, citing concrete code evidence:\n\nWrong abstraction boundaries, leaky abstractions, circular/tight coupling, god modules, duplicated sources of truth.\nPlaces where a single business requirement requires synchronized edits across too many unrelated files.\nFailure-mode blind spots: what happens when a downstream dependency slows down, returns partial data, or restarts mid-operation?\nFormat for Every Finding (Sections 2–4)\nUse this exact structure:\n\n[Severity: Critical | High | Medium] Short Title\nLocation: path/to/file.ext:L10-L42 (+ related call sites)\nRoot Cause: Precise technical explanation of the flaw.\nConcrete Trigger / Exploit / Failure Trace: Step-by-step sequence showing how it fails in practice.\nBlast Radius: What breaks, who is affected, and how silent/recoverable it is.\nMinimal Safe Fix: The cleanest fix (with key constraints or tradeoffs noted).\n6. Prioritized Remediation Plan\nEnd with a ruthless Top 5 Fix Order:\n\nRank the 5 highest-leverage changes (combining risk reduction and architectural payoff).\nFor each, specify whether it is a tactical patch (hours) or a structural refactor (days/weeks), and call out any migration/backwards-compatibility hazards.",
-      "source": {
-        "url": "https://x.com/thekitze/status/2127462939192148337",
-        "author": "@thekitze",
-        "status": "verified"
-      }
     }
   ]
 }
