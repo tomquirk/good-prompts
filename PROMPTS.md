@@ -631,6 +631,18 @@ Go through my API routes and trace every database query they run. Find the table
 
 Source: [@pontusab](https://x.com/pontusab/status/2127465377127178293) (verified)
 
+<a id="shrink-initial-js-and-lcp"></a>
+
+### Shrink the initial JS bundle and LCP
+
+Your web app ships too much JavaScript up front or its first paint is slow.
+
+```text
+Do a production build and record the gzipped initial JS and LCP. Find the biggest dependencies and routes, then lazy-load anything not needed on first paint and prefetch it on hover. Verify nothing breaks, then show a before/after table.
+```
+
+Source: [@pontusab](https://x.com/pontusab/status/2128231120923967979) (verified)
+
 ## Security and system cleanup
 
 <a id="security-audit-dashboard"></a>

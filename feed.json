@@ -7,6 +7,40 @@
   "language": "en",
   "items": [
     {
+      "id": "urn:prompt-collection:shrink-initial-js-and-lcp",
+      "url": "https://goodprompts.bot/prompts/shrink-initial-js-and-lcp",
+      "title": "Shrink the initial JS bundle and LCP",
+      "content_text": "Do a production build and record the gzipped initial JS and LCP. Find the biggest dependencies and routes, then lazy-load anything not needed on first paint and prefetch it on hover. Verify nothing breaks, then show a before/after table.",
+      "summary": "Your web app ships too much JavaScript up front or its first paint is slow.",
+      "date_published": "2026-12-03T00:00:00+00:00",
+      "tags": [
+        "Performance",
+        "performance",
+        "bundle-size",
+        "lazy-loading",
+        "web"
+      ],
+      "_prompt": {
+        "id": "shrink-initial-js-and-lcp",
+        "category": "Performance",
+        "use_when": "Your web app ships too much JavaScript up front or its first paint is slow.",
+        "scope": "project",
+        "added_on": "2026-12-03",
+        "source": {
+          "url": "https://x.com/pontusab/status/2128231120923967979",
+          "author": "@pontusab",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/pontusab/status/2128231120923967979",
+      "authors": [
+        {
+          "name": "@pontusab"
+        }
+      ]
+    },
+    {
       "id": "urn:prompt-collection:find-and-fix-layout-shift",
       "url": "https://goodprompts.bot/prompts/find-and-fix-layout-shift",
       "title": "Find and fix every layout shift",
