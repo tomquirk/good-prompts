@@ -1087,6 +1087,26 @@
         "author": "@emilkowalski",
         "status": "verified"
       }
+    },
+    {
+      "id": "shrink-initial-js-and-lcp",
+      "title": "Shrink the initial JS bundle and LCP",
+      "category": "Performance",
+      "tags": [
+        "performance",
+        "bundle-size",
+        "lazy-loading",
+        "web"
+      ],
+      "use_when": "Your web app ships too much JavaScript up front or its first paint is slow.",
+      "scope": "project",
+      "added_on": "2026-12-03",
+      "prompt": "Do a production build and record the gzipped initial JS and LCP. Find the biggest dependencies and routes, then lazy-load anything not needed on first paint and prefetch it on hover. Verify nothing breaks, then show a before/after table.",
+      "source": {
+        "url": "https://x.com/pontusab/status/2128231120923967979",
+        "author": "@pontusab",
+        "status": "verified"
+      }
     }
   ]
 }
