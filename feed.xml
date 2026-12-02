@@ -7,6 +7,24 @@
     <language>en</language>
     <atom:link href="https://goodprompts.bot/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Find and fix every layout shift</title>
+      <link>https://goodprompts.bot/prompts/find-and-fix-layout-shift</link>
+      <guid isPermaLink="false">urn:prompt-collection:find-and-fix-layout-shift</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Content in your web app jumps while it loads or after you interact with it.&lt;/p&gt;&lt;pre&gt;Load every page in my app with a slow connection and cache disabled, at mobile and desktop widths.
+
+Record every layout shift: content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates.
+
+Then click through the main flows and check for shifts after interaction too, not just on load. Fix the cause of each one, not the symptom. Reserve space, set dimensions, use tabular numbers, and keep skeletons the same size as the content they stand in for.
+
+Record a before and after video of every fix so I can see the jump is gone, and send me a list of what you changed and why.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/emilkowalski/status/2127799873571336547"&gt;@emilkowalski&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Design and experience</category>
+      <category>layout-shift</category>
+      <category>ui</category>
+      <category>browser</category>
+      <category>performance</category>
+    </item>
+    <item>
       <title>Find missing indexes, N+1 queries and full table scans</title>
       <link>https://goodprompts.bot/prompts/find-missing-indexes-n-plus-1</link>
       <guid isPermaLink="false">urn:prompt-collection:find-missing-indexes-n-plus-1</guid>
