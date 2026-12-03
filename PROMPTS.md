@@ -643,6 +643,18 @@ Do a production build and record the gzipped initial JS and LCP. Find the bigges
 
 Source: [@pontusab](https://x.com/pontusab/status/2128231120923967979) (verified)
 
+<a id="shrink-static-assets-and-lcp"></a>
+
+### Shrink images, fonts and video for a faster LCP
+
+Your web app ships heavy images, fonts or video and its first paint is slow.
+
+```text
+Find every image, font, and video we ship and record the total asset weight and LCP. Convert images to WebP or AVIF at the right sizes with srcset, lazy-load anything below the fold, preload the LCP image, and subset fonts. Verify nothing looks worse, then show a before/after table.
+```
+
+Source: [@pontusab](https://x.com/pontusab/status/2128423711384703020) (verified)
+
 ## Security and system cleanup
 
 <a id="security-audit-dashboard"></a>
@@ -1055,6 +1067,49 @@ Back up every file before touching it. Apply nothing until I approve.
 ```
 
 Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2103469567964254587) (verified)
+
+<a id="replace-agent-text-with-code-and-evals"></a>
+
+### Replace agent-facing text with code, then prove what to keep
+
+Your AGENTS.md, skills, or cursor rules have grown and you want to replace prose with enforceable checks, then keep only the text that actually helps.
+
+```text
+Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.
+
+1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:
+   - Restates code or types (delete)
+   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)
+   - Irreducible judgment call (candidate to keep, only if concise)
+
+2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.
+
+3. Run a blinded ablation eval before keeping any remaining instructions/skills:
+   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.
+   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).
+   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:
+     - A: full current instructions/skills
+     - B: domain-only instructions
+     - C: minimal root instructions only (0 skills/extra docs)
+   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).
+   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.
+
+4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.
+```
+
+Source: [@poteto](https://x.com/poteto/status/2128595523787431957) (verified)
+
+<a id="lint-rules-from-past-code-critiques"></a>
+
+### Turn your past code critiques into oxlint rules
+
+Agents keep writing the same JS or TS code issues that you already corrected in past sessions.
+
+```text
+Analyze my past agent transcripts and find where I critiqued code issues. Create an oxlint plugin for all the issues, then fix and validate them individually.
+```
+
+Source: [@aidenybai](https://x.com/aidenybai/status/2128167177929081303) (verified)
 
 ## Product
 
