@@ -643,6 +643,18 @@ Do a production build and record the gzipped initial JS and LCP. Find the bigges
 
 Source: [@pontusab](https://x.com/pontusab/status/2128231120923967979) (verified)
 
+<a id="shrink-static-assets-and-lcp"></a>
+
+### Shrink images, fonts and video for a faster LCP
+
+Your web app ships heavy images, fonts or video and its first paint is slow.
+
+```text
+Find every image, font, and video we ship and record the total asset weight and LCP. Convert images to WebP or AVIF at the right sizes with srcset, lazy-load anything below the fold, preload the LCP image, and subset fonts. Verify nothing looks worse, then show a before/after table.
+```
+
+Source: [@pontusab](https://x.com/pontusab/status/2128423711384703020) (verified)
+
 ## Security and system cleanup
 
 <a id="security-audit-dashboard"></a>
@@ -1086,6 +1098,18 @@ Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor
 ```
 
 Source: [@poteto](https://x.com/poteto/status/2128595523787431957) (verified)
+
+<a id="lint-rules-from-past-code-critiques"></a>
+
+### Turn your past code critiques into oxlint rules
+
+Agents keep writing the same JS or TS code issues that you already corrected in past sessions.
+
+```text
+Analyze my past agent transcripts and find where I critiqued code issues. Create an oxlint plugin for all the issues, then fix and validate them individually.
+```
+
+Source: [@aidenybai](https://x.com/aidenybai/status/2128167177929081303) (verified)
 
 ## Product
 

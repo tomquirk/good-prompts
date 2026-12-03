@@ -7,6 +7,19 @@
     <language>en</language>
     <atom:link href="https://goodprompts.bot/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Turn your past code critiques into oxlint rules</title>
+      <link>https://goodprompts.bot/prompts/lint-rules-from-past-code-critiques</link>
+      <guid isPermaLink="false">urn:prompt-collection:lint-rules-from-past-code-critiques</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Agents keep writing the same JS or TS code issues that you already corrected in past sessions.&lt;/p&gt;&lt;pre&gt;Analyze my past agent transcripts and find where I critiqued code issues. Create an oxlint plugin for all the issues, then fix and validate them individually.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/aidenybai/status/2128167177929081303"&gt;@aidenybai&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Agent workflows and retrospectives</category>
+      <category>lint</category>
+      <category>oxlint</category>
+      <category>transcripts</category>
+      <category>code-quality</category>
+      <category>javascript</category>
+    </item>
+    <item>
       <title>Replace agent-facing text with code, then prove what to keep</title>
       <link>https://goodprompts.bot/prompts/replace-agent-text-with-code-and-evals</link>
       <guid isPermaLink="false">urn:prompt-collection:replace-agent-text-with-code-and-evals</guid>
@@ -37,6 +50,19 @@
       <category>evals</category>
       <category>lints</category>
       <category>documentation</category>
+    </item>
+    <item>
+      <title>Shrink images, fonts and video for a faster LCP</title>
+      <link>https://goodprompts.bot/prompts/shrink-static-assets-and-lcp</link>
+      <guid isPermaLink="false">urn:prompt-collection:shrink-static-assets-and-lcp</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Your web app ships heavy images, fonts or video and its first paint is slow.&lt;/p&gt;&lt;pre&gt;Find every image, font, and video we ship and record the total asset weight and LCP. Convert images to WebP or AVIF at the right sizes with srcset, lazy-load anything below the fold, preload the LCP image, and subset fonts. Verify nothing looks worse, then show a before/after table.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/pontusab/status/2128423711384703020"&gt;@pontusab&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Performance</category>
+      <category>performance</category>
+      <category>images</category>
+      <category>fonts</category>
+      <category>lazy-loading</category>
+      <category>web</category>
     </item>
     <item>
       <title>Shrink the initial JS bundle and LCP</title>

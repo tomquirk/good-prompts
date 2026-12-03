@@ -7,6 +7,41 @@
   "language": "en",
   "items": [
     {
+      "id": "urn:prompt-collection:lint-rules-from-past-code-critiques",
+      "url": "https://goodprompts.bot/prompts/lint-rules-from-past-code-critiques",
+      "title": "Turn your past code critiques into oxlint rules",
+      "content_text": "Analyze my past agent transcripts and find where I critiqued code issues. Create an oxlint plugin for all the issues, then fix and validate them individually.",
+      "summary": "Agents keep writing the same JS or TS code issues that you already corrected in past sessions.",
+      "date_published": "2026-12-04T00:00:00+00:00",
+      "tags": [
+        "Agent workflows and retrospectives",
+        "lint",
+        "oxlint",
+        "transcripts",
+        "code-quality",
+        "javascript"
+      ],
+      "_prompt": {
+        "id": "lint-rules-from-past-code-critiques",
+        "category": "Agent workflows and retrospectives",
+        "use_when": "Agents keep writing the same JS or TS code issues that you already corrected in past sessions.",
+        "scope": "project",
+        "added_on": "2026-12-04",
+        "source": {
+          "url": "https://x.com/aidenybai/status/2128167177929081303",
+          "author": "@aidenybai",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/aidenybai/status/2128167177929081303",
+      "authors": [
+        {
+          "name": "@aidenybai"
+        }
+      ]
+    },
+    {
       "id": "urn:prompt-collection:replace-agent-text-with-code-and-evals",
       "url": "https://goodprompts.bot/prompts/replace-agent-text-with-code-and-evals",
       "title": "Replace agent-facing text with code, then prove what to keep",
@@ -38,6 +73,41 @@
       "authors": [
         {
           "name": "@poteto"
+        }
+      ]
+    },
+    {
+      "id": "urn:prompt-collection:shrink-static-assets-and-lcp",
+      "url": "https://goodprompts.bot/prompts/shrink-static-assets-and-lcp",
+      "title": "Shrink images, fonts and video for a faster LCP",
+      "content_text": "Find every image, font, and video we ship and record the total asset weight and LCP. Convert images to WebP or AVIF at the right sizes with srcset, lazy-load anything below the fold, preload the LCP image, and subset fonts. Verify nothing looks worse, then show a before/after table.",
+      "summary": "Your web app ships heavy images, fonts or video and its first paint is slow.",
+      "date_published": "2026-12-04T00:00:00+00:00",
+      "tags": [
+        "Performance",
+        "performance",
+        "images",
+        "fonts",
+        "lazy-loading",
+        "web"
+      ],
+      "_prompt": {
+        "id": "shrink-static-assets-and-lcp",
+        "category": "Performance",
+        "use_when": "Your web app ships heavy images, fonts or video and its first paint is slow.",
+        "scope": "project",
+        "added_on": "2026-12-04",
+        "source": {
+          "url": "https://x.com/pontusab/status/2128423711384703020",
+          "author": "@pontusab",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/pontusab/status/2128423711384703020",
+      "authors": [
+        {
+          "name": "@pontusab"
         }
       ]
     },
