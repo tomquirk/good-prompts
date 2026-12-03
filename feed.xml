@@ -7,6 +7,38 @@
     <language>en</language>
     <atom:link href="https://goodprompts.bot/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Replace agent-facing text with code, then prove what to keep</title>
+      <link>https://goodprompts.bot/prompts/replace-agent-text-with-code-and-evals</link>
+      <guid isPermaLink="false">urn:prompt-collection:replace-agent-text-with-code-and-evals</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Your AGENTS.md, skills, or cursor rules have grown and you want to replace prose with enforceable checks, then keep only the text that actually helps.&lt;/p&gt;&lt;pre&gt;Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.
+
+1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:
+   - Restates code or types (delete)
+   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)
+   - Irreducible judgment call (candidate to keep, only if concise)
+
+2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.
+
+3. Run a blinded ablation eval before keeping any remaining instructions/skills:
+   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.
+   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).
+   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:
+     - A: full current instructions/skills
+     - B: domain-only instructions
+     - C: minimal root instructions only (0 skills/extra docs)
+   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).
+   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.
+
+4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/poteto/status/2128595523787431957"&gt;@poteto&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Agent workflows and retrospectives</category>
+      <category>agents</category>
+      <category>skills</category>
+      <category>evals</category>
+      <category>lints</category>
+      <category>documentation</category>
+    </item>
+    <item>
       <title>Shrink the initial JS bundle and LCP</title>
       <link>https://goodprompts.bot/prompts/shrink-initial-js-and-lcp</link>
       <guid isPermaLink="false">urn:prompt-collection:shrink-initial-js-and-lcp</guid>
