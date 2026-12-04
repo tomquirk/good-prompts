@@ -11,7 +11,7 @@ Each run, pick one prompt from the [Good Prompts](https://github.com/tomquirk/go
 
 ## 1. Read the feed
 
-Fetch `https://raw.githubusercontent.com/tomquirk/good-prompts/main/feed.json` (JSON Feed 1.1). For each item:
+Fetch `https://goodprompts.bot/feed.json` (JSON Feed 1.1). For each item:
 - `_prompt.id` is the stable prompt id. Use it for the seen list, not the URL, because one tweet can hold several prompts.
 - `content_text` is the prompt.
 - `title`, `summary` (when to use it), `tags`, `_prompt.category` and `_prompt.scope` describe it. `project` means it runs inside a repo, and `machine` means it runs on the computer itself.
@@ -44,7 +44,7 @@ Keep it short:
 > <content_text exactly as written>
 > ```
 >
-> From <author> · <popularity> · [source](<external_url>) · More at https://good-prompts.vercel.app
+> From <author> · <popularity> · [source](<external_url>) · More at https://goodprompts.bot
 >
 > Want me to run it?
 

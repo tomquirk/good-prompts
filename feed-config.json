@@ -1,5 +1,5 @@
 {
-  "base_url": "https://raw.githubusercontent.com/tomquirk/good-prompts/main",
-  "home_url": "https://github.com/tomquirk/good-prompts",
-  "catalog_url": "https://github.com/tomquirk/good-prompts/blob/main/PROMPTS.md"
+  "base_url": "https://goodprompts.bot",
+  "home_url": "https://goodprompts.bot/",
+  "item_url": "https://goodprompts.bot/prompts/{id}"
 }

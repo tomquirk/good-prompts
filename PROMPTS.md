@@ -429,6 +429,24 @@ Source: [@tomquirkdev](https://x.com/tomquirkdev/status/2125360401995153538) (ve
 
 Quoted post: [https://x.com/calebporzio/status/2125275327073001658](https://x.com/calebporzio/status/2125275327073001658) (verified)
 
+<a id="find-and-fix-layout-shift"></a>
+
+### Find and fix every layout shift
+
+Content in your web app jumps while it loads or after you interact with it.
+
+```text
+Load every page in my app with a slow connection and cache disabled, at mobile and desktop widths.
+
+Record every layout shift: content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates.
+
+Then click through the main flows and check for shifts after interaction too, not just on load. Fix the cause of each one, not the symptom. Reserve space, set dimensions, use tabular numbers, and keep skeletons the same size as the content they stand in for.
+
+Record a before and after video of every fix so I can see the jump is gone, and send me a list of what you changed and why.
+```
+
+Source: [@emilkowalski](https://x.com/emilkowalski/status/2127799873571336547) (verified)
+
 ## Performance
 
 <a id="select-database-fields"></a>
@@ -588,6 +606,54 @@ make this 100x faster
 ```
 
 Source: [@poteto](https://x.com/poteto/status/2126754224843473374) (verified)
+
+<a id="optimise-dockerfile-layer-caching"></a>
+
+### Optimise a Dockerfile for layer caching
+
+Small code changes force slow, full Docker image rebuilds.
+
+```text
+Review my Dockerfile and optimise it for layer caching. Minimise invalidation so small changes don't force full rebuilds.
+```
+
+Source: [@DanielLockyer](https://x.com/DanielLockyer/status/2127105345688359231) (verified)
+
+<a id="find-missing-indexes-n-plus-1"></a>
+
+### Find missing indexes, N+1 queries and full table scans
+
+API endpoints are slow and you suspect missing indexes, N+1 queries or full table scans.
+
+```text
+Go through my API routes and trace every database query they run. Find the tables that are missing indexes, any N+1 queries and anything that does a full table scan, then add the right indexes so the slow endpoints get faster
+```
+
+Source: [@pontusab](https://x.com/pontusab/status/2127465377127178293) (verified)
+
+<a id="shrink-initial-js-and-lcp"></a>
+
+### Shrink the initial JS bundle and LCP
+
+Your web app ships too much JavaScript up front or its first paint is slow.
+
+```text
+Do a production build and record the gzipped initial JS and LCP. Find the biggest dependencies and routes, then lazy-load anything not needed on first paint and prefetch it on hover. Verify nothing breaks, then show a before/after table.
+```
+
+Source: [@pontusab](https://x.com/pontusab/status/2128231120923967979) (verified)
+
+<a id="shrink-static-assets-and-lcp"></a>
+
+### Shrink images, fonts and video for a faster LCP
+
+Your web app ships heavy images, fonts or video and its first paint is slow.
+
+```text
+Find every image, font, and video we ship and record the total asset weight and LCP. Convert images to WebP or AVIF at the right sizes with srcset, lazy-load anything below the fold, preload the LCP image, and subset fonts. Verify nothing looks worse, then show a before/after table.
+```
+
+Source: [@pontusab](https://x.com/pontusab/status/2128423711384703020) (verified)
 
 ## Security and system cleanup
 
@@ -1002,28 +1068,48 @@ Back up every file before touching it. Apply nothing until I approve.
 
 Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2103469567964254587) (verified)
 
-<a id="mcp-tasks-elicitation-audit"></a>
+<a id="replace-agent-text-with-code-and-evals"></a>
 
-### Audit your MCP servers for long-running tasks and unconfirmed destructive actions
+### Replace agent-facing text with code, then prove what to keep
 
-You want to know which connected MCP servers or your own MCP code still run irreversible actions without asking, or block on long-running tools instead of returning tasks.
+Your AGENTS.md, skills, or cursor rules have grown and you want to replace prose with enforceable checks, then keep only the text that actually helps.
 
 ```text
-Read the MCP tasks and elicitation sections of this doc: https://code.claude.com/docs/en/mcp
+Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.
 
-Then check the MCP servers I'm connected to, and any MCP server code in this repo (say so if there isn't any). Find three kinds of problems:
-1. Tools that run for minutes (builds, test runs, exports, research): for my own code, tell me how to make them return a task; for other people's servers, tell me whether they support tasks.
-2. Tools that fill in missing parameters on their own, or do something irreversible without confirming: they should ask me first through an elicitation. If an Elicitation hook I've set up would confirm these for me automatically, flag that too.
-3. Anything in my setup that keeps tasks from working: go through the conditions the doc lists one by one, including version, environment variables, third-party providers, subagents and claude -p.
+1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:
+   - Restates code or types (delete)
+   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)
+   - Irreducible judgment call (candidate to keep, only if concise)
 
-For each problem, name the tool or setting, what happens now, and the smallest change.
+2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.
 
-Show me your recommendations first. Don't change anything yet.
+3. Run a blinded ablation eval before keeping any remaining instructions/skills:
+   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.
+   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).
+   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:
+     - A: full current instructions/skills
+     - B: domain-only instructions
+     - C: minimal root instructions only (0 skills/extra docs)
+   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).
+   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.
+
+4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.
 ```
 
-Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2125302499548750250) (verified)
+Source: [@poteto](https://x.com/poteto/status/2128595523787431957) (verified)
 
-Anthropic MCP update post: [https://claude.com/blog/skills-over-mcp-tasks-and-more](https://claude.com/blog/skills-over-mcp-tasks-and-more) (unverified)
+<a id="lint-rules-from-past-code-critiques"></a>
+
+### Turn your past code critiques into oxlint rules
+
+Agents keep writing the same JS or TS code issues that you already corrected in past sessions.
+
+```text
+Analyze my past agent transcripts and find where I critiqued code issues. Create an oxlint plugin for all the issues, then fix and validate them individually.
+```
+
+Source: [@aidenybai](https://x.com/aidenybai/status/2128167177929081303) (verified)
 
 ## Product
 

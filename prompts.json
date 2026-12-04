@@ -1028,6 +1028,150 @@
       }
     },
     {
+      "id": "optimise-dockerfile-layer-caching",
+      "title": "Optimise a Dockerfile for layer caching",
+      "category": "Performance",
+      "tags": [
+        "docker",
+        "build",
+        "caching",
+        "performance"
+      ],
+      "use_when": "Small code changes force slow, full Docker image rebuilds.",
+      "scope": "project",
+      "added_on": "2026-11-30",
+      "prompt": "Review my Dockerfile and optimise it for layer caching. Minimise invalidation so small changes don't force full rebuilds.",
+      "source": {
+        "url": "https://x.com/DanielLockyer/status/2127105345688359231",
+        "author": "@DanielLockyer",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "find-missing-indexes-n-plus-1",
+      "title": "Find missing indexes, N+1 queries and full table scans",
+      "category": "Performance",
+      "tags": [
+        "database",
+        "indexes",
+        "queries",
+        "performance",
+        "api"
+      ],
+      "use_when": "API endpoints are slow and you suspect missing indexes, N+1 queries or full table scans.",
+      "scope": "project",
+      "added_on": "2026-12-01",
+      "prompt": "Go through my API routes and trace every database query they run. Find the tables that are missing indexes, any N+1 queries and anything that does a full table scan, then add the right indexes so the slow endpoints get faster",
+      "source": {
+        "url": "https://x.com/pontusab/status/2127465377127178293",
+        "author": "@pontusab",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "find-and-fix-layout-shift",
+      "title": "Find and fix every layout shift",
+      "category": "Design and experience",
+      "tags": [
+        "layout-shift",
+        "ui",
+        "browser",
+        "performance"
+      ],
+      "use_when": "Content in your web app jumps while it loads or after you interact with it.",
+      "scope": "project",
+      "added_on": "2026-12-02",
+      "prompt": "Load every page in my app with a slow connection and cache disabled, at mobile and desktop widths.\n\nRecord every layout shift: content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates.\n\nThen click through the main flows and check for shifts after interaction too, not just on load. Fix the cause of each one, not the symptom. Reserve space, set dimensions, use tabular numbers, and keep skeletons the same size as the content they stand in for.\n\nRecord a before and after video of every fix so I can see the jump is gone, and send me a list of what you changed and why.",
+      "source": {
+        "url": "https://x.com/emilkowalski/status/2127799873571336547",
+        "author": "@emilkowalski",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "shrink-initial-js-and-lcp",
+      "title": "Shrink the initial JS bundle and LCP",
+      "category": "Performance",
+      "tags": [
+        "performance",
+        "bundle-size",
+        "lazy-loading",
+        "web"
+      ],
+      "use_when": "Your web app ships too much JavaScript up front or its first paint is slow.",
+      "scope": "project",
+      "added_on": "2026-12-03",
+      "prompt": "Do a production build and record the gzipped initial JS and LCP. Find the biggest dependencies and routes, then lazy-load anything not needed on first paint and prefetch it on hover. Verify nothing breaks, then show a before/after table.",
+      "source": {
+        "url": "https://x.com/pontusab/status/2128231120923967979",
+        "author": "@pontusab",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "replace-agent-text-with-code-and-evals",
+      "title": "Replace agent-facing text with code, then prove what to keep",
+      "category": "Agent workflows and retrospectives",
+      "tags": [
+        "agents",
+        "skills",
+        "evals",
+        "lints",
+        "documentation"
+      ],
+      "use_when": "Your AGENTS.md, skills, or cursor rules have grown and you want to replace prose with enforceable checks, then keep only the text that actually helps.",
+      "scope": "project",
+      "added_on": "2026-12-04",
+      "prompt": "Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.\n\n1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:\n   - Restates code or types (delete)\n   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)\n   - Irreducible judgment call (candidate to keep, only if concise)\n\n2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.\n\n3. Run a blinded ablation eval before keeping any remaining instructions/skills:\n   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.\n   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).\n   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:\n     - A: full current instructions/skills\n     - B: domain-only instructions\n     - C: minimal root instructions only (0 skills/extra docs)\n   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).\n   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.\n\n4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.",
+      "source": {
+        "url": "https://x.com/poteto/status/2128595523787431957",
+        "author": "@poteto",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "shrink-static-assets-and-lcp",
+      "title": "Shrink images, fonts and video for a faster LCP",
+      "category": "Performance",
+      "tags": [
+        "performance",
+        "images",
+        "fonts",
+        "lazy-loading",
+        "web"
+      ],
+      "use_when": "Your web app ships heavy images, fonts or video and its first paint is slow.",
+      "scope": "project",
+      "added_on": "2026-12-04",
+      "prompt": "Find every image, font, and video we ship and record the total asset weight and LCP. Convert images to WebP or AVIF at the right sizes with srcset, lazy-load anything below the fold, preload the LCP image, and subset fonts. Verify nothing looks worse, then show a before/after table.",
+      "source": {
+        "url": "https://x.com/pontusab/status/2128423711384703020",
+        "author": "@pontusab",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "lint-rules-from-past-code-critiques",
+      "title": "Turn your past code critiques into oxlint rules",
+      "category": "Agent workflows and retrospectives",
+      "tags": [
+        "lint",
+        "oxlint",
+        "transcripts",
+        "code-quality",
+        "javascript"
+      ],
+      "use_when": "Agents keep writing the same JS or TS code issues that you already corrected in past sessions.",
+      "scope": "project",
+      "added_on": "2026-12-04",
+      "prompt": "Analyze my past agent transcripts and find where I critiqued code issues. Create an oxlint plugin for all the issues, then fix and validate them individually.",
+      "source": {
+        "url": "https://x.com/aidenybai/status/2128167177929081303",
+        "author": "@aidenybai",
+        "status": "verified"
+      }
+    },
+    {
       "id": "mcp-tasks-elicitation-audit",
       "title": "Audit your MCP servers for long-running tasks and unconfirmed destructive actions",
       "category": "Agent workflows and retrospectives",
