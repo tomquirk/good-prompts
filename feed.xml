@@ -7,6 +7,38 @@
     <language>en</language>
     <atom:link href="https://goodprompts.bot/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Map where your code relies on crypto that quantum computers break</title>
+      <link>https://goodprompts.bot/prompts/post-quantum-crypto-inventory</link>
+      <guid isPermaLink="false">urn:prompt-collection:post-quantum-crypto-inventory</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You want a read-only list of the RSA, ECC and Diffie-Hellman use in a project and what to replace it with.&lt;/p&gt;&lt;pre&gt;Read-only. Map every place this project relies on RSA, ECC or Diffie-Hellman: code, config, dependencies, key and cert files. Give each one a row: file:line, what it protects, post-quantum replacement (ML-KEM or ML-DSA), and &amp;#x27;swap now&amp;#x27; or &amp;#x27;wait for library&amp;#x27;. Put long-lived secrets first, since anything recorded today can be decrypted later. Flag SHA-1 and MD5 separately as old cleanup, and AES-128 as a move to AES-256. Last, list what lives outside the repo: CDN TLS, KMS, auth provider.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/Voxyz_ai/status/2128375843487408461"&gt;@Voxyz_ai&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Security and system cleanup</category>
+      <category>security</category>
+      <category>cryptography</category>
+      <category>post-quantum</category>
+      <category>audit</category>
+    </item>
+    <item>
+      <title>Polish your whole app in five skill passes (summary)</title>
+      <link>https://goodprompts.bot/prompts/polish-app-five-skill-workflow</link>
+      <guid isPermaLink="false">urn:prompt-collection:polish-app-five-skill-workflow</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Editorial summary; follow the source link for the full prompt.&lt;/p&gt;&lt;p&gt;You want one pass that hardens your UI against worst-case data, layout shift, mobile quirks, rough animations and small details.&lt;/p&gt;&lt;pre&gt;Install Emil Kowalski&amp;#x27;s skills first (`npx skills@latest add emilkowalski/skills`), then chain all five steps with one prompt:
+
+run /break-ui, /fix-layout-shift, /mobile-native, /review-animations, and /emil-design-eng on this app, in that order. Apply each one&amp;#x27;s fixes before starting the next.
+
+The steps: break the UI with worst-case data (long names, empty lists, huge counts), stop it from jumping on load and after clicks, make it feel right on a phone (no zooming inputs, sticky hovers or content under the home indicator), review every animation for easing, duration, origin, interruption and reduced motion, then fix the remaining details such as press states, tooltip delays and alignment.
+
+This is an editorial summary. Read the linked page for the complete workflow.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/emilkowalski/status/2128512313087201314"&gt;@emilkowalski&lt;/a&gt; (verified)&lt;/p&gt;&lt;p&gt;Full workflow: &lt;a href="https://aiforui.dev/polish"&gt;https://aiforui.dev/polish&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Design and experience</category>
+      <category>ui</category>
+      <category>polish</category>
+      <category>layout-shift</category>
+      <category>mobile</category>
+      <category>animation</category>
+      <category>skills</category>
+    </item>
+    <item>
       <title>Turn your past code critiques into oxlint rules</title>
       <link>https://goodprompts.bot/prompts/lint-rules-from-past-code-critiques</link>
       <guid isPermaLink="false">urn:prompt-collection:lint-rules-from-past-code-critiques</guid>

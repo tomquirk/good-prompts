@@ -1172,6 +1172,36 @@
       }
     },
     {
+      "id": "polish-app-five-skill-workflow",
+      "title": "Polish your whole app in five skill passes (summary)",
+      "category": "Design and experience",
+      "tags": [
+        "ui",
+        "polish",
+        "layout-shift",
+        "mobile",
+        "animation",
+        "skills"
+      ],
+      "use_when": "You want one pass that hardens your UI against worst-case data, layout shift, mobile quirks, rough animations and small details.",
+      "scope": "project",
+      "added_on": "2026-12-05",
+      "text_kind": "summary",
+      "prompt": "Install Emil Kowalski's skills first (`npx skills@latest add emilkowalski/skills`), then chain all five steps with one prompt:\n\nrun /break-ui, /fix-layout-shift, /mobile-native, /review-animations, and /emil-design-eng on this app, in that order. Apply each one's fixes before starting the next.\n\nThe steps: break the UI with worst-case data (long names, empty lists, huge counts), stop it from jumping on load and after clicks, make it feel right on a phone (no zooming inputs, sticky hovers or content under the home indicator), review every animation for easing, duration, origin, interruption and reduced motion, then fix the remaining details such as press states, tooltip delays and alignment.\n\nThis is an editorial summary. Read the linked page for the complete workflow.",
+      "source": {
+        "url": "https://x.com/emilkowalski/status/2128512313087201314",
+        "author": "@emilkowalski",
+        "status": "verified",
+        "related_urls": [
+          {
+            "url": "https://aiforui.dev/polish",
+            "label": "Full workflow",
+            "status": "verified"
+          }
+        ]
+      }
+    },
+    {
       "id": "post-quantum-crypto-inventory",
       "title": "Map where your code relies on crypto that quantum computers break",
       "category": "Security and system cleanup",

@@ -447,6 +447,28 @@ Record a before and after video of every fix so I can see the jump is gone, and 
 
 Source: [@emilkowalski](https://x.com/emilkowalski/status/2127799873571336547) (verified)
 
+<a id="polish-app-five-skill-workflow"></a>
+
+### Polish your whole app in five skill passes (summary)
+
+You want one pass that hardens your UI against worst-case data, layout shift, mobile quirks, rough animations and small details.
+
+```text
+Install Emil Kowalski's skills first (`npx skills@latest add emilkowalski/skills`), then chain all five steps with one prompt:
+
+run /break-ui, /fix-layout-shift, /mobile-native, /review-animations, and /emil-design-eng on this app, in that order. Apply each one's fixes before starting the next.
+
+The steps: break the UI with worst-case data (long names, empty lists, huge counts), stop it from jumping on load and after clicks, make it feel right on a phone (no zooming inputs, sticky hovers or content under the home indicator), review every animation for easing, duration, origin, interruption and reduced motion, then fix the remaining details such as press states, tooltip delays and alignment.
+
+This is an editorial summary. Read the linked page for the complete workflow.
+```
+
+Editorial summary; follow the source link for the full prompt.
+
+Source: [@emilkowalski](https://x.com/emilkowalski/status/2128512313087201314) (verified)
+
+Full workflow: [https://aiforui.dev/polish](https://aiforui.dev/polish) (verified)
+
 ## Performance
 
 <a id="select-database-fields"></a>
@@ -847,6 +869,18 @@ After I apply the changes, re-run the exact same sequential benchmark and output
 ```
 
 Source: [@brunovolpato](https://x.com/brunovolpato/status/2124706066516885709) (verified)
+
+<a id="post-quantum-crypto-inventory"></a>
+
+### Map where your code relies on crypto that quantum computers break
+
+You want a read-only list of the RSA, ECC and Diffie-Hellman use in a project and what to replace it with.
+
+```text
+Read-only. Map every place this project relies on RSA, ECC or Diffie-Hellman: code, config, dependencies, key and cert files. Give each one a row: file:line, what it protects, post-quantum replacement (ML-KEM or ML-DSA), and 'swap now' or 'wait for library'. Put long-lived secrets first, since anything recorded today can be decrypted later. Flag SHA-1 and MD5 separately as old cleanup, and AES-128 as a move to AES-256. Last, list what lives outside the repo: CDN TLS, KMS, auth provider.
+```
+
+Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2128375843487408461) (verified)
 
 ## Agent workflows and retrospectives
 
