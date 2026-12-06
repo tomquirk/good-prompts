@@ -7,6 +7,49 @@
   "language": "en",
   "items": [
     {
+      "id": "urn:prompt-collection:polish-app-five-skill-workflow",
+      "url": "https://goodprompts.bot/prompts/polish-app-five-skill-workflow",
+      "title": "Polish your whole app in five skill passes (summary)",
+      "content_text": "Install Emil Kowalski's skills first (`npx skills@latest add emilkowalski/skills`), then chain all five steps with one prompt:\n\nrun /break-ui, /fix-layout-shift, /mobile-native, /review-animations, and /emil-design-eng on this app, in that order. Apply each one's fixes before starting the next.\n\nThe steps: break the UI with worst-case data (long names, empty lists, huge counts), stop it from jumping on load and after clicks, make it feel right on a phone (no zooming inputs, sticky hovers or content under the home indicator), review every animation for easing, duration, origin, interruption and reduced motion, then fix the remaining details such as press states, tooltip delays and alignment.\n\nThis is an editorial summary. Read the linked page for the complete workflow.",
+      "summary": "You want one pass that hardens your UI against worst-case data, layout shift, mobile quirks, rough animations and small details.",
+      "date_published": "2026-12-05T00:00:00+00:00",
+      "tags": [
+        "Design and experience",
+        "ui",
+        "polish",
+        "layout-shift",
+        "mobile",
+        "animation",
+        "skills"
+      ],
+      "_prompt": {
+        "id": "polish-app-five-skill-workflow",
+        "category": "Design and experience",
+        "use_when": "You want one pass that hardens your UI against worst-case data, layout shift, mobile quirks, rough animations and small details.",
+        "scope": "project",
+        "added_on": "2026-12-05",
+        "source": {
+          "url": "https://x.com/emilkowalski/status/2128512313087201314",
+          "author": "@emilkowalski",
+          "status": "verified",
+          "related_urls": [
+            {
+              "url": "https://aiforui.dev/polish",
+              "label": "Full workflow",
+              "status": "verified"
+            }
+          ]
+        },
+        "text_kind": "summary"
+      },
+      "external_url": "https://x.com/emilkowalski/status/2128512313087201314",
+      "authors": [
+        {
+          "name": "@emilkowalski"
+        }
+      ]
+    },
+    {
       "id": "urn:prompt-collection:lint-rules-from-past-code-critiques",
       "url": "https://goodprompts.bot/prompts/lint-rules-from-past-code-critiques",
       "title": "Turn your past code critiques into oxlint rules",
