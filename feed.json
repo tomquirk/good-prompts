@@ -7,6 +7,40 @@
   "language": "en",
   "items": [
     {
+      "id": "urn:prompt-collection:post-quantum-crypto-inventory",
+      "url": "https://goodprompts.bot/prompts/post-quantum-crypto-inventory",
+      "title": "Map where your code relies on crypto that quantum computers break",
+      "content_text": "Read-only. Map every place this project relies on RSA, ECC or Diffie-Hellman: code, config, dependencies, key and cert files. Give each one a row: file:line, what it protects, post-quantum replacement (ML-KEM or ML-DSA), and 'swap now' or 'wait for library'. Put long-lived secrets first, since anything recorded today can be decrypted later. Flag SHA-1 and MD5 separately as old cleanup, and AES-128 as a move to AES-256. Last, list what lives outside the repo: CDN TLS, KMS, auth provider.",
+      "summary": "You want a read-only list of the RSA, ECC and Diffie-Hellman use in a project and what to replace it with.",
+      "date_published": "2026-12-06T00:00:00+00:00",
+      "tags": [
+        "Security and system cleanup",
+        "security",
+        "cryptography",
+        "post-quantum",
+        "audit"
+      ],
+      "_prompt": {
+        "id": "post-quantum-crypto-inventory",
+        "category": "Security and system cleanup",
+        "use_when": "You want a read-only list of the RSA, ECC and Diffie-Hellman use in a project and what to replace it with.",
+        "scope": "project",
+        "added_on": "2026-12-06",
+        "source": {
+          "url": "https://x.com/Voxyz_ai/status/2128375843487408461",
+          "author": "@Voxyz_ai",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/Voxyz_ai/status/2128375843487408461",
+      "authors": [
+        {
+          "name": "@Voxyz_ai"
+        }
+      ]
+    },
+    {
       "id": "urn:prompt-collection:polish-app-five-skill-workflow",
       "url": "https://goodprompts.bot/prompts/polish-app-five-skill-workflow",
       "title": "Polish your whole app in five skill passes (summary)",
