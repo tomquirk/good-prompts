@@ -677,6 +677,18 @@ Find every image, font, and video we ship and record the total asset weight and 
 
 Source: [@pontusab](https://x.com/pontusab/status/2128423711384703020) (verified)
 
+<a id="trim-dependencies-lighter-faster"></a>
+
+### Remove, consolidate or replace your app's dependencies
+
+You want to cut library sprawl and bundle weight without giving anything up.
+
+```text
+Review all the packages/libs used in my app and identify opportunities to remove, consolidate, replace, or roll our own. The goal is to get lighter and faster with no tradeoffs.
+```
+
+Source: [@_khrus](https://x.com/_khrus/status/2127657073265819851) (verified)
+
 ## Security and system cleanup
 
 <a id="security-audit-dashboard"></a>

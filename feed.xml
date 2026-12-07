@@ -7,6 +7,18 @@
     <language>en</language>
     <atom:link href="https://goodprompts.bot/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Remove, consolidate or replace your app's dependencies</title>
+      <link>https://goodprompts.bot/prompts/trim-dependencies-lighter-faster</link>
+      <guid isPermaLink="false">urn:prompt-collection:trim-dependencies-lighter-faster</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You want to cut library sprawl and bundle weight without giving anything up.&lt;/p&gt;&lt;pre&gt;Review all the packages/libs used in my app and identify opportunities to remove, consolidate, replace, or roll our own. The goal is to get lighter and faster with no tradeoffs.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/_khrus/status/2127657073265819851"&gt;@_khrus&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Performance</category>
+      <category>dependencies</category>
+      <category>bundle-size</category>
+      <category>performance</category>
+      <category>simplification</category>
+    </item>
+    <item>
       <title>Map where your code relies on crypto that quantum computers break</title>
       <link>https://goodprompts.bot/prompts/post-quantum-crypto-inventory</link>
       <guid isPermaLink="false">urn:prompt-collection:post-quantum-crypto-inventory</guid>
