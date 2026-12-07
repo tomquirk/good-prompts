@@ -7,6 +7,40 @@
   "language": "en",
   "items": [
     {
+      "id": "urn:prompt-collection:slim-slow-heavy-tests",
+      "url": "https://goodprompts.bot/prompts/slim-slow-heavy-tests",
+      "title": "Delete or speed up your slowest, heaviest tests",
+      "content_text": "Identify the slowest, heaviest tests in my suite, why they're slow, and their purpose. If low signal, delete. Otherwise, make them lighter and faster without sacrificing correctness and enforcement.",
+      "summary": "Your test suite has grown slow and you want low-signal tests gone and the rest made faster.",
+      "date_published": "2026-12-08T00:00:00+00:00",
+      "tags": [
+        "Testing and verification",
+        "testing",
+        "performance",
+        "ci",
+        "cleanup"
+      ],
+      "_prompt": {
+        "id": "slim-slow-heavy-tests",
+        "category": "Testing and verification",
+        "use_when": "Your test suite has grown slow and you want low-signal tests gone and the rest made faster.",
+        "scope": "project",
+        "added_on": "2026-12-08",
+        "source": {
+          "url": "https://x.com/_khrus/status/2129770638068072758",
+          "author": "@_khrus",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/_khrus/status/2129770638068072758",
+      "authors": [
+        {
+          "name": "@_khrus"
+        }
+      ]
+    },
+    {
       "id": "urn:prompt-collection:trim-dependencies-lighter-faster",
       "url": "https://goodprompts.bot/prompts/trim-dependencies-lighter-faster",
       "title": "Remove, consolidate or replace your app's dependencies",
