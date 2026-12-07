@@ -1220,6 +1220,26 @@
         "author": "@Voxyz_ai",
         "status": "verified"
       }
+    },
+    {
+      "id": "trim-dependencies-lighter-faster",
+      "title": "Remove, consolidate or replace your app's dependencies",
+      "category": "Performance",
+      "tags": [
+        "dependencies",
+        "bundle-size",
+        "performance",
+        "simplification"
+      ],
+      "use_when": "You want to cut library sprawl and bundle weight without giving anything up.",
+      "scope": "project",
+      "added_on": "2026-12-08",
+      "prompt": "Review all the packages/libs used in my app and identify opportunities to remove, consolidate, replace, or roll our own. The goal is to get lighter and faster with no tradeoffs.",
+      "source": {
+        "url": "https://x.com/_khrus/status/2127657073265819851",
+        "author": "@_khrus",
+        "status": "verified"
+      }
     }
   ]
 }
