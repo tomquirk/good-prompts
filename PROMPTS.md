@@ -162,6 +162,18 @@ turn every bug we've ever fixed into a property test
 
 Source: [@poteto](https://x.com/poteto/status/2126754224843473374) (verified)
 
+<a id="slim-slow-heavy-tests"></a>
+
+### Delete or speed up your slowest, heaviest tests
+
+Your test suite has grown slow and you want low-signal tests gone and the rest made faster.
+
+```text
+Identify the slowest, heaviest tests in my suite, why they're slow, and their purpose. If low signal, delete. Otherwise, make them lighter and faster without sacrificing correctness and enforcement.
+```
+
+Source: [@_khrus](https://x.com/_khrus/status/2129770638068072758) (verified)
+
 ## Codebase audits and simplification
 
 <a id="single-source-of-truth"></a>
@@ -676,6 +688,18 @@ Find every image, font, and video we ship and record the total asset weight and 
 ```
 
 Source: [@pontusab](https://x.com/pontusab/status/2128423711384703020) (verified)
+
+<a id="trim-dependencies-lighter-faster"></a>
+
+### Remove, consolidate or replace your app's dependencies
+
+You want to cut library sprawl and bundle weight without giving anything up.
+
+```text
+Review all the packages/libs used in my app and identify opportunities to remove, consolidate, replace, or roll our own. The goal is to get lighter and faster with no tradeoffs.
+```
+
+Source: [@_khrus](https://x.com/_khrus/status/2127657073265819851) (verified)
 
 ## Security and system cleanup
 
