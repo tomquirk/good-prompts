@@ -1222,6 +1222,46 @@
       }
     },
     {
+      "id": "trim-dependencies-lighter-faster",
+      "title": "Remove, consolidate or replace your app's dependencies",
+      "category": "Performance",
+      "tags": [
+        "dependencies",
+        "bundle-size",
+        "performance",
+        "simplification"
+      ],
+      "use_when": "You want to cut library sprawl and bundle weight without giving anything up.",
+      "scope": "project",
+      "added_on": "2026-12-08",
+      "prompt": "Review all the packages/libs used in my app and identify opportunities to remove, consolidate, replace, or roll our own. The goal is to get lighter and faster with no tradeoffs.",
+      "source": {
+        "url": "https://x.com/_khrus/status/2127657073265819851",
+        "author": "@_khrus",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "slim-slow-heavy-tests",
+      "title": "Delete or speed up your slowest, heaviest tests",
+      "category": "Testing and verification",
+      "tags": [
+        "testing",
+        "performance",
+        "ci",
+        "cleanup"
+      ],
+      "use_when": "Your test suite has grown slow and you want low-signal tests gone and the rest made faster.",
+      "scope": "project",
+      "added_on": "2026-12-08",
+      "prompt": "Identify the slowest, heaviest tests in my suite, why they're slow, and their purpose. If low signal, delete. Otherwise, make them lighter and faster without sacrificing correctness and enforcement.",
+      "source": {
+        "url": "https://x.com/_khrus/status/2129770638068072758",
+        "author": "@_khrus",
+        "status": "verified"
+      }
+    },
+    {
       "id": "mcp-tasks-elicitation-audit",
       "title": "Audit your MCP servers for long-running tasks and unconfirmed destructive actions",
       "category": "Agent workflows and retrospectives",
