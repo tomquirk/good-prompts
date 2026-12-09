@@ -481,6 +481,18 @@ Source: [@emilkowalski](https://x.com/emilkowalski/status/2128512313087201314) (
 
 Full workflow: [https://aiforui.dev/polish](https://aiforui.dev/polish) (verified)
 
+<a id="remove-ai-made-design-patterns"></a>
+
+### Check your site against the patterns that make it look AI-made
+
+Your site looks generically AI-generated and you want a file-by-file list of the smallest changes that fix it, before anything is edited.
+
+```text
+Read the frontend-design skill in anthropics/skills (https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) and check my current site against every pattern it calls out, one by one. For each one, tell me which file it's in and suggest the smallest change needed. Show me the recommendations first. Don't modify anything yet.
+```
+
+Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2129954085780812197) (verified)
+
 ## Performance
 
 <a id="select-database-fields"></a>
@@ -1168,6 +1180,62 @@ Analyze my past agent transcripts and find where I critiqued code issues. Create
 ```
 
 Source: [@aidenybai](https://x.com/aidenybai/status/2128167177929081303) (verified)
+
+<a id="harden-codebase-against-agent-mistakes"></a>
+
+### Audit how to make your codebase harder for agents to break
+
+Agents keep repeating mistakes in your repo and you want a prioritized plan of checks, tests and structure that stop them for good.
+
+```text
+Study this entire codebase and determine how we can make it harder for AI agents to introduce mistakes.
+
+1. Codebase architecture
+
+Look for unclear module boundaries, weak type systems, duplicate implementations and legacy code that agents could mistake for the correct way to implement something.
+
+2. Static analysis
+
+Find opportunities to enforce architectural rules, dependency boundaries and coding conventions through automated checks.
+
+3. Testing
+
+Identify behaviors that lack coverage, tests that give false confidence and areas that would benefit from integration, property-based, differential or mutation testing.
+
+4. Formal verification
+
+Identify critical logic that could benefit from model checking, mathematical proofs or explicit contracts. Research tools like TLA+, Lean and Z3 where applicable.
+
+5. Runtime correctness
+
+Find assumptions we could enforce through assertions, invariants, deterministic simulation and runtime verification. Review how we detect failures in production.
+
+6. Feedback loops
+
+Audit CI, build reproducibility, sandboxing and test execution times. Find ways to shorten the time between an agent making a mistake and discovering it.
+
+7. Agent instructions
+
+Review our rules, skills and prompts. Determine which instructions could be enforced programmatically and which genuinely require model judgment. Design evals for the latter.
+
+8. Historical failures
+
+Study previous bugs, regressions and failed implementations. Determine which of the above techniques could have prevented them.
+
+For every recommendation:
+
+- Reference the relevant files
+- Explain the problem it solves
+- Recommend specific tools or techniques
+- Estimate implementation effort
+- Define how to verify the improvement
+
+Finish with a prioritized implementation roadmap based on reliability, token efficiency and engineering effort.
+
+Do not change any code until I've reviewed the findings.
+```
+
+Source: [@Layton_Gott](https://x.com/Layton_Gott/status/2130120800783266017) (verified)
 
 ## Product
 
