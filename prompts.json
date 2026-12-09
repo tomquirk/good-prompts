@@ -1262,6 +1262,48 @@
       }
     },
     {
+      "id": "harden-codebase-against-agent-mistakes",
+      "title": "Audit how to make your codebase harder for agents to break",
+      "category": "Agent workflows and retrospectives",
+      "tags": [
+        "agents",
+        "guardrails",
+        "static-analysis",
+        "testing",
+        "formal-verification",
+        "audit"
+      ],
+      "use_when": "Agents keep repeating mistakes in your repo and you want a prioritized plan of checks, tests and structure that stop them for good.",
+      "scope": "project",
+      "added_on": "2026-12-09",
+      "prompt": "Study this entire codebase and determine how we can make it harder for AI agents to introduce mistakes.\n\n1. Codebase architecture\n\nLook for unclear module boundaries, weak type systems, duplicate implementations and legacy code that agents could mistake for the correct way to implement something.\n\n2. Static analysis\n\nFind opportunities to enforce architectural rules, dependency boundaries and coding conventions through automated checks.\n\n3. Testing\n\nIdentify behaviors that lack coverage, tests that give false confidence and areas that would benefit from integration, property-based, differential or mutation testing.\n\n4. Formal verification\n\nIdentify critical logic that could benefit from model checking, mathematical proofs or explicit contracts. Research tools like TLA+, Lean and Z3 where applicable.\n\n5. Runtime correctness\n\nFind assumptions we could enforce through assertions, invariants, deterministic simulation and runtime verification. Review how we detect failures in production.\n\n6. Feedback loops\n\nAudit CI, build reproducibility, sandboxing and test execution times. Find ways to shorten the time between an agent making a mistake and discovering it.\n\n7. Agent instructions\n\nReview our rules, skills and prompts. Determine which instructions could be enforced programmatically and which genuinely require model judgment. Design evals for the latter.\n\n8. Historical failures\n\nStudy previous bugs, regressions and failed implementations. Determine which of the above techniques could have prevented them.\n\nFor every recommendation:\n\n- Reference the relevant files\n- Explain the problem it solves\n- Recommend specific tools or techniques\n- Estimate implementation effort\n- Define how to verify the improvement\n\nFinish with a prioritized implementation roadmap based on reliability, token efficiency and engineering effort.\n\nDo not change any code until I've reviewed the findings.",
+      "source": {
+        "url": "https://x.com/Layton_Gott/status/2130120800783266017",
+        "author": "@Layton_Gott",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "remove-ai-made-design-patterns",
+      "title": "Check your site against the patterns that make it look AI-made",
+      "category": "Design and experience",
+      "tags": [
+        "design",
+        "frontend",
+        "ui",
+        "review"
+      ],
+      "use_when": "Your site looks generically AI-generated and you want a file-by-file list of the smallest changes that fix it, before anything is edited.",
+      "scope": "project",
+      "added_on": "2026-12-09",
+      "prompt": "Read the frontend-design skill in anthropics/skills (https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) and check my current site against every pattern it calls out, one by one. For each one, tell me which file it's in and suggest the smallest change needed. Show me the recommendations first. Don't modify anything yet.",
+      "source": {
+        "url": "https://x.com/Voxyz_ai/status/2129954085780812197",
+        "author": "@Voxyz_ai",
+        "status": "verified"
+      }
+    },
+    {
       "id": "expo-flow-ux-and-performance-agents",
       "title": "Have a UX agent and a performance agent fix one key flow in your Expo app",
       "category": "Performance",
