@@ -481,6 +481,18 @@ Source: [@emilkowalski](https://x.com/emilkowalski/status/2128512313087201314) (
 
 Full workflow: [https://aiforui.dev/polish](https://aiforui.dev/polish) (verified)
 
+<a id="remove-ai-made-design-patterns"></a>
+
+### Check your site against the patterns that make it look AI-made
+
+Your site looks generically AI-generated and you want a file-by-file list of the smallest changes that fix it, before anything is edited.
+
+```text
+Read the frontend-design skill in anthropics/skills (https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) and check my current site against every pattern it calls out, one by one. For each one, tell me which file it's in and suggest the smallest change needed. Show me the recommendations first. Don't modify anything yet.
+```
+
+Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2129954085780812197) (verified)
+
 ## Performance
 
 <a id="select-database-fields"></a>
