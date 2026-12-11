@@ -1302,6 +1302,26 @@
         "author": "@Voxyz_ai",
         "status": "verified"
       }
+    },
+    {
+      "id": "exclude-code-folders-from-spotlight",
+      "title": "Stop Spotlight from indexing your repos and AI coding app folders",
+      "category": "Security and system cleanup",
+      "tags": [
+        "macos",
+        "spotlight",
+        "performance",
+        "cleanup"
+      ],
+      "use_when": "Your Mac burns CPU, battery and SSD writes re-indexing repos, worktrees, node_modules and AI coding app data with Spotlight.",
+      "scope": "machine",
+      "added_on": "2026-12-12",
+      "prompt": "Audit my Mac with `mdfind` to find which code/repo folders, worktrees, and AI coding app folders (Claude, Codex, T3 Code, Cursor, Antigravity, etc., including heavy ones in ~/Library/Application Support) are actively being indexed by Spotlight. Skip hidden dotfiles already at 0, and show me the indexed file counts.\n\nThen exclude the noisy folders via System Settings → Spotlight → Search Privacy (use Computer Use to do it if available; otherwise give me the exact paths to add). Do not rename folders to `.noindex` or use `.metadata_never_index`.\n\nFinally, verify with `mdfind` that all excluded folders drop to 0 indexed files while `/Applications` stays searchable.",
+      "source": {
+        "url": "https://x.com/NicolasZu/status/2131267717785153752",
+        "author": "@NicolasZu",
+        "status": "verified"
+      }
     }
   ]
 }
