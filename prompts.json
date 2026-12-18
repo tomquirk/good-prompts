@@ -1302,6 +1302,26 @@
         "author": "@Voxyz_ai",
         "status": "verified"
       }
+    },
+    {
+      "id": "diagnose-optimize-mac-read-only",
+      "title": "Diagnose why your Mac is slow, read-only, before changing anything",
+      "category": "Security and system cleanup",
+      "tags": [
+        "macos",
+        "performance",
+        "diagnostics",
+        "read-only"
+      ],
+      "use_when": "Your Mac feels slow and you want an agent to measure memory, network, browsers, login items, storage and system services, then wait for your approval before touching anything.",
+      "scope": "machine",
+      "added_on": "2026-12-10",
+      "prompt": "Diagnose and optimize my Mac within safe limits for an everyday user.\n\nStart in READ ONLY mode. Do NOT change anything without my explicit approval.\n\nFirst, tell me my Mac model, chip (Apple Silicon or Intel), RAM and macOS version, and tailor everything to that.\n\nAnalyze these 6 areas:\n\n1. HARDWARE AND PERFORMANCE\nMemory pressure (memory_pressure, vm_stat), swap usage, CPU and GPU heavy processes, thermal state, SSD health (diskutil info), and on laptops, battery health and cycle count (system_profiler SPPowerDataType).\n\n2. NETWORK\nWi-Fi signal and link speed, responsiveness and bufferbloat (networkQuality), DNS latency, VPN or proxy slowdowns, and apps using bandwidth in the background.\n\n3. SAFARI AND CHROME\nMemory use per tab and extension, unused extensions, oversized caches, and helper processes running in the background.\n\n4. LOGIN ITEMS AND BACKGROUND TASKS\nEverything in Login Items and \"Allow in the Background,\" plus LaunchAgents and LaunchDaemons. Classify each as keep, review or safe to disable. Tell me which app each one belongs to.\n\n5. STORAGE\nLarge caches, old iOS backups, Downloads clutter, Time Machine local snapshots (tmutil listlocalsnapshots /) and anything taking unusual space.\n\n6. SYSTEM SERVICES\nSpotlight indexing loops, iCloud sync stuck in a loop, kernel_task spikes, and anything restarting over and over in the logs.\n\nSTRICT SAFETY RULES:\n\n• Never disable System Integrity Protection, Gatekeeper, FileVault, XProtect or the firewall.\n• Never turn off macOS security updates.\n• Never delete personal files, photos, Keychain items, cookies or login sessions.\n• Never run sudo commands without showing me the exact command and why.\n• Confirm I have a recent Time Machine backup before making any change.\n• Write down every change so it can be undone, with exact undo steps.\n• Benchmark before and after under the same conditions.\n• No risky tweaks: no terminal hacks that disable core macOS features.\n\nFirst, give me a diagnostic report with recommendations sorted into:\n\n1. Low risk changes\n2. Changes that need my confirmation\n3. Things I should do manually in System Settings\n\nThen STOP and wait for my approval before doing anything.",
+      "source": {
+        "url": "https://x.com/cyrilXBT/status/2130648932166566133",
+        "author": "@cyrilXBT",
+        "status": "verified"
+      }
     }
   ]
 }
