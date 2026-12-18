@@ -1302,6 +1302,28 @@
         "author": "@Voxyz_ai",
         "status": "verified"
       }
+    },
+    {
+      "id": "expo-flow-ux-and-performance-agents",
+      "title": "Have a UX agent and a performance agent fix one key flow in your Expo app",
+      "category": "Performance",
+      "tags": [
+        "expo",
+        "mobile",
+        "ux",
+        "performance",
+        "agents",
+        "verification"
+      ],
+      "use_when": "You have an Expo app and want its most important user flow made smoother and faster, with before-and-after evidence in a PR.",
+      "scope": "project",
+      "added_on": "2026-12-09",
+      "prompt": "Look at the Expo app I've been working on in [repo]. Identify its three most important user flows. Use usage data if you have it. Otherwise, tell me what you based your choices on. Show me the three and wait for me to pick one.\n\nOnce I pick, give the flow to two agents. Have them start from the same build and test data in Expo Simulators.\n\nHave the UX agent walk through the flow, watch the replay, and fix the friction it finds. Look for places where someone has to guess what to do next, enter something twice, backtrack, or wonder whether an action worked.\n\nHave the performance agent profile the same flow. Measure how long the app takes to respond to input and how long the task takes to finish. Use traces or timing data to find what's causing delays, then fix the bottlenecks.\n\nTest each change separately against the original build under the same conditions. For each fix, show me what changed with before-and-after recordings and the relevant numbers. Repeat timing tests across several runs. Then run the full flow with the fixes together and check that the user can still complete the task.\n\nOpen a PR with the improvements you verified. Include the recordings and measurements, and flag anything I should know before merging.",
+      "source": {
+        "url": "https://x.com/expo/status/2129961301510181302",
+        "author": "@expo",
+        "status": "verified"
+      }
     }
   ]
 }
