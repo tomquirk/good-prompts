@@ -1302,6 +1302,26 @@
         "author": "@Voxyz_ai",
         "status": "verified"
       }
+    },
+    {
+      "id": "review-agent-chat-history",
+      "title": "Review 30 days of your coding agent chats for habits and mistakes",
+      "category": "Agent workflows and retrospectives",
+      "tags": [
+        "sessions",
+        "retrospective",
+        "habits",
+        "prompts"
+      ],
+      "use_when": "You want to see what you do well and keep repeating when working with coding agents, and how to rewrite your prompts.",
+      "scope": "machine",
+      "added_on": "2026-12-20",
+      "prompt": "Read 30 days of my local Codex and Claude Code chats. What do I do well? What do I keep repeating? Tell my mistakes apart from agent errors and changes of mind. Show counts, redacted examples and 3 prompt rewrites.",
+      "source": {
+        "url": "https://x.com/paolino/status/2134316944102736369",
+        "author": "@paolino",
+        "status": "verified"
+      }
     }
   ]
 }
