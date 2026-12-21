@@ -7,6 +7,177 @@
   "language": "en",
   "items": [
     {
+      "id": "urn:prompt-collection:review-agent-chat-history",
+      "url": "https://goodprompts.bot/prompts/review-agent-chat-history",
+      "title": "Review 30 days of your coding agent chats for habits and mistakes",
+      "content_text": "Read 30 days of my local Codex and Claude Code chats. What do I do well? What do I keep repeating? Tell my mistakes apart from agent errors and changes of mind. Show counts, redacted examples and 3 prompt rewrites.",
+      "summary": "You want to see what you do well and keep repeating when working with coding agents, and how to rewrite your prompts.",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "tags": [
+        "Agent workflows and retrospectives",
+        "sessions",
+        "retrospective",
+        "habits",
+        "prompts"
+      ],
+      "_prompt": {
+        "id": "review-agent-chat-history",
+        "category": "Agent workflows and retrospectives",
+        "use_when": "You want to see what you do well and keep repeating when working with coding agents, and how to rewrite your prompts.",
+        "scope": "machine",
+        "added_on": "2026-12-20",
+        "source": {
+          "url": "https://x.com/paolino/status/2134316944102736369",
+          "author": "@paolino",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/paolino/status/2134316944102736369",
+      "authors": [
+        {
+          "name": "@paolino"
+        }
+      ]
+    },
+    {
+      "id": "urn:prompt-collection:find-launch-cost-risks",
+      "url": "https://goodprompts.bot/prompts/find-launch-cost-risks",
+      "title": "Find the cost risks that can run up a bill before launch",
+      "content_text": "Check this codebase for 5 cost risks: API keys exposed in client code, signup and API routes with no rate limiting, paid AI features available without a card, file uploads with no size or type limit, and any provider where I haven't set a spending cap. For each one, show me where it is and how to fix it.",
+      "summary": "You're about to launch an app and want to catch exposed API keys, missing rate limits, ungated paid features and unbounded uploads that could run up a big bill.",
+      "date_published": "2026-12-19T00:00:00+00:00",
+      "tags": [
+        "Security and system cleanup",
+        "cost",
+        "security",
+        "rate-limiting",
+        "api-keys",
+        "launch"
+      ],
+      "_prompt": {
+        "id": "find-launch-cost-risks",
+        "category": "Security and system cleanup",
+        "use_when": "You're about to launch an app and want to catch exposed API keys, missing rate limits, ungated paid features and unbounded uploads that could run up a big bill.",
+        "scope": "project",
+        "added_on": "2026-12-19",
+        "source": {
+          "url": "https://x.com/notomarsol/status/2133274279332425796",
+          "author": "@notomarsol",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/notomarsol/status/2133274279332425796",
+      "authors": [
+        {
+          "name": "@notomarsol"
+        }
+      ]
+    },
+    {
+      "id": "urn:prompt-collection:cap-unbounded-list-queries",
+      "url": "https://goodprompts.bot/prompts/cap-unbounded-list-queries",
+      "title": "Find and cap every list that loads with no limit",
+      "content_text": "Find every endpoint, query and background job in this codebase that loads a list with no limit: no pagination, no take or limit, select * into memory. For each one, say how many rows it could return in production a year from now. Add a max page size and cursor pagination, and add a test that seeds 50k rows and checks the response stays fast with bounded memory.",
+      "summary": "Your list endpoints are fast on small data and you want to find the ones that load every row before your biggest customer does.",
+      "date_published": "2026-12-13T00:00:00+00:00",
+      "tags": [
+        "Performance",
+        "performance",
+        "database",
+        "pagination",
+        "audit"
+      ],
+      "_prompt": {
+        "id": "cap-unbounded-list-queries",
+        "category": "Performance",
+        "use_when": "Your list endpoints are fast on small data and you want to find the ones that load every row before your biggest customer does.",
+        "scope": "project",
+        "added_on": "2026-12-13",
+        "source": {
+          "url": "https://x.com/MohakBajaj5/status/2131460104763650538",
+          "author": "@MohakBajaj5",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/MohakBajaj5/status/2131460104763650538",
+      "authors": [
+        {
+          "name": "@MohakBajaj5"
+        }
+      ]
+    },
+    {
+      "id": "urn:prompt-collection:exclude-code-folders-from-spotlight",
+      "url": "https://goodprompts.bot/prompts/exclude-code-folders-from-spotlight",
+      "title": "Stop Spotlight from indexing your repos and AI coding app folders",
+      "content_text": "Audit my Mac with `mdfind` to find which code/repo folders, worktrees, and AI coding app folders (Claude, Codex, T3 Code, Cursor, Antigravity, etc., including heavy ones in ~/Library/Application Support) are actively being indexed by Spotlight. Skip hidden dotfiles already at 0, and show me the indexed file counts.\n\nThen exclude the noisy folders via System Settings → Spotlight → Search Privacy (use Computer Use to do it if available; otherwise give me the exact paths to add). Do not rename folders to `.noindex` or use `.metadata_never_index`.\n\nFinally, verify with `mdfind` that all excluded folders drop to 0 indexed files while `/Applications` stays searchable.",
+      "summary": "Your Mac burns CPU, battery and SSD writes re-indexing repos, worktrees, node_modules and AI coding app data with Spotlight.",
+      "date_published": "2026-12-12T00:00:00+00:00",
+      "tags": [
+        "Security and system cleanup",
+        "macos",
+        "spotlight",
+        "performance",
+        "cleanup"
+      ],
+      "_prompt": {
+        "id": "exclude-code-folders-from-spotlight",
+        "category": "Security and system cleanup",
+        "use_when": "Your Mac burns CPU, battery and SSD writes re-indexing repos, worktrees, node_modules and AI coding app data with Spotlight.",
+        "scope": "machine",
+        "added_on": "2026-12-12",
+        "source": {
+          "url": "https://x.com/NicolasZu/status/2131267717785153752",
+          "author": "@NicolasZu",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/NicolasZu/status/2131267717785153752",
+      "authors": [
+        {
+          "name": "@NicolasZu"
+        }
+      ]
+    },
+    {
+      "id": "urn:prompt-collection:review-agent-rules-unhobbling-guide",
+      "url": "https://goodprompts.bot/prompts/review-agent-rules-unhobbling-guide",
+      "title": "Review your CLAUDE.md and skills against Anthropic's unhobbling guide",
+      "content_text": "Read this guide (https://claude.dev/blog/unhobbling-agent-harnesses/) and review my project's CLAUDE.md, AGENTS.md, skills, and saved prompts. Find three kinds of problems: lines that tell you to check again, like 'double-check your work' or 'verify everything when you're done'; emphasis words like IMPORTANT, MUST, and CRITICAL; and rules that lay out fixed steps or always assign work to a specific sub-agent.\n\nFor each issue, quote the original instruction, explain its impact, and suggest the smallest change needed. List any approval rules involving safety, permissions, or destructive actions separately for me to decide. For each rule you keep, add one line on when it applies and why.\n\nShow me the recommendations first. Don't modify anything yet.",
+      "summary": "Your CLAUDE.md, AGENTS.md or skills still carry old rules like \"double-check your work\" or shouty MUST/CRITICAL emphasis, and you want a quote-by-quote list of what to cut before anything is edited.",
+      "date_published": "2026-12-10T00:00:00+00:00",
+      "tags": [
+        "Agent workflows and retrospectives",
+        "claude-code",
+        "claude-md",
+        "agents",
+        "review"
+      ],
+      "_prompt": {
+        "id": "review-agent-rules-unhobbling-guide",
+        "category": "Agent workflows and retrospectives",
+        "use_when": "Your CLAUDE.md, AGENTS.md or skills still carry old rules like \"double-check your work\" or shouty MUST/CRITICAL emphasis, and you want a quote-by-quote list of what to cut before anything is edited.",
+        "scope": "project",
+        "added_on": "2026-12-10",
+        "source": {
+          "url": "https://x.com/Voxyz_ai/status/2130678867601883355",
+          "author": "@Voxyz_ai",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/Voxyz_ai/status/2130678867601883355",
+      "authors": [
+        {
+          "name": "@Voxyz_ai"
+        }
+      ]
+    },
+    {
       "id": "urn:prompt-collection:harden-codebase-against-agent-mistakes",
       "url": "https://goodprompts.bot/prompts/harden-codebase-against-agent-mistakes",
       "title": "Audit how to make your codebase harder for agents to break",

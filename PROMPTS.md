@@ -713,6 +713,18 @@ Review all the packages/libs used in my app and identify opportunities to remove
 
 Source: [@_khrus](https://x.com/_khrus/status/2127657073265819851) (verified)
 
+<a id="cap-unbounded-list-queries"></a>
+
+### Find and cap every list that loads with no limit
+
+Your list endpoints are fast on small data and you want to find the ones that load every row before your biggest customer does.
+
+```text
+Find every endpoint, query and background job in this codebase that loads a list with no limit: no pagination, no take or limit, select * into memory. For each one, say how many rows it could return in production a year from now. Add a max page size and cursor pagination, and add a test that seeds 50k rows and checks the response stays fast with bounded memory.
+```
+
+Source: [@MohakBajaj5](https://x.com/MohakBajaj5/status/2131460104763650538) (verified)
+
 ## Security and system cleanup
 
 <a id="security-audit-dashboard"></a>
@@ -917,6 +929,34 @@ Read-only. Map every place this project relies on RSA, ECC or Diffie-Hellman: co
 ```
 
 Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2128375843487408461) (verified)
+
+<a id="find-launch-cost-risks"></a>
+
+### Find the cost risks that can run up a bill before launch
+
+You're about to launch an app and want to catch exposed API keys, missing rate limits, ungated paid features and unbounded uploads that could run up a big bill.
+
+```text
+Check this codebase for 5 cost risks: API keys exposed in client code, signup and API routes with no rate limiting, paid AI features available without a card, file uploads with no size or type limit, and any provider where I haven't set a spending cap. For each one, show me where it is and how to fix it.
+```
+
+Source: [@notomarsol](https://x.com/notomarsol/status/2133274279332425796) (verified)
+
+<a id="exclude-code-folders-from-spotlight"></a>
+
+### Stop Spotlight from indexing your repos and AI coding app folders
+
+Your Mac burns CPU, battery and SSD writes re-indexing repos, worktrees, node_modules and AI coding app data with Spotlight.
+
+```text
+Audit my Mac with `mdfind` to find which code/repo folders, worktrees, and AI coding app folders (Claude, Codex, T3 Code, Cursor, Antigravity, etc., including heavy ones in ~/Library/Application Support) are actively being indexed by Spotlight. Skip hidden dotfiles already at 0, and show me the indexed file counts.
+
+Then exclude the noisy folders via System Settings → Spotlight → Search Privacy (use Computer Use to do it if available; otherwise give me the exact paths to add). Do not rename folders to `.noindex` or use `.metadata_never_index`.
+
+Finally, verify with `mdfind` that all excluded folders drop to 0 indexed files while `/Applications` stays searchable.
+```
+
+Source: [@NicolasZu](https://x.com/NicolasZu/status/2131267717785153752) (verified)
 
 ## Agent workflows and retrospectives
 
@@ -1236,6 +1276,34 @@ Do not change any code until I've reviewed the findings.
 ```
 
 Source: [@Layton_Gott](https://x.com/Layton_Gott/status/2130120800783266017) (verified)
+
+<a id="review-agent-chat-history"></a>
+
+### Review 30 days of your coding agent chats for habits and mistakes
+
+You want to see what you do well and keep repeating when working with coding agents, and how to rewrite your prompts.
+
+```text
+Read 30 days of my local Codex and Claude Code chats. What do I do well? What do I keep repeating? Tell my mistakes apart from agent errors and changes of mind. Show counts, redacted examples and 3 prompt rewrites.
+```
+
+Source: [@paolino](https://x.com/paolino/status/2134316944102736369) (verified)
+
+<a id="review-agent-rules-unhobbling-guide"></a>
+
+### Review your CLAUDE.md and skills against Anthropic's unhobbling guide
+
+Your CLAUDE.md, AGENTS.md or skills still carry old rules like "double-check your work" or shouty MUST/CRITICAL emphasis, and you want a quote-by-quote list of what to cut before anything is edited.
+
+```text
+Read this guide (https://claude.dev/blog/unhobbling-agent-harnesses/) and review my project's CLAUDE.md, AGENTS.md, skills, and saved prompts. Find three kinds of problems: lines that tell you to check again, like 'double-check your work' or 'verify everything when you're done'; emphasis words like IMPORTANT, MUST, and CRITICAL; and rules that lay out fixed steps or always assign work to a specific sub-agent.
+
+For each issue, quote the original instruction, explain its impact, and suggest the smallest change needed. List any approval rules involving safety, permissions, or destructive actions separately for me to decide. For each rule you keep, add one line on when it applies and why.
+
+Show me the recommendations first. Don't modify anything yet.
+```
+
+Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2130678867601883355) (verified)
 
 ## Product
 
