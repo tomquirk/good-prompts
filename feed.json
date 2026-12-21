@@ -110,39 +110,6 @@
       ]
     },
     {
-      "id": "urn:prompt-collection:doc-to-glanceable-html-page",
-      "url": "https://goodprompts.bot/prompts/doc-to-glanceable-html-page",
-      "title": "Turn a long spec into one HTML page you can read at a glance",
-      "content_text": "Turn this doc into one HTML page you get at a glance.\n\nRead all of it first. Give each section one form: a diagram drawn for it (inline SVG), a table, or a few lines of prose. Tuck detail into toggles.\n\nLink every number to its source or mark it \"unverified\".\n\nOpen it at 390px and 1280px and fix sideways scrolling, cut-off or overlapping labels and text under 12px. Say what you checked.",
-      "summary": "A long spec or design doc nobody reads, and you want one page with diagrams, tables and toggles instead. Pass the doc's path.",
-      "date_published": "2026-12-13T00:00:00+00:00",
-      "tags": [
-        "Agent workflows and retrospectives",
-        "docs",
-        "html",
-        "visualization"
-      ],
-      "_prompt": {
-        "id": "doc-to-glanceable-html-page",
-        "category": "Agent workflows and retrospectives",
-        "use_when": "A long spec or design doc nobody reads, and you want one page with diagrams, tables and toggles instead. Pass the doc's path.",
-        "scope": "project",
-        "added_on": "2026-12-13",
-        "source": {
-          "url": "https://x.com/Voxyz_ai/status/2131004781359448348",
-          "author": "@Voxyz_ai",
-          "status": "verified"
-        },
-        "text_kind": "collected"
-      },
-      "external_url": "https://x.com/Voxyz_ai/status/2131004781359448348",
-      "authors": [
-        {
-          "name": "@Voxyz_ai"
-        }
-      ]
-    },
-    {
       "id": "urn:prompt-collection:exclude-code-folders-from-spotlight",
       "url": "https://goodprompts.bot/prompts/exclude-code-folders-from-spotlight",
       "title": "Stop Spotlight from indexing your repos and AI coding app folders",

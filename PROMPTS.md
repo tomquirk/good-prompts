@@ -1360,24 +1360,6 @@ Show me the recommendations first. Don't modify anything yet.
 
 Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2130678867601883355) (verified)
 
-<a id="doc-to-glanceable-html-page"></a>
-
-### Turn a long spec into one HTML page you can read at a glance
-
-A long spec or design doc nobody reads, and you want one page with diagrams, tables and toggles instead. Pass the doc's path.
-
-```text
-Turn this doc into one HTML page you get at a glance.
-
-Read all of it first. Give each section one form: a diagram drawn for it (inline SVG), a table, or a few lines of prose. Tuck detail into toggles.
-
-Link every number to its source or mark it "unverified".
-
-Open it at 390px and 1280px and fix sideways scrolling, cut-off or overlapping labels and text under 12px. Say what you checked.
-```
-
-Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2131004781359448348) (verified)
-
 ## Product
 
 <a id="customer-feedback-what-to-fix-next"></a>
