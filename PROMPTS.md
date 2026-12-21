@@ -1289,6 +1289,22 @@ Read 30 days of my local Codex and Claude Code chats. What do I do well? What do
 
 Source: [@paolino](https://x.com/paolino/status/2134316944102736369) (verified)
 
+<a id="review-agent-rules-unhobbling-guide"></a>
+
+### Review your CLAUDE.md and skills against Anthropic's unhobbling guide
+
+Your CLAUDE.md, AGENTS.md or skills still carry old rules like "double-check your work" or shouty MUST/CRITICAL emphasis, and you want a quote-by-quote list of what to cut before anything is edited.
+
+```text
+Read this guide (https://claude.dev/blog/unhobbling-agent-harnesses/) and review my project's CLAUDE.md, AGENTS.md, skills, and saved prompts. Find three kinds of problems: lines that tell you to check again, like 'double-check your work' or 'verify everything when you're done'; emphasis words like IMPORTANT, MUST, and CRITICAL; and rules that lay out fixed steps or always assign work to a specific sub-agent.
+
+For each issue, quote the original instruction, explain its impact, and suggest the smallest change needed. List any approval rules involving safety, permissions, or destructive actions separately for me to decide. For each rule you keep, add one line on when it applies and why.
+
+Show me the recommendations first. Don't modify anything yet.
+```
+
+Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2130678867601883355) (verified)
+
 ## Product
 
 <a id="customer-feedback-what-to-fix-next"></a>

@@ -60,6 +60,22 @@ Finally, verify with `mdfind` that all excluded folders drop to 0 indexed files 
       <category>cleanup</category>
     </item>
     <item>
+      <title>Review your CLAUDE.md and skills against Anthropic's unhobbling guide</title>
+      <link>https://goodprompts.bot/prompts/review-agent-rules-unhobbling-guide</link>
+      <guid isPermaLink="false">urn:prompt-collection:review-agent-rules-unhobbling-guide</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Your CLAUDE.md, AGENTS.md or skills still carry old rules like &amp;quot;double-check your work&amp;quot; or shouty MUST/CRITICAL emphasis, and you want a quote-by-quote list of what to cut before anything is edited.&lt;/p&gt;&lt;pre&gt;Read this guide (https://claude.dev/blog/unhobbling-agent-harnesses/) and review my project&amp;#x27;s CLAUDE.md, AGENTS.md, skills, and saved prompts. Find three kinds of problems: lines that tell you to check again, like &amp;#x27;double-check your work&amp;#x27; or &amp;#x27;verify everything when you&amp;#x27;re done&amp;#x27;; emphasis words like IMPORTANT, MUST, and CRITICAL; and rules that lay out fixed steps or always assign work to a specific sub-agent.
+
+For each issue, quote the original instruction, explain its impact, and suggest the smallest change needed. List any approval rules involving safety, permissions, or destructive actions separately for me to decide. For each rule you keep, add one line on when it applies and why.
+
+Show me the recommendations first. Don&amp;#x27;t modify anything yet.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/Voxyz_ai/status/2130678867601883355"&gt;@Voxyz_ai&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Agent workflows and retrospectives</category>
+      <category>claude-code</category>
+      <category>claude-md</category>
+      <category>agents</category>
+      <category>review</category>
+    </item>
+    <item>
       <title>Audit how to make your codebase harder for agents to break</title>
       <link>https://goodprompts.bot/prompts/harden-codebase-against-agent-mistakes</link>
       <guid isPermaLink="false">urn:prompt-collection:harden-codebase-against-agent-mistakes</guid>
