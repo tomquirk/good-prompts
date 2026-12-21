@@ -713,6 +713,18 @@ Review all the packages/libs used in my app and identify opportunities to remove
 
 Source: [@_khrus](https://x.com/_khrus/status/2127657073265819851) (verified)
 
+<a id="cap-unbounded-list-queries"></a>
+
+### Find and cap every list that loads with no limit
+
+Your list endpoints are fast on small data and you want to find the ones that load every row before your biggest customer does.
+
+```text
+Find every endpoint, query and background job in this codebase that loads a list with no limit: no pagination, no take or limit, select * into memory. For each one, say how many rows it could return in production a year from now. Add a max page size and cursor pagination, and add a test that seeds 50k rows and checks the response stays fast with bounded memory.
+```
+
+Source: [@MohakBajaj5](https://x.com/MohakBajaj5/status/2131460104763650538) (verified)
+
 ## Security and system cleanup
 
 <a id="security-audit-dashboard"></a>
@@ -917,6 +929,89 @@ Read-only. Map every place this project relies on RSA, ECC or Diffie-Hellman: co
 ```
 
 Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2128375843487408461) (verified)
+
+<a id="find-launch-cost-risks"></a>
+
+### Find the cost risks that can run up a bill before launch
+
+You're about to launch an app and want to catch exposed API keys, missing rate limits, ungated paid features and unbounded uploads that could run up a big bill.
+
+```text
+Check this codebase for 5 cost risks: API keys exposed in client code, signup and API routes with no rate limiting, paid AI features available without a card, file uploads with no size or type limit, and any provider where I haven't set a spending cap. For each one, show me where it is and how to fix it.
+```
+
+Source: [@notomarsol](https://x.com/notomarsol/status/2133274279332425796) (verified)
+
+<a id="exclude-code-folders-from-spotlight"></a>
+
+### Stop Spotlight from indexing your repos and AI coding app folders
+
+Your Mac burns CPU, battery and SSD writes re-indexing repos, worktrees, node_modules and AI coding app data with Spotlight.
+
+```text
+Audit my Mac with `mdfind` to find which code/repo folders, worktrees, and AI coding app folders (Claude, Codex, T3 Code, Cursor, Antigravity, etc., including heavy ones in ~/Library/Application Support) are actively being indexed by Spotlight. Skip hidden dotfiles already at 0, and show me the indexed file counts.
+
+Then exclude the noisy folders via System Settings → Spotlight → Search Privacy (use Computer Use to do it if available; otherwise give me the exact paths to add). Do not rename folders to `.noindex` or use `.metadata_never_index`.
+
+Finally, verify with `mdfind` that all excluded folders drop to 0 indexed files while `/Applications` stays searchable.
+```
+
+Source: [@NicolasZu](https://x.com/NicolasZu/status/2131267717785153752) (verified)
+
+<a id="diagnose-optimize-mac-read-only"></a>
+
+### Diagnose why your Mac is slow, read-only, before changing anything
+
+Your Mac feels slow and you want an agent to measure memory, network, browsers, login items, storage and system services, then wait for your approval before touching anything.
+
+```text
+Diagnose and optimize my Mac within safe limits for an everyday user.
+
+Start in READ ONLY mode. Do NOT change anything without my explicit approval.
+
+First, tell me my Mac model, chip (Apple Silicon or Intel), RAM and macOS version, and tailor everything to that.
+
+Analyze these 6 areas:
+
+1. HARDWARE AND PERFORMANCE
+Memory pressure (memory_pressure, vm_stat), swap usage, CPU and GPU heavy processes, thermal state, SSD health (diskutil info), and on laptops, battery health and cycle count (system_profiler SPPowerDataType).
+
+2. NETWORK
+Wi-Fi signal and link speed, responsiveness and bufferbloat (networkQuality), DNS latency, VPN or proxy slowdowns, and apps using bandwidth in the background.
+
+3. SAFARI AND CHROME
+Memory use per tab and extension, unused extensions, oversized caches, and helper processes running in the background.
+
+4. LOGIN ITEMS AND BACKGROUND TASKS
+Everything in Login Items and "Allow in the Background," plus LaunchAgents and LaunchDaemons. Classify each as keep, review or safe to disable. Tell me which app each one belongs to.
+
+5. STORAGE
+Large caches, old iOS backups, Downloads clutter, Time Machine local snapshots (tmutil listlocalsnapshots /) and anything taking unusual space.
+
+6. SYSTEM SERVICES
+Spotlight indexing loops, iCloud sync stuck in a loop, kernel_task spikes, and anything restarting over and over in the logs.
+
+STRICT SAFETY RULES:
+
+• Never disable System Integrity Protection, Gatekeeper, FileVault, XProtect or the firewall.
+• Never turn off macOS security updates.
+• Never delete personal files, photos, Keychain items, cookies or login sessions.
+• Never run sudo commands without showing me the exact command and why.
+• Confirm I have a recent Time Machine backup before making any change.
+• Write down every change so it can be undone, with exact undo steps.
+• Benchmark before and after under the same conditions.
+• No risky tweaks: no terminal hacks that disable core macOS features.
+
+First, give me a diagnostic report with recommendations sorted into:
+
+1. Low risk changes
+2. Changes that need my confirmation
+3. Things I should do manually in System Settings
+
+Then STOP and wait for my approval before doing anything.
+```
+
+Source: [@cyrilXBT](https://x.com/cyrilXBT/status/2130648932166566133) (verified)
 
 ## Agent workflows and retrospectives
 
@@ -1236,6 +1331,57 @@ Do not change any code until I've reviewed the findings.
 ```
 
 Source: [@Layton_Gott](https://x.com/Layton_Gott/status/2130120800783266017) (verified)
+
+<a id="review-agent-chat-history"></a>
+
+### Review 30 days of your coding agent chats for habits and mistakes
+
+You want to see what you do well and keep repeating when working with coding agents, and how to rewrite your prompts.
+
+```text
+Read 30 days of my local Codex and Claude Code chats. What do I do well? What do I keep repeating? Tell my mistakes apart from agent errors and changes of mind. Show counts, redacted examples and 3 prompt rewrites.
+```
+
+Source: [@paolino](https://x.com/paolino/status/2134316944102736369) (verified)
+
+<a id="review-agent-rules-unhobbling-guide"></a>
+
+### Review your CLAUDE.md and skills against Anthropic's unhobbling guide
+
+Your CLAUDE.md, AGENTS.md or skills still carry old rules like "double-check your work" or shouty MUST/CRITICAL emphasis, and you want a quote-by-quote list of what to cut before anything is edited.
+
+```text
+Read this guide (https://claude.dev/blog/unhobbling-agent-harnesses/) and review my project's CLAUDE.md, AGENTS.md, skills, and saved prompts. Find three kinds of problems: lines that tell you to check again, like 'double-check your work' or 'verify everything when you're done'; emphasis words like IMPORTANT, MUST, and CRITICAL; and rules that lay out fixed steps or always assign work to a specific sub-agent.
+
+For each issue, quote the original instruction, explain its impact, and suggest the smallest change needed. List any approval rules involving safety, permissions, or destructive actions separately for me to decide. For each rule you keep, add one line on when it applies and why.
+
+Show me the recommendations first. Don't modify anything yet.
+```
+
+Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2130678867601883355) (verified)
+
+<a id="mcp-tasks-elicitation-audit"></a>
+
+### Audit your MCP servers for long-running tasks and unconfirmed destructive actions
+
+You want to know which connected MCP servers or your own MCP code still run irreversible actions without asking, or block on long-running tools instead of returning tasks.
+
+```text
+Read the MCP tasks and elicitation sections of this doc: https://code.claude.com/docs/en/mcp
+
+Then check the MCP servers I'm connected to, and any MCP server code in this repo (say so if there isn't any). Find three kinds of problems:
+1. Tools that run for minutes (builds, test runs, exports, research): for my own code, tell me how to make them return a task; for other people's servers, tell me whether they support tasks.
+2. Tools that fill in missing parameters on their own, or do something irreversible without confirming: they should ask me first through an elicitation. If an Elicitation hook I've set up would confirm these for me automatically, flag that too.
+3. Anything in my setup that keeps tasks from working: go through the conditions the doc lists one by one, including version, environment variables, third-party providers, subagents and claude -p.
+
+For each problem, name the tool or setting, what happens now, and the smallest change.
+
+Show me your recommendations first. Don't change anything yet.
+```
+
+Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2125302499548750250) (verified)
+
+Anthropic MCP update post: [https://claude.com/blog/skills-over-mcp-tasks-and-more](https://claude.com/blog/skills-over-mcp-tasks-and-more) (unverified)
 
 ## Product
 
