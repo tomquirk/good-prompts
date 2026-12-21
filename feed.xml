@@ -7,6 +7,59 @@
     <language>en</language>
     <atom:link href="https://goodprompts.bot/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Review 30 days of your coding agent chats for habits and mistakes</title>
+      <link>https://goodprompts.bot/prompts/review-agent-chat-history</link>
+      <guid isPermaLink="false">urn:prompt-collection:review-agent-chat-history</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You want to see what you do well and keep repeating when working with coding agents, and how to rewrite your prompts.&lt;/p&gt;&lt;pre&gt;Read 30 days of my local Codex and Claude Code chats. What do I do well? What do I keep repeating? Tell my mistakes apart from agent errors and changes of mind. Show counts, redacted examples and 3 prompt rewrites.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/paolino/status/2134316944102736369"&gt;@paolino&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Agent workflows and retrospectives</category>
+      <category>sessions</category>
+      <category>retrospective</category>
+      <category>habits</category>
+      <category>prompts</category>
+    </item>
+    <item>
+      <title>Find the cost risks that can run up a bill before launch</title>
+      <link>https://goodprompts.bot/prompts/find-launch-cost-risks</link>
+      <guid isPermaLink="false">urn:prompt-collection:find-launch-cost-risks</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You&amp;#x27;re about to launch an app and want to catch exposed API keys, missing rate limits, ungated paid features and unbounded uploads that could run up a big bill.&lt;/p&gt;&lt;pre&gt;Check this codebase for 5 cost risks: API keys exposed in client code, signup and API routes with no rate limiting, paid AI features available without a card, file uploads with no size or type limit, and any provider where I haven&amp;#x27;t set a spending cap. For each one, show me where it is and how to fix it.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/notomarsol/status/2133274279332425796"&gt;@notomarsol&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Security and system cleanup</category>
+      <category>cost</category>
+      <category>security</category>
+      <category>rate-limiting</category>
+      <category>api-keys</category>
+      <category>launch</category>
+    </item>
+    <item>
+      <title>Find and cap every list that loads with no limit</title>
+      <link>https://goodprompts.bot/prompts/cap-unbounded-list-queries</link>
+      <guid isPermaLink="false">urn:prompt-collection:cap-unbounded-list-queries</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Your list endpoints are fast on small data and you want to find the ones that load every row before your biggest customer does.&lt;/p&gt;&lt;pre&gt;Find every endpoint, query and background job in this codebase that loads a list with no limit: no pagination, no take or limit, select * into memory. For each one, say how many rows it could return in production a year from now. Add a max page size and cursor pagination, and add a test that seeds 50k rows and checks the response stays fast with bounded memory.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/MohakBajaj5/status/2131460104763650538"&gt;@MohakBajaj5&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Performance</category>
+      <category>performance</category>
+      <category>database</category>
+      <category>pagination</category>
+      <category>audit</category>
+    </item>
+    <item>
+      <title>Stop Spotlight from indexing your repos and AI coding app folders</title>
+      <link>https://goodprompts.bot/prompts/exclude-code-folders-from-spotlight</link>
+      <guid isPermaLink="false">urn:prompt-collection:exclude-code-folders-from-spotlight</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Your Mac burns CPU, battery and SSD writes re-indexing repos, worktrees, node_modules and AI coding app data with Spotlight.&lt;/p&gt;&lt;pre&gt;Audit my Mac with `mdfind` to find which code/repo folders, worktrees, and AI coding app folders (Claude, Codex, T3 Code, Cursor, Antigravity, etc., including heavy ones in ~/Library/Application Support) are actively being indexed by Spotlight. Skip hidden dotfiles already at 0, and show me the indexed file counts.
+
+Then exclude the noisy folders via System Settings → Spotlight → Search Privacy (use Computer Use to do it if available; otherwise give me the exact paths to add). Do not rename folders to `.noindex` or use `.metadata_never_index`.
+
+Finally, verify with `mdfind` that all excluded folders drop to 0 indexed files while `/Applications` stays searchable.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/NicolasZu/status/2131267717785153752"&gt;@NicolasZu&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Security and system cleanup</category>
+      <category>macos</category>
+      <category>spotlight</category>
+      <category>performance</category>
+      <category>cleanup</category>
+    </item>
+    <item>
       <title>Audit how to make your codebase harder for agents to break</title>
       <link>https://goodprompts.bot/prompts/harden-codebase-against-agent-mistakes</link>
       <guid isPermaLink="false">urn:prompt-collection:harden-codebase-against-agent-mistakes</guid>

@@ -1304,6 +1304,67 @@
       }
     },
     {
+      "id": "find-launch-cost-risks",
+      "title": "Find the cost risks that can run up a bill before launch",
+      "category": "Security and system cleanup",
+      "tags": [
+        "cost",
+        "security",
+        "rate-limiting",
+        "api-keys",
+        "launch"
+      ],
+      "use_when": "You're about to launch an app and want to catch exposed API keys, missing rate limits, ungated paid features and unbounded uploads that could run up a big bill.",
+      "scope": "project",
+      "added_on": "2026-12-19",
+      "prompt": "Check this codebase for 5 cost risks: API keys exposed in client code, signup and API routes with no rate limiting, paid AI features available without a card, file uploads with no size or type limit, and any provider where I haven't set a spending cap. For each one, show me where it is and how to fix it.",
+      "source": {
+        "url": "https://x.com/notomarsol/status/2133274279332425796",
+        "author": "@notomarsol",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "review-agent-chat-history",
+      "title": "Review 30 days of your coding agent chats for habits and mistakes",
+      "category": "Agent workflows and retrospectives",
+      "tags": [
+        "sessions",
+        "retrospective",
+        "habits",
+        "prompts"
+      ],
+      "use_when": "You want to see what you do well and keep repeating when working with coding agents, and how to rewrite your prompts.",
+      "scope": "machine",
+      "added_on": "2026-12-20",
+      "prompt": "Read 30 days of my local Codex and Claude Code chats. What do I do well? What do I keep repeating? Tell my mistakes apart from agent errors and changes of mind. Show counts, redacted examples and 3 prompt rewrites.",
+      "source": {
+        "url": "https://x.com/paolino/status/2134316944102736369",
+        "author": "@paolino",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "cap-unbounded-list-queries",
+      "title": "Find and cap every list that loads with no limit",
+      "category": "Performance",
+      "tags": [
+        "performance",
+        "database",
+        "pagination",
+        "audit"
+      ],
+      "use_when": "Your list endpoints are fast on small data and you want to find the ones that load every row before your biggest customer does.",
+      "scope": "project",
+      "added_on": "2026-12-13",
+      "prompt": "Find every endpoint, query and background job in this codebase that loads a list with no limit: no pagination, no take or limit, select * into memory. For each one, say how many rows it could return in production a year from now. Add a max page size and cursor pagination, and add a test that seeds 50k rows and checks the response stays fast with bounded memory.",
+      "source": {
+        "url": "https://x.com/MohakBajaj5/status/2131460104763650538",
+        "author": "@MohakBajaj5",
+        "status": "verified"
+      }
+    },
+    {
       "id": "exclude-code-folders-from-spotlight",
       "title": "Stop Spotlight from indexing your repos and AI coding app folders",
       "category": "Security and system cleanup",
