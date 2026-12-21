@@ -76,6 +76,40 @@
       ]
     },
     {
+      "id": "urn:prompt-collection:cap-unbounded-list-queries",
+      "url": "https://goodprompts.bot/prompts/cap-unbounded-list-queries",
+      "title": "Find and cap every list that loads with no limit",
+      "content_text": "Find every endpoint, query and background job in this codebase that loads a list with no limit: no pagination, no take or limit, select * into memory. For each one, say how many rows it could return in production a year from now. Add a max page size and cursor pagination, and add a test that seeds 50k rows and checks the response stays fast with bounded memory.",
+      "summary": "Your list endpoints are fast on small data and you want to find the ones that load every row before your biggest customer does.",
+      "date_published": "2026-12-13T00:00:00+00:00",
+      "tags": [
+        "Performance",
+        "performance",
+        "database",
+        "pagination",
+        "audit"
+      ],
+      "_prompt": {
+        "id": "cap-unbounded-list-queries",
+        "category": "Performance",
+        "use_when": "Your list endpoints are fast on small data and you want to find the ones that load every row before your biggest customer does.",
+        "scope": "project",
+        "added_on": "2026-12-13",
+        "source": {
+          "url": "https://x.com/MohakBajaj5/status/2131460104763650538",
+          "author": "@MohakBajaj5",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/MohakBajaj5/status/2131460104763650538",
+      "authors": [
+        {
+          "name": "@MohakBajaj5"
+        }
+      ]
+    },
+    {
       "id": "urn:prompt-collection:harden-codebase-against-agent-mistakes",
       "url": "https://goodprompts.bot/prompts/harden-codebase-against-agent-mistakes",
       "title": "Audit how to make your codebase harder for agents to break",

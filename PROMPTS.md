@@ -713,6 +713,18 @@ Review all the packages/libs used in my app and identify opportunities to remove
 
 Source: [@_khrus](https://x.com/_khrus/status/2127657073265819851) (verified)
 
+<a id="cap-unbounded-list-queries"></a>
+
+### Find and cap every list that loads with no limit
+
+Your list endpoints are fast on small data and you want to find the ones that load every row before your biggest customer does.
+
+```text
+Find every endpoint, query and background job in this codebase that loads a list with no limit: no pagination, no take or limit, select * into memory. For each one, say how many rows it could return in production a year from now. Add a max page size and cursor pagination, and add a test that seeds 50k rows and checks the response stays fast with bounded memory.
+```
+
+Source: [@MohakBajaj5](https://x.com/MohakBajaj5/status/2131460104763650538) (verified)
+
 ## Security and system cleanup
 
 <a id="security-audit-dashboard"></a>
