@@ -7,6 +7,19 @@
     <language>en</language>
     <atom:link href="https://goodprompts.bot/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Find the cost risks that can run up a bill before launch</title>
+      <link>https://goodprompts.bot/prompts/find-launch-cost-risks</link>
+      <guid isPermaLink="false">urn:prompt-collection:find-launch-cost-risks</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You&amp;#x27;re about to launch an app and want to catch exposed API keys, missing rate limits, ungated paid features and unbounded uploads that could run up a big bill.&lt;/p&gt;&lt;pre&gt;Check this codebase for 5 cost risks: API keys exposed in client code, signup and API routes with no rate limiting, paid AI features available without a card, file uploads with no size or type limit, and any provider where I haven&amp;#x27;t set a spending cap. For each one, show me where it is and how to fix it.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/notomarsol/status/2133274279332425796"&gt;@notomarsol&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Security and system cleanup</category>
+      <category>cost</category>
+      <category>security</category>
+      <category>rate-limiting</category>
+      <category>api-keys</category>
+      <category>launch</category>
+    </item>
+    <item>
       <title>Audit how to make your codebase harder for agents to break</title>
       <link>https://goodprompts.bot/prompts/harden-codebase-against-agent-mistakes</link>
       <guid isPermaLink="false">urn:prompt-collection:harden-codebase-against-agent-mistakes</guid>

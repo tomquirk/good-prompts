@@ -918,6 +918,18 @@ Read-only. Map every place this project relies on RSA, ECC or Diffie-Hellman: co
 
 Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2128375843487408461) (verified)
 
+<a id="find-launch-cost-risks"></a>
+
+### Find the cost risks that can run up a bill before launch
+
+You're about to launch an app and want to catch exposed API keys, missing rate limits, ungated paid features and unbounded uploads that could run up a big bill.
+
+```text
+Check this codebase for 5 cost risks: API keys exposed in client code, signup and API routes with no rate limiting, paid AI features available without a card, file uploads with no size or type limit, and any provider where I haven't set a spending cap. For each one, show me where it is and how to fix it.
+```
+
+Source: [@notomarsol](https://x.com/notomarsol/status/2133274279332425796) (verified)
+
 ## Agent workflows and retrospectives
 
 <a id="weekly-session-review"></a>
