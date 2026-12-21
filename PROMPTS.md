@@ -713,6 +713,40 @@ Review all the packages/libs used in my app and identify opportunities to remove
 
 Source: [@_khrus](https://x.com/_khrus/status/2127657073265819851) (verified)
 
+<a id="cap-unbounded-list-queries"></a>
+
+### Find and cap every list that loads with no limit
+
+Your list endpoints are fast on small data and you want to find the ones that load every row before your biggest customer does.
+
+```text
+Find every endpoint, query and background job in this codebase that loads a list with no limit: no pagination, no take or limit, select * into memory. For each one, say how many rows it could return in production a year from now. Add a max page size and cursor pagination, and add a test that seeds 50k rows and checks the response stays fast with bounded memory.
+```
+
+Source: [@MohakBajaj5](https://x.com/MohakBajaj5/status/2131460104763650538) (verified)
+
+<a id="expo-flow-ux-and-performance-agents"></a>
+
+### Have a UX agent and a performance agent fix one key flow in your Expo app
+
+You have an Expo app and want its most important user flow made smoother and faster, with before-and-after evidence in a PR.
+
+```text
+Look at the Expo app I've been working on in [repo]. Identify its three most important user flows. Use usage data if you have it. Otherwise, tell me what you based your choices on. Show me the three and wait for me to pick one.
+
+Once I pick, give the flow to two agents. Have them start from the same build and test data in Expo Simulators.
+
+Have the UX agent walk through the flow, watch the replay, and fix the friction it finds. Look for places where someone has to guess what to do next, enter something twice, backtrack, or wonder whether an action worked.
+
+Have the performance agent profile the same flow. Measure how long the app takes to respond to input and how long the task takes to finish. Use traces or timing data to find what's causing delays, then fix the bottlenecks.
+
+Test each change separately against the original build under the same conditions. For each fix, show me what changed with before-and-after recordings and the relevant numbers. Repeat timing tests across several runs. Then run the full flow with the fixes together and check that the user can still complete the task.
+
+Open a PR with the improvements you verified. Include the recordings and measurements, and flag anything I should know before merging.
+```
+
+Source: [@expo](https://x.com/expo/status/2129961301510181302) (verified)
+
 ## Security and system cleanup
 
 <a id="security-audit-dashboard"></a>
@@ -917,6 +951,89 @@ Read-only. Map every place this project relies on RSA, ECC or Diffie-Hellman: co
 ```
 
 Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2128375843487408461) (verified)
+
+<a id="find-launch-cost-risks"></a>
+
+### Find the cost risks that can run up a bill before launch
+
+You're about to launch an app and want to catch exposed API keys, missing rate limits, ungated paid features and unbounded uploads that could run up a big bill.
+
+```text
+Check this codebase for 5 cost risks: API keys exposed in client code, signup and API routes with no rate limiting, paid AI features available without a card, file uploads with no size or type limit, and any provider where I haven't set a spending cap. For each one, show me where it is and how to fix it.
+```
+
+Source: [@notomarsol](https://x.com/notomarsol/status/2133274279332425796) (verified)
+
+<a id="exclude-code-folders-from-spotlight"></a>
+
+### Stop Spotlight from indexing your repos and AI coding app folders
+
+Your Mac burns CPU, battery and SSD writes re-indexing repos, worktrees, node_modules and AI coding app data with Spotlight.
+
+```text
+Audit my Mac with `mdfind` to find which code/repo folders, worktrees, and AI coding app folders (Claude, Codex, T3 Code, Cursor, Antigravity, etc., including heavy ones in ~/Library/Application Support) are actively being indexed by Spotlight. Skip hidden dotfiles already at 0, and show me the indexed file counts.
+
+Then exclude the noisy folders via System Settings → Spotlight → Search Privacy (use Computer Use to do it if available; otherwise give me the exact paths to add). Do not rename folders to `.noindex` or use `.metadata_never_index`.
+
+Finally, verify with `mdfind` that all excluded folders drop to 0 indexed files while `/Applications` stays searchable.
+```
+
+Source: [@NicolasZu](https://x.com/NicolasZu/status/2131267717785153752) (verified)
+
+<a id="diagnose-optimize-mac-read-only"></a>
+
+### Diagnose why your Mac is slow, read-only, before changing anything
+
+Your Mac feels slow and you want an agent to measure memory, network, browsers, login items, storage and system services, then wait for your approval before touching anything.
+
+```text
+Diagnose and optimize my Mac within safe limits for an everyday user.
+
+Start in READ ONLY mode. Do NOT change anything without my explicit approval.
+
+First, tell me my Mac model, chip (Apple Silicon or Intel), RAM and macOS version, and tailor everything to that.
+
+Analyze these 6 areas:
+
+1. HARDWARE AND PERFORMANCE
+Memory pressure (memory_pressure, vm_stat), swap usage, CPU and GPU heavy processes, thermal state, SSD health (diskutil info), and on laptops, battery health and cycle count (system_profiler SPPowerDataType).
+
+2. NETWORK
+Wi-Fi signal and link speed, responsiveness and bufferbloat (networkQuality), DNS latency, VPN or proxy slowdowns, and apps using bandwidth in the background.
+
+3. SAFARI AND CHROME
+Memory use per tab and extension, unused extensions, oversized caches, and helper processes running in the background.
+
+4. LOGIN ITEMS AND BACKGROUND TASKS
+Everything in Login Items and "Allow in the Background," plus LaunchAgents and LaunchDaemons. Classify each as keep, review or safe to disable. Tell me which app each one belongs to.
+
+5. STORAGE
+Large caches, old iOS backups, Downloads clutter, Time Machine local snapshots (tmutil listlocalsnapshots /) and anything taking unusual space.
+
+6. SYSTEM SERVICES
+Spotlight indexing loops, iCloud sync stuck in a loop, kernel_task spikes, and anything restarting over and over in the logs.
+
+STRICT SAFETY RULES:
+
+• Never disable System Integrity Protection, Gatekeeper, FileVault, XProtect or the firewall.
+• Never turn off macOS security updates.
+• Never delete personal files, photos, Keychain items, cookies or login sessions.
+• Never run sudo commands without showing me the exact command and why.
+• Confirm I have a recent Time Machine backup before making any change.
+• Write down every change so it can be undone, with exact undo steps.
+• Benchmark before and after under the same conditions.
+• No risky tweaks: no terminal hacks that disable core macOS features.
+
+First, give me a diagnostic report with recommendations sorted into:
+
+1. Low risk changes
+2. Changes that need my confirmation
+3. Things I should do manually in System Settings
+
+Then STOP and wait for my approval before doing anything.
+```
+
+Source: [@cyrilXBT](https://x.com/cyrilXBT/status/2130648932166566133) (verified)
 
 ## Agent workflows and retrospectives
 
@@ -1236,6 +1353,34 @@ Do not change any code until I've reviewed the findings.
 ```
 
 Source: [@Layton_Gott](https://x.com/Layton_Gott/status/2130120800783266017) (verified)
+
+<a id="review-agent-chat-history"></a>
+
+### Review 30 days of your coding agent chats for habits and mistakes
+
+You want to see what you do well and keep repeating when working with coding agents, and how to rewrite your prompts.
+
+```text
+Read 30 days of my local Codex and Claude Code chats. What do I do well? What do I keep repeating? Tell my mistakes apart from agent errors and changes of mind. Show counts, redacted examples and 3 prompt rewrites.
+```
+
+Source: [@paolino](https://x.com/paolino/status/2134316944102736369) (verified)
+
+<a id="review-agent-rules-unhobbling-guide"></a>
+
+### Review your CLAUDE.md and skills against Anthropic's unhobbling guide
+
+Your CLAUDE.md, AGENTS.md or skills still carry old rules like "double-check your work" or shouty MUST/CRITICAL emphasis, and you want a quote-by-quote list of what to cut before anything is edited.
+
+```text
+Read this guide (https://claude.dev/blog/unhobbling-agent-harnesses/) and review my project's CLAUDE.md, AGENTS.md, skills, and saved prompts. Find three kinds of problems: lines that tell you to check again, like 'double-check your work' or 'verify everything when you're done'; emphasis words like IMPORTANT, MUST, and CRITICAL; and rules that lay out fixed steps or always assign work to a specific sub-agent.
+
+For each issue, quote the original instruction, explain its impact, and suggest the smallest change needed. List any approval rules involving safety, permissions, or destructive actions separately for me to decide. For each rule you keep, add one line on when it applies and why.
+
+Show me the recommendations first. Don't modify anything yet.
+```
+
+Source: [@Voxyz_ai](https://x.com/Voxyz_ai/status/2130678867601883355) (verified)
 
 ## Product
 
