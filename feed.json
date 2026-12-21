@@ -7,6 +7,40 @@
   "language": "en",
   "items": [
     {
+      "id": "urn:prompt-collection:review-agent-chat-history",
+      "url": "https://goodprompts.bot/prompts/review-agent-chat-history",
+      "title": "Review 30 days of your coding agent chats for habits and mistakes",
+      "content_text": "Read 30 days of my local Codex and Claude Code chats. What do I do well? What do I keep repeating? Tell my mistakes apart from agent errors and changes of mind. Show counts, redacted examples and 3 prompt rewrites.",
+      "summary": "You want to see what you do well and keep repeating when working with coding agents, and how to rewrite your prompts.",
+      "date_published": "2026-12-20T00:00:00+00:00",
+      "tags": [
+        "Agent workflows and retrospectives",
+        "sessions",
+        "retrospective",
+        "habits",
+        "prompts"
+      ],
+      "_prompt": {
+        "id": "review-agent-chat-history",
+        "category": "Agent workflows and retrospectives",
+        "use_when": "You want to see what you do well and keep repeating when working with coding agents, and how to rewrite your prompts.",
+        "scope": "machine",
+        "added_on": "2026-12-20",
+        "source": {
+          "url": "https://x.com/paolino/status/2134316944102736369",
+          "author": "@paolino",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/paolino/status/2134316944102736369",
+      "authors": [
+        {
+          "name": "@paolino"
+        }
+      ]
+    },
+    {
       "id": "urn:prompt-collection:find-launch-cost-risks",
       "url": "https://goodprompts.bot/prompts/find-launch-cost-risks",
       "title": "Find the cost risks that can run up a bill before launch",

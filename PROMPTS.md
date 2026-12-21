@@ -1249,6 +1249,18 @@ Do not change any code until I've reviewed the findings.
 
 Source: [@Layton_Gott](https://x.com/Layton_Gott/status/2130120800783266017) (verified)
 
+<a id="review-agent-chat-history"></a>
+
+### Review 30 days of your coding agent chats for habits and mistakes
+
+You want to see what you do well and keep repeating when working with coding agents, and how to rewrite your prompts.
+
+```text
+Read 30 days of my local Codex and Claude Code chats. What do I do well? What do I keep repeating? Tell my mistakes apart from agent errors and changes of mind. Show counts, redacted examples and 3 prompt rewrites.
+```
+
+Source: [@paolino](https://x.com/paolino/status/2134316944102736369) (verified)
+
 ## Product
 
 <a id="customer-feedback-what-to-fix-next"></a>

@@ -7,6 +7,18 @@
     <language>en</language>
     <atom:link href="https://goodprompts.bot/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Review 30 days of your coding agent chats for habits and mistakes</title>
+      <link>https://goodprompts.bot/prompts/review-agent-chat-history</link>
+      <guid isPermaLink="false">urn:prompt-collection:review-agent-chat-history</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;You want to see what you do well and keep repeating when working with coding agents, and how to rewrite your prompts.&lt;/p&gt;&lt;pre&gt;Read 30 days of my local Codex and Claude Code chats. What do I do well? What do I keep repeating? Tell my mistakes apart from agent errors and changes of mind. Show counts, redacted examples and 3 prompt rewrites.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/paolino/status/2134316944102736369"&gt;@paolino&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Agent workflows and retrospectives</category>
+      <category>sessions</category>
+      <category>retrospective</category>
+      <category>habits</category>
+      <category>prompts</category>
+    </item>
+    <item>
       <title>Find the cost risks that can run up a bill before launch</title>
       <link>https://goodprompts.bot/prompts/find-launch-cost-risks</link>
       <guid isPermaLink="false">urn:prompt-collection:find-launch-cost-risks</guid>
