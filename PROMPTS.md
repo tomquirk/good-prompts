@@ -725,28 +725,6 @@ Find every endpoint, query and background job in this codebase that loads a list
 
 Source: [@MohakBajaj5](https://x.com/MohakBajaj5/status/2131460104763650538) (verified)
 
-<a id="expo-flow-ux-and-performance-agents"></a>
-
-### Have a UX agent and a performance agent fix one key flow in your Expo app
-
-You have an Expo app and want its most important user flow made smoother and faster, with before-and-after evidence in a PR.
-
-```text
-Look at the Expo app I've been working on in [repo]. Identify its three most important user flows. Use usage data if you have it. Otherwise, tell me what you based your choices on. Show me the three and wait for me to pick one.
-
-Once I pick, give the flow to two agents. Have them start from the same build and test data in Expo Simulators.
-
-Have the UX agent walk through the flow, watch the replay, and fix the friction it finds. Look for places where someone has to guess what to do next, enter something twice, backtrack, or wonder whether an action worked.
-
-Have the performance agent profile the same flow. Measure how long the app takes to respond to input and how long the task takes to finish. Use traces or timing data to find what's causing delays, then fix the bottlenecks.
-
-Test each change separately against the original build under the same conditions. For each fix, show me what changed with before-and-after recordings and the relevant numbers. Repeat timing tests across several runs. Then run the full flow with the fixes together and check that the user can still complete the task.
-
-Open a PR with the improvements you verified. Include the recordings and measurements, and flag anything I should know before merging.
-```
-
-Source: [@expo](https://x.com/expo/status/2129961301510181302) (verified)
-
 ## Security and system cleanup
 
 <a id="security-audit-dashboard"></a>
