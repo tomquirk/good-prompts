@@ -110,6 +110,40 @@
       ]
     },
     {
+      "id": "urn:prompt-collection:exclude-code-folders-from-spotlight",
+      "url": "https://goodprompts.bot/prompts/exclude-code-folders-from-spotlight",
+      "title": "Stop Spotlight from indexing your repos and AI coding app folders",
+      "content_text": "Audit my Mac with `mdfind` to find which code/repo folders, worktrees, and AI coding app folders (Claude, Codex, T3 Code, Cursor, Antigravity, etc., including heavy ones in ~/Library/Application Support) are actively being indexed by Spotlight. Skip hidden dotfiles already at 0, and show me the indexed file counts.\n\nThen exclude the noisy folders via System Settings → Spotlight → Search Privacy (use Computer Use to do it if available; otherwise give me the exact paths to add). Do not rename folders to `.noindex` or use `.metadata_never_index`.\n\nFinally, verify with `mdfind` that all excluded folders drop to 0 indexed files while `/Applications` stays searchable.",
+      "summary": "Your Mac burns CPU, battery and SSD writes re-indexing repos, worktrees, node_modules and AI coding app data with Spotlight.",
+      "date_published": "2026-12-12T00:00:00+00:00",
+      "tags": [
+        "Security and system cleanup",
+        "macos",
+        "spotlight",
+        "performance",
+        "cleanup"
+      ],
+      "_prompt": {
+        "id": "exclude-code-folders-from-spotlight",
+        "category": "Security and system cleanup",
+        "use_when": "Your Mac burns CPU, battery and SSD writes re-indexing repos, worktrees, node_modules and AI coding app data with Spotlight.",
+        "scope": "machine",
+        "added_on": "2026-12-12",
+        "source": {
+          "url": "https://x.com/NicolasZu/status/2131267717785153752",
+          "author": "@NicolasZu",
+          "status": "verified"
+        },
+        "text_kind": "collected"
+      },
+      "external_url": "https://x.com/NicolasZu/status/2131267717785153752",
+      "authors": [
+        {
+          "name": "@NicolasZu"
+        }
+      ]
+    },
+    {
       "id": "urn:prompt-collection:harden-codebase-against-agent-mistakes",
       "url": "https://goodprompts.bot/prompts/harden-codebase-against-agent-mistakes",
       "title": "Audit how to make your codebase harder for agents to break",

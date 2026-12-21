@@ -942,6 +942,22 @@ Check this codebase for 5 cost risks: API keys exposed in client code, signup an
 
 Source: [@notomarsol](https://x.com/notomarsol/status/2133274279332425796) (verified)
 
+<a id="exclude-code-folders-from-spotlight"></a>
+
+### Stop Spotlight from indexing your repos and AI coding app folders
+
+Your Mac burns CPU, battery and SSD writes re-indexing repos, worktrees, node_modules and AI coding app data with Spotlight.
+
+```text
+Audit my Mac with `mdfind` to find which code/repo folders, worktrees, and AI coding app folders (Claude, Codex, T3 Code, Cursor, Antigravity, etc., including heavy ones in ~/Library/Application Support) are actively being indexed by Spotlight. Skip hidden dotfiles already at 0, and show me the indexed file counts.
+
+Then exclude the noisy folders via System Settings → Spotlight → Search Privacy (use Computer Use to do it if available; otherwise give me the exact paths to add). Do not rename folders to `.noindex` or use `.metadata_never_index`.
+
+Finally, verify with `mdfind` that all excluded folders drop to 0 indexed files while `/Applications` stays searchable.
+```
+
+Source: [@NicolasZu](https://x.com/NicolasZu/status/2131267717785153752) (verified)
+
 ## Agent workflows and retrospectives
 
 <a id="weekly-session-review"></a>

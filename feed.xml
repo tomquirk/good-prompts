@@ -44,6 +44,22 @@
       <category>audit</category>
     </item>
     <item>
+      <title>Stop Spotlight from indexing your repos and AI coding app folders</title>
+      <link>https://goodprompts.bot/prompts/exclude-code-folders-from-spotlight</link>
+      <guid isPermaLink="false">urn:prompt-collection:exclude-code-folders-from-spotlight</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Your Mac burns CPU, battery and SSD writes re-indexing repos, worktrees, node_modules and AI coding app data with Spotlight.&lt;/p&gt;&lt;pre&gt;Audit my Mac with `mdfind` to find which code/repo folders, worktrees, and AI coding app folders (Claude, Codex, T3 Code, Cursor, Antigravity, etc., including heavy ones in ~/Library/Application Support) are actively being indexed by Spotlight. Skip hidden dotfiles already at 0, and show me the indexed file counts.
+
+Then exclude the noisy folders via System Settings → Spotlight → Search Privacy (use Computer Use to do it if available; otherwise give me the exact paths to add). Do not rename folders to `.noindex` or use `.metadata_never_index`.
+
+Finally, verify with `mdfind` that all excluded folders drop to 0 indexed files while `/Applications` stays searchable.&lt;/pre&gt;&lt;p&gt;Source: &lt;a href="https://x.com/NicolasZu/status/2131267717785153752"&gt;@NicolasZu&lt;/a&gt; (verified)&lt;/p&gt;</description>
+      <category>Security and system cleanup</category>
+      <category>macos</category>
+      <category>spotlight</category>
+      <category>performance</category>
+      <category>cleanup</category>
+    </item>
+    <item>
       <title>Audit how to make your codebase harder for agents to break</title>
       <link>https://goodprompts.bot/prompts/harden-codebase-against-agent-mistakes</link>
       <guid isPermaLink="false">urn:prompt-collection:harden-codebase-against-agent-mistakes</guid>
