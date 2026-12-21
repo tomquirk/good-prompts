@@ -1304,6 +1304,27 @@
       }
     },
     {
+      "id": "find-launch-cost-risks",
+      "title": "Find the cost risks that can run up a bill before launch",
+      "category": "Security and system cleanup",
+      "tags": [
+        "cost",
+        "security",
+        "rate-limiting",
+        "api-keys",
+        "launch"
+      ],
+      "use_when": "You're about to launch an app and want to catch exposed API keys, missing rate limits, ungated paid features and unbounded uploads that could run up a big bill.",
+      "scope": "project",
+      "added_on": "2026-12-19",
+      "prompt": "Check this codebase for 5 cost risks: API keys exposed in client code, signup and API routes with no rate limiting, paid AI features available without a card, file uploads with no size or type limit, and any provider where I haven't set a spending cap. For each one, show me where it is and how to fix it.",
+      "source": {
+        "url": "https://x.com/notomarsol/status/2133274279332425796",
+        "author": "@notomarsol",
+        "status": "verified"
+      }
+    },
+    {
       "id": "review-agent-chat-history",
       "title": "Review 30 days of your coding agent chats for habits and mistakes",
       "category": "Agent workflows and retrospectives",
