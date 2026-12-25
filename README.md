@@ -39,6 +39,22 @@ pnpm check                            # Biome + strict TypeScript, as CI runs it
 
 It lives at [goodprompts.bot](https://goodprompts.bot). On Vercel, set Root Directory to `site`. Every push to `main` redeploys.
 
+## Weekly newsletter
+
+[`newsletter.yml`](.github/workflows/newsletter.yml) runs every Monday at 14:00 UTC. It builds the email with [react-email](https://react.email) ([`site/emails/weekly.tsx`](site/emails/weekly.tsx)) and creates a [Bento](https://bentonow.com) broadcast that sends an hour later, so a bad issue can be cancelled in Bento first. The email lists the prompts added in the last 7 days, the most liked prompts added in the last 30 days, and a link to [`/lucky`](https://goodprompts.bot/lucky), which redirects to a random prompt. A week with no new prompts sends nothing.
+
+```sh
+cd site
+pnpm newsletter                     # render to .newsletter/weekly.html, send nothing
+pnpm newsletter --date=2026-11-30   # the issue as of another day
+pnpm newsletter --draft             # also create a draft broadcast in Bento
+```
+
+Setup, once:
+
+- GitHub secrets `BENTO_SITE_UUID`, `BENTO_PUBLISHABLE_KEY` and `BENTO_SECRET_KEY`, and a repository variable `BENTO_FROM_EMAIL` (an author on the Bento account). The optional variable `BENTO_INCLUSIVE_TAGS` limits the send to subscribers with those tags.
+- On Vercel, `NEXT_PUBLIC_BENTO_SITE_KEY` (the same site UUID; it is public). The signup form on the home page only appears when it is set.
+
 ## Get a prompt picked for your project
 
 [`skills/daily-prompt`](skills/daily-prompt/SKILL.md) is a portable agent skill: ask it for a one-shot prompt and it picks one from the feed that fits what you're working on, never repeating one. Install it with the [skills CLI](https://skills.sh):

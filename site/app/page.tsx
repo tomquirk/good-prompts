@@ -12,13 +12,16 @@ import { PromptCard } from "@/components/prompt-card";
 import { PromptList } from "@/components/prompt-list";
 import { SetupCta } from "@/components/setup-cta";
 import { JsonLd, SiteFooter, SiteHeader } from "@/components/site-chrome";
+import { SubscribeForm } from "@/components/subscribe-form";
 import { TweetMarquee } from "@/components/tweet-marquee";
 import { getMetrics } from "@/lib/metrics";
-import { EDIT_URL, getPrompt, getPrompts } from "@/lib/prompts";
+import { getPrompt, getPrompts } from "@/lib/prompts";
+import { EDIT_URL } from "@/lib/repo";
 import {
   absolute,
   FEED_TYPES,
   formatDate,
+  LUCKY_PATH,
   lastUpdated,
   promptPath,
   SITE_DESCRIPTION,
@@ -35,6 +38,9 @@ const SETUP_PROMPT = readFileSync(join(process.cwd(), "..", "setup-prompt.md"), 
 // The bare install command, lifted from the setup prompt so the two never drift.
 const { command: INSTALL } = SETUP_PROMPT.match(/`(?<command>npx skills add [^`]+)`/u)?.groups ?? {};
 const SKILL_URL = "https://github.com/tomquirk/good-prompts/blob/main/skills/daily-prompt/SKILL.md";
+
+// The signup section only exists once the Bento site key is set at build time.
+const BENTO_SITE_KEY = process.env.NEXT_PUBLIC_BENTO_SITE_KEY;
 
 const link = "transition-colors hover:text-foreground";
 const compact = new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 });
@@ -170,7 +176,7 @@ export default async function Home() {
             </p>
 
             <div className="mt-8">
-              <SetupCta prompt={SETUP_PROMPT} count={prompts.length} />
+              <SetupCta prompt={SETUP_PROMPT} count={prompts.length} luckyHref={LUCKY_PATH} />
             </div>
             {/* One quiet line; the setup prompt and the bare install command fold away. */}
             <details className="group mt-1 max-w-lg text-xs text-muted-foreground">
@@ -266,6 +272,23 @@ export default async function Home() {
             <SetupCta prompt={SETUP_PROMPT} />
           </div>
         </section>
+
+        {BENTO_SITE_KEY ? (
+          <section
+            id="newsletter"
+            aria-labelledby="newsletter-heading"
+            className="flex flex-col items-center border-t py-16 text-center sm:py-20"
+          >
+            <h2 id="newsletter-heading" className="text-2xl font-medium tracking-tight text-balance sm:text-3xl">
+              The week&apos;s new prompts, by email
+            </h2>
+            <p className="mt-3 mb-7 max-w-md text-sm text-pretty text-muted-foreground">
+              One email every Monday: what was added this week and the most liked prompts of the month. Unsubscribe any
+              time.
+            </p>
+            <SubscribeForm siteKey={BENTO_SITE_KEY} />
+          </section>
+        ) : null}
 
         <p className="flex flex-wrap gap-x-4 gap-y-1 border-t py-6 text-xs text-muted-foreground">
           <span className="text-foreground">for bots</span>

@@ -9,7 +9,8 @@ import { PromptText } from "@/components/prompt-text";
 import { JsonLd, SiteFooter, SiteHeader } from "@/components/site-chrome";
 import { SourceTweet } from "@/components/source-tweet";
 import { getMetrics } from "@/lib/metrics";
-import { EDIT_URL, getPrompt, getPrompts, type Prompt } from "@/lib/prompts";
+import { getPrompt, getPrompts, type Prompt } from "@/lib/prompts";
+import { EDIT_URL } from "@/lib/repo";
 import { absolute, authorUrl, FEED_TYPES, formatDate, promptPath, SITE_NAME, SITE_URL, scopeLabel } from "@/lib/site";
 
 export const dynamicParams = false;

@@ -3,7 +3,10 @@ import type { Prompt } from "@/lib/prompts";
 
 export const SITE_NAME = "Good Prompts";
 
-export const SITE_URL = process.env.NODE_ENV === "production" ? "https://goodprompts.bot" : "http://localhost:3000";
+/** The live site. Emails link here whatever environment built them. */
+export const PROD_URL = "https://goodprompts.bot";
+
+export const SITE_URL = process.env.NODE_ENV === "production" ? PROD_URL : "http://localhost:3000";
 
 export const SITE_DESCRIPTION =
   "Good one-shot prompts for Claude Code, Codex and other coding agents, from viral X.com posts and ranked by likes. For when you got tokens to burn.";
@@ -15,6 +18,8 @@ export const FEED_TYPES = {
 };
 
 export const promptPath = (id: string) => `/prompts/${id}`;
+/** Redirects to a random prompt. */
+export const LUCKY_PATH = "/lucky";
 export const absolute = (path: string) => new URL(path, SITE_URL).toString();
 
 /** "@handle" -> profile URL on X, when the author is an X handle. */
