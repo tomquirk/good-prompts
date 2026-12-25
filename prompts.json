@@ -1423,6 +1423,126 @@
         "author": "@cyrilXBT",
         "status": "verified"
       }
+    },
+    {
+      "id": "keep-agent-history-six-months",
+      "title": "Make every coding agent keep its history for at least 6 months",
+      "category": "Agent workflows and retrospectives",
+      "tags": [
+        "history",
+        "configuration",
+        "retention",
+        "agents"
+      ],
+      "use_when": "You want later audits of your agent history to have months of sessions to work from.",
+      "scope": "machine",
+      "added_on": "2026-12-25",
+      "prompt": "Go through all the agent configs on all my machines for the code agents I use, such as Claude Code, Codex, Antigravity etc. Make sure they all preserve history for at least 6 months.",
+      "source": {
+        "url": "https://x.com/theo/status/2136193754206015597",
+        "author": "@theo",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "find-compute-bottlenecks-from-agent-history",
+      "title": "Find where agents were bottlenecked by CPU, RAM and compute",
+      "category": "Agent workflows and retrospectives",
+      "tags": [
+        "history",
+        "compute",
+        "performance",
+        "parallel"
+      ],
+      "use_when": "You run several agents at once and want to find where CPU, RAM or compute held them back, then open PRs for the wins.",
+      "scope": "project",
+      "added_on": "2026-12-25",
+      "prompt": "Audit my history using agents in this codebase and find places where we were bottlenecked by CPU, RAM and compute availability. How can we optimize our codebase and our workflows to use less compute? Open PRs for all the wins you find, and rank them by size of win and level of risk (high, medium and low). Label them all \"COMPUTE WINS\" at the top of the description.",
+      "source": {
+        "url": "https://x.com/theo/status/2136193755938222190",
+        "author": "@theo",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "speed-up-slow-agent-tool-calls",
+      "title": "Find slow agent tool calls in your history and speed them up",
+      "category": "Agent workflows and retrospectives",
+      "tags": [
+        "history",
+        "tool-calls",
+        "performance",
+        "agents"
+      ],
+      "use_when": "Your agents spend a lot of time waiting on tool calls and you want PRs that make those calls faster.",
+      "scope": "project",
+      "added_on": "2026-12-25",
+      "prompt": "Audit my history using agents in this codebase and find places where tool calls were slow. How much time is spent waiting on things? What things can we speed up by 10x? Open PRs for all the wins you find, and rank them by size of win and level of risk (high, medium and low). Label them all \"TOOL CALL WINS\" at the top of the description.",
+      "source": {
+        "url": "https://x.com/theo/status/2136193757372686745",
+        "author": "@theo",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "turn-agent-failure-history-into-evals",
+      "title": "Turn recurring agent failures from your history into evals",
+      "category": "Agent workflows and retrospectives",
+      "tags": [
+        "history",
+        "evals",
+        "failures",
+        "agents"
+      ],
+      "use_when": "Your agents keep hitting the same failures and you want those cases turned into evals you can iterate against.",
+      "scope": "project",
+      "added_on": "2026-12-25",
+      "prompt": "I want you to go through my entire history across the fleet, take all the failure cases you see popping up regularly, and help me turn them into an eval we can use to improve the quality of the tooling inside of this project. Ideally, we should be able to recreate the specific failure points our agents ran into with everything from the skills to the tools to the system prompt to the Claude and agentmd all included in a simple to edit and modify test environment.\n\nOnce you have stripped these use cases out and turned them into an eval, confirm that they still fail the way they did in my real-world usage. Once you have succeeded in this, I want to make them better. We should start iterating on those system prompts, on the skills, on the tools, in order to take a bad score in our own eval up to be as high as possible.\n\nMake sure you actually use Claude Code directly in this eval because I want to take advantage of my subsidized tokens through my subscription. It resets in 4 hours, so do as much of this as you can until then and parallelize heavily.",
+      "source": {
+        "url": "https://x.com/theo/status/2136193760891724100",
+        "author": "@theo",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "slop-audit-llm-junk-read-only",
+      "title": "Audit your codebase for LLM slop, read-only",
+      "category": "Codebase audits and simplification",
+      "tags": [
+        "audit",
+        "slop",
+        "read-only",
+        "subagents"
+      ],
+      "use_when": "You want a read-only map of the junk LLMs tend to add, with each finding challenged by a second agent before it counts.",
+      "scope": "project",
+      "added_on": "2026-12-25",
+      "prompt": "I'm sending you deep on a SLOP AUDIT. Use a workflow with tons of subagents. Leave no stone unturned.\n\n1. Search the web for real examples of the junk LLMs add to codebases and turn them into a catalog: tests that can't fail, wrappers that do nothing, comments that repeat the code, \"legacy\" support nobody needs, handling for cases that can't happen, the same logic written three times.\n2. Read every source and test file in full against that catalog. No sampling.\n3. Give every finding to a second agent whose job is to prove the code is needed. Imports aren't the only callers. Check config, entry points, build scripts, dynamic loading and anything other people install or fork.\n4. Merge duplicates so each line is only counted once.\n\nDon't change any code yet. Come back with the types of slop, where they are, how many lines can go, how risky each group is and any real bugs you found along the way.",
+      "source": {
+        "url": "https://x.com/theo/status/2136193762397438207",
+        "author": "@theo",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "close-stale-prs-and-issues",
+      "title": "Close stale, duplicate and fixed PRs and issues after showing you first",
+      "category": "Codebase audits and simplification",
+      "tags": [
+        "pull-requests",
+        "issues",
+        "cleanup",
+        "github"
+      ],
+      "use_when": "A repo has piled up open PRs and issues and you want an agent to propose which to close, then close them only after you approve.",
+      "scope": "project",
+      "added_on": "2026-12-25",
+      "prompt": "This repo has too many PRs and open issues right now. Help me close as many as possible without losing anything important. Code is cheap nowadays thanks to agents, operate accordingly.\n\nReview every issue and PR currently open in this repo. Every single one. Use workflows, with about 30 agents at a time so you don't take down this machine. Be conscious of ram and cpu usage.\n\nMake sure each reviewer reads the whole pr/issue, checks it against the current code, recent commits and past closed items. Close it if it's fixed, a duplicate, stale, out of scope or too small to matter. Lean toward closing. We can always reopen.\n\nAnything that was touched by a maintainer in the last 7 days should be left alone.\n\nBefore you close anything, show me the totals, 20 examples including the ones you're least sure about, and 3 sample comments.\n\nOnce I approve, recheck each one for new activity right before closing it. Leave a short reason, and say it was an automated pass and we'll reopen it if we got it wrong. Try to be efficient with GitHub rate limits (look at T3 Code's repo if you want help being more efficient with them). Finish with the open items I should look at first.",
+      "source": {
+        "url": "https://x.com/theo/status/2136193765660610755",
+        "author": "@theo",
+        "status": "verified"
+      }
     }
   ]
 }
