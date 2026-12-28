@@ -2,100 +2,100 @@
   "schema_version": 1,
   "tweets": {
     "2084333430280786115": {
-      "likes": 132,
+      "likes": 131,
       "replies": 11,
       "reposts": 8,
       "quotes": 3,
-      "views": 119104,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 119117,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2091331251211059468": {
-      "likes": 771,
+      "likes": 770,
       "replies": 34,
       "reposts": 43,
       "quotes": 5,
-      "views": 68387,
-      "fetched_at": "2026-12-27T19:57:31Z"
+      "views": 68391,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2091603024817062192": {
-      "likes": 1139,
+      "likes": 1138,
       "replies": 33,
       "reposts": 66,
       "quotes": 4,
-      "views": 175551,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 175568,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2092688531705729210": {
       "likes": 307,
       "replies": 7,
       "reposts": 18,
       "quotes": 0,
-      "views": 31691,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 31692,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2102623376196194763": {
       "likes": 352,
       "replies": 37,
       "reposts": 8,
       "quotes": 6,
-      "views": 32075,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 32078,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2102851496626757730": {
       "likes": 133,
       "replies": 10,
       "reposts": 6,
       "quotes": 0,
-      "views": 22157,
-      "fetched_at": "2026-12-27T19:57:31Z"
+      "views": 22164,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2103469567964254587": {
       "likes": 187,
       "replies": 3,
       "reposts": 10,
       "quotes": 1,
-      "views": 31938,
-      "fetched_at": "2026-12-27T19:57:31Z"
+      "views": 31944,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2104088147739242660": {
       "likes": 650,
       "replies": 51,
       "reposts": 32,
       "quotes": 3,
-      "views": 46913,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 46934,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2111457244311347691": {
       "likes": 859,
       "replies": 39,
       "reposts": 36,
       "quotes": 3,
-      "views": 74140,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 74153,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2113361252173091114": {
-      "likes": 820,
+      "likes": 819,
       "replies": 64,
       "reposts": 44,
       "quotes": 8,
-      "views": 66207,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 66215,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2113961716686127275": {
-      "likes": 935,
+      "likes": 936,
       "replies": 49,
       "reposts": 51,
       "quotes": 5,
-      "views": 105447,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 105463,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2114772499686998221": {
-      "likes": 1743,
+      "likes": 1741,
       "replies": 72,
       "reposts": 78,
       "quotes": 4,
-      "views": 79241,
-      "fetched_at": "2026-12-27T19:57:31Z"
+      "views": 79260,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2114842635743674790": {
       "likes": 78,
@@ -106,124 +106,124 @@
       "fetched_at": "2026-12-24T22:03:53Z"
     },
     "2116552016218710389": {
-      "likes": 8854,
+      "likes": 8856,
       "replies": 170,
       "reposts": 423,
       "quotes": 314,
-      "views": 2428857,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 2430388,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2117099613022732412": {
-      "likes": 1875,
+      "likes": 1876,
       "replies": 41,
       "reposts": 42,
       "quotes": 14,
-      "views": 214020,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 214076,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2117281830449942825": {
-      "likes": 5993,
+      "likes": 5990,
       "replies": 135,
       "reposts": 327,
       "quotes": 31,
-      "views": 465800,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 465941,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2117400205314421058": {
       "likes": 928,
       "replies": 13,
       "reposts": 24,
       "quotes": 7,
-      "views": 109436,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 109470,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2118119394517950725": {
       "likes": 92,
       "replies": 3,
       "reposts": 5,
       "quotes": 1,
-      "views": 25699,
-      "fetched_at": "2026-12-27T19:57:31Z"
+      "views": 25702,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2118690987153186845": {
-      "likes": 2666,
+      "likes": 2667,
       "replies": 33,
       "reposts": 100,
       "quotes": 14,
-      "views": 119674,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 119735,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2119676620680339490": {
       "likes": 1096,
       "replies": 10,
       "reposts": 34,
       "quotes": 8,
-      "views": 37182,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 37197,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2119844974019973308": {
       "likes": 119,
       "replies": 15,
       "reposts": 6,
       "quotes": 0,
-      "views": 7606,
-      "fetched_at": "2026-12-26T22:10:06Z"
+      "views": 7610,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2119870644514893997": {
-      "likes": 1393,
+      "likes": 1392,
       "replies": 24,
       "reposts": 44,
       "quotes": 5,
-      "views": 106171,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 106212,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2119924895060795492": {
-      "likes": 935,
+      "likes": 934,
       "replies": 19,
       "reposts": 39,
       "quotes": 12,
-      "views": 73266,
-      "fetched_at": "2026-12-27T19:57:31Z"
+      "views": 73304,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2120040764243894547": {
       "likes": 1122,
       "replies": 18,
       "reposts": 61,
       "quotes": 2,
-      "views": 72549,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 72585,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2120113139996086409": {
       "likes": 158,
       "replies": 18,
       "reposts": 5,
       "quotes": 4,
-      "views": 13260,
-      "fetched_at": "2026-12-26T22:10:06Z"
+      "views": 13269,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2120341112959455559": {
       "likes": 223,
       "replies": 8,
       "reposts": 3,
       "quotes": 0,
-      "views": 16391,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 16402,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2120508498236596597": {
-      "likes": 4383,
-      "replies": 86,
+      "likes": 4382,
+      "replies": 85,
       "reposts": 155,
       "quotes": 16,
-      "views": 163331,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 163448,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2120864199324889469": {
       "likes": 196,
       "replies": 27,
       "reposts": 9,
       "quotes": 4,
-      "views": 11357,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 11358,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2121268144471695462": {
       "likes": 27,
@@ -234,12 +234,12 @@
       "fetched_at": "2026-12-26T22:10:06Z"
     },
     "2121990184816484483": {
-      "likes": 2827,
+      "likes": 2828,
       "replies": 57,
       "reposts": 73,
       "quotes": 20,
-      "views": 195039,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 195164,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2122480180128350443": {
       "likes": 150,
@@ -250,20 +250,20 @@
       "fetched_at": "2026-12-21T22:04:50Z"
     },
     "2123029498694410401": {
-      "likes": 2111,
+      "likes": 2108,
       "replies": 59,
       "reposts": 54,
       "quotes": 9,
-      "views": 79249,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 79320,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2124285595925217484": {
       "likes": 1184,
       "replies": 49,
       "reposts": 76,
       "quotes": 15,
-      "views": 144055,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 144099,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2124330026023743617": {
       "likes": 41,
@@ -278,16 +278,16 @@
       "replies": 50,
       "reposts": 47,
       "quotes": 6,
-      "views": 65013,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 65040,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2124706066516885709": {
-      "likes": 7235,
+      "likes": 7237,
       "replies": 162,
       "reposts": 251,
       "quotes": 58,
-      "views": 866636,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 867108,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2125360401995153538": {
       "likes": 2,
@@ -306,172 +306,188 @@
       "fetched_at": "2026-12-27T22:04:29Z"
     },
     "2126754224843473374": {
-      "likes": 41422,
+      "likes": 41436,
       "replies": 1198,
-      "reposts": 2573,
+      "reposts": 2577,
       "quotes": 1098,
-      "views": 5497379,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 5504233,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2127105345688359231": {
-      "likes": 2274,
+      "likes": 2275,
       "replies": 35,
       "reposts": 87,
       "quotes": 41,
-      "views": 283100,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 283277,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2127465377127178293": {
-      "likes": 1308,
+      "likes": 1309,
       "replies": 37,
       "reposts": 45,
       "quotes": 9,
-      "views": 76106,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 76188,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2127657073265819851": {
       "likes": 202,
       "replies": 5,
       "reposts": 11,
       "quotes": 1,
-      "views": 26810,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 26854,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2127799873571336547": {
       "likes": 3636,
       "replies": 69,
       "reposts": 130,
       "quotes": 16,
-      "views": 127738,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 127923,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2128167177929081303": {
       "likes": 393,
       "replies": 19,
       "reposts": 10,
       "quotes": 5,
-      "views": 21078,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 21092,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2128231120923967979": {
       "likes": 372,
       "replies": 6,
       "reposts": 9,
       "quotes": 1,
-      "views": 15514,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 15548,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2128375843487408461": {
-      "likes": 3106,
+      "likes": 3104,
       "replies": 61,
       "reposts": 149,
       "quotes": 10,
-      "views": 402200,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 402291,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2128423711384703020": {
       "likes": 357,
       "replies": 8,
       "reposts": 9,
       "quotes": 0,
-      "views": 15411,
-      "fetched_at": "2026-12-27T19:57:31Z"
+      "views": 15435,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2128512313087201314": {
-      "likes": 2691,
+      "likes": 2690,
       "replies": 61,
       "reposts": 107,
       "quotes": 9,
-      "views": 131686,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 131837,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2128595523787431957": {
-      "likes": 24625,
-      "replies": 624,
-      "reposts": 2142,
-      "quotes": 522,
-      "views": 3368499,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "likes": 24637,
+      "replies": 626,
+      "reposts": 2145,
+      "quotes": 523,
+      "views": 3376772,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2129770638068072758": {
       "likes": 423,
       "replies": 5,
       "reposts": 11,
       "quotes": 1,
-      "views": 18345,
-      "fetched_at": "2026-12-27T19:57:31Z"
+      "views": 18378,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2129954085780812197": {
-      "likes": 71,
+      "likes": 72,
       "replies": 14,
       "reposts": 10,
       "quotes": 2,
-      "views": 7108,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 7115,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2130120800783266017": {
       "likes": 1295,
       "replies": 56,
       "reposts": 50,
       "quotes": 4,
-      "views": 106626,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 106709,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2130648932166566133": {
       "likes": 71,
       "replies": 23,
       "reposts": 11,
       "quotes": 0,
-      "views": 7798,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 7807,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2130678867601883355": {
       "likes": 185,
       "replies": 14,
       "reposts": 18,
       "quotes": 1,
-      "views": 27955,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 27976,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2131267717785153752": {
-      "likes": 1174,
+      "likes": 1173,
       "replies": 35,
       "reposts": 32,
       "quotes": 6,
-      "views": 110413,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 110519,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2131460104763650538": {
       "likes": 51,
       "replies": 3,
       "reposts": 1,
       "quotes": 0,
-      "views": 1380,
-      "fetched_at": "2026-12-27T19:57:31Z"
+      "views": 1385,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2133274279332425796": {
       "likes": 51,
       "replies": 24,
       "reposts": 3,
       "quotes": 1,
-      "views": 4407,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 4420,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
     "2134316944102736369": {
       "likes": 75,
       "replies": 22,
       "reposts": 5,
       "quotes": 3,
-      "views": 7864,
-      "fetched_at": "2026-12-27T22:04:29Z"
+      "views": 7883,
+      "fetched_at": "2026-12-28T22:09:35Z"
     },
-    "2136819360966574233": {
-      "likes": 362,
-      "replies": 19,
-      "reposts": 21,
+    "2136673389913714730": {
+      "likes": 238,
+      "replies": 1,
+      "reposts": 16,
+      "quotes": 4,
+      "views": 29156,
+      "fetched_at": "2026-12-28T22:09:35Z"
+    },
+    "2137539336098959629": {
+      "likes": 432,
+      "replies": 27,
+      "reposts": 19,
+      "quotes": 3,
+      "views": 16098,
+      "fetched_at": "2026-12-28T22:09:35Z"
+    },
+    "2137628726397456679": {
+      "likes": 93,
+      "replies": 7,
+      "reposts": 3,
       "quotes": 1,
-      "views": 31025,
-      "fetched_at": "2026-12-27T22:04:59Z"
+      "views": 23514,
+      "fetched_at": "2026-12-28T22:09:35Z"
     }
   }
 }
