@@ -1423,6 +1423,68 @@
         "author": "@cyrilXBT",
         "status": "verified"
       }
+    },
+    {
+      "id": "test-duplicate-writes-same-millisecond",
+      "title": "Test every write endpoint, webhook and job for duplicate submissions",
+      "category": "Testing and verification",
+      "tags": [
+        "testing",
+        "idempotency",
+        "webhooks",
+        "retries",
+        "concurrency"
+      ],
+      "use_when": "You want to find writes that duplicate or break when a double-click, retry or webhook replay fires the same action twice at once.",
+      "scope": "project",
+      "added_on": "2026-12-29",
+      "prompt": "Write a test that fires every write endpoint, webhook, and job in this codebase twice at the exact same millisecond (double-click, retry, webhook replay). Fix everything that duplicates or breaks, then show me what it caught",
+      "source": {
+        "url": "https://x.com/pontusab/status/2137539336098959629",
+        "author": "@pontusab",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "speed-up-vitest-unnecessary-imports",
+      "title": "Speed up a Vitest suite by removing unnecessary imports",
+      "category": "Performance",
+      "tags": [
+        "vitest",
+        "tests",
+        "imports",
+        "barrel-files",
+        "performance"
+      ],
+      "use_when": "A Vitest suite is slow because tests pull in shared helpers or barrel files that load code they never use.",
+      "scope": "project",
+      "added_on": "2026-12-29",
+      "prompt": "You're a coding agent working in the user's repository. If this upgrade doesn't apply, say why in one line and stop.\nSkip commits and external actions (like pushes, deployments or secret changes) unless the user explicitly requests them.\nPrefer removing work over tuning for today's workload. Verify the benefit in this project, not against a published benchmark. Report any work shifted elsewhere and when tuning would need revisiting.\n\nSpeed up this Vitest suite by removing unnecessary imports (https://vitest.dev/guide/profiling-test-performance#file-import).\nCheck installed versions (`vp toolchain` with Vite+). If Vitest 4.1+ is available, don't upgrade or migrate. Otherwise stop for separate approval of the required upgrade or migration, then verify and re-baseline.\n\n1. Run the full suite (`vp test run` or `vitest run`). Record wall time, phase breakdown, test counts and coverage. Repeat with `--experimental.importDurations.print` to find slow imports. If the table is missing, add `--reporter=default` for profiling only.\n2. Trace costly modules back to the tests, shared helpers or `setupFiles` that load them. `Self` excludes static imports; `Total` includes them. If `Self` is high, inspect top-level work. If `Total` dwarfs `Self`, follow the imports, especially barrel re-exports.\n3. Try one change at a time: use a narrower public entry point, split a shared helper or move an expensive fixture into the tests that need it. Preserve public APIs, required side effects, mocks and test isolation.\n4. Profile again to confirm which work disappeared. Reject changes that just move the cost into setup or test execution.\n\nAlternate full-suite runs of the original and modified code without profiling. Match cache states and require identical test counts, results and coverage. Report before/after medians for wall time, imports and transforms.\nIf there's no measurable benefit or behavior regresses, revert only your experimental edits and report no change.",
+      "source": {
+        "url": "https://x.com/voidzerodev/status/2136673389913714730",
+        "author": "@voidzerodev",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "build-iphone-app-from-paid-feature-complaints",
+      "title": "Build a native iPhone app for the one feature you pay for, with its top complaints fixed",
+      "category": "Product",
+      "tags": [
+        "ios",
+        "product",
+        "reviews",
+        "prototype"
+      ],
+      "use_when": "You pay for an app every month just to use one feature and want a coding agent to rebuild that feature as your own native iPhone app.",
+      "scope": "project",
+      "added_on": "2026-12-29",
+      "prompt": "Ask me which app I pay for every month just to use one feature.\n\nLook up its 1- and 2-star reviews. Find the 5 most common complaints about that feature and quote the users.\n\nThen build me that one feature as my own native iPhone app, with all 5 fixed. If theirs takes 6 taps, mine takes 2. No sign-up, no ads, no subscription.\n\nEvery button must really work: no placeholders, no fake data.\n\nShow me the live preview, tap through it like a first-time user, fix whatever feels clumsy, then ask me what to change.",
+      "source": {
+        "url": "https://x.com/Voxyz_ai/status/2137628726397456679",
+        "author": "@Voxyz_ai",
+        "status": "verified"
+      }
     }
   ]
 }
