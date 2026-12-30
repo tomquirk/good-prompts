@@ -1423,6 +1423,27 @@
         "author": "@cyrilXBT",
         "status": "verified"
       }
+    },
+    {
+      "id": "ablate-stale-harness-customizations",
+      "title": "Check which harness skills, MCPs and AGENTS.md changes from the past year you still need",
+      "category": "Agent workflows and retrospectives",
+      "tags": [
+        "harness",
+        "skills",
+        "mcp",
+        "agents-md",
+        "cleanup"
+      ],
+      "use_when": "Your agent harness has picked up skills, MCP servers and AGENTS.md instructions over the past year, and you want to see which of them a newer model still needs before changing anything.",
+      "scope": "machine",
+      "added_on": "2026-12-31",
+      "prompt": "Go through my harness and ablate all skills, MCPs and AGENTS.md changes I made over the past year to see if I still need them today. Then propose me changes and make a draft PR to update all my skills, MCPs and AGENTS.md",
+      "source": {
+        "url": "https://x.com/PatrickToulme/status/2137622937284833301",
+        "author": "@PatrickToulme",
+        "status": "verified"
+      }
     }
   ]
 }
