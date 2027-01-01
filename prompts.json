@@ -1423,6 +1423,27 @@
         "author": "@cyrilXBT",
         "status": "verified"
       }
+    },
+    {
+      "id": "review-claude-configs-for-opus-5-6",
+      "title": "Review every Claude config on your machine for Opus 5.6",
+      "category": "Agent workflows and retrospectives",
+      "tags": [
+        "claude-code",
+        "opus-5-6",
+        "migration",
+        "configuration",
+        "review"
+      ],
+      "use_when": "You have moved, or are moving, to Claude Opus 5.6 and want a read-only list of leftover Opus 5.5 settings, grammar-sacrificing rules and API calls that can now return a 400.",
+      "scope": "machine",
+      "added_on": "2026-12-22",
+      "prompt": "Read both guides and review every Claude config on this computer: ~/.claude (CLAUDE.md, settings, skills, agents, commands, memories), each project's CLAUDE.md and AGENTS.md, and any code that calls the Claude API.\n\nFind three kinds of problems: rules that trade grammar for brevity, like 'sacrifice grammar' or 'drop grammar'; settings saved for Opus 5.5, like model, auto-compact, or effort (5.6 starts at medium); and API code that can return a 400 on Opus 5.6, like editing earlier turns, temperature or top_p (even at the default), assistant prefill, thinking set to disabled, or nullable in structured outputs, plus old beta headers.\n\nFor each issue, give the file path, quote the original line, explain its impact, and suggest the smallest change needed. Leave my other Opus 5.5 prompts alone. Don't print API keys.\n\nShow me the recommendations first. Don't modify anything yet.\n\nGuides:\n- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6\n- https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+      "source": {
+        "url": "https://x.com/Voxyz_ai/status/2135128175269343725",
+        "author": "@Voxyz_ai",
+        "status": "verified"
+      }
     }
   ]
 }
