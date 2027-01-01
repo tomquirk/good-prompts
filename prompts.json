@@ -1423,6 +1423,46 @@
         "author": "@cyrilXBT",
         "status": "verified"
       }
+    },
+    {
+      "id": "cpu-profile-optimization-table",
+      "title": "Find 10 CPU optimizations from a profile, as a ranked table",
+      "category": "Performance",
+      "tags": [
+        "performance",
+        "cpu",
+        "profiling",
+        "read-only"
+      ],
+      "use_when": "You have a CPU profile for an app and want a ranked list of optimizations, with expected speedups and trade-offs, before any code changes.",
+      "scope": "project",
+      "added_on": "2027-01-02",
+      "prompt": "Collect a CPU profile for <app> from <continuous profiler> for the last hour and find 10 areas that can be optimized. Don't write code yet, produce an enumerated table of optimizations and the expected speed up based on the CPU profile, sorted by speed up, and include a column for trade-offs/downsides. Search <internally> and don't include proposals if someone else is working on them or recently pushed a fix. Use subagents.",
+      "source": {
+        "url": "https://x.com/DanielLockyer/status/2138890747063546213",
+        "author": "@DanielLockyer",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "improve-project-against-rivals-blind-rounds",
+      "title": "Improve a project against its rivals over blind comparison rounds",
+      "category": "Product",
+      "tags": [
+        "product",
+        "iteration",
+        "competitors",
+        "review"
+      ],
+      "use_when": "You want an agent to push an old project toward beating the market leader, keeping only changes a fresh agent prefers in a blind comparison.",
+      "scope": "project",
+      "added_on": "2027-01-02",
+      "prompt": "Make this project 1000x better. Build something people would ditch the market leader for. Study top rivals online. Implement improvements I’d never think to ask for. Without touching the original, change one thing on a copy, shuffle old and new, let a fresh agent pick blind, keep the winner, and repeat until ours beats theirs, 20 rounds max.",
+      "source": {
+        "url": "https://x.com/Voxyz_ai/status/2138991133204021635",
+        "author": "@Voxyz_ai",
+        "status": "verified"
+      }
     }
   ]
 }
