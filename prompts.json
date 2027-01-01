@@ -1423,6 +1423,27 @@
         "author": "@cyrilXBT",
         "status": "verified"
       }
+    },
+    {
+      "id": "improve-visuals-keep-best-rounds",
+      "title": "Improve your app's visuals over many rounds, keeping the best",
+      "category": "Design and experience",
+      "tags": [
+        "design",
+        "ui",
+        "visual",
+        "iteration",
+        "polish"
+      ],
+      "use_when": "Your coding agent calls the design done after one pass and you want it to keep improving the visuals, committing each round and keeping the best version.",
+      "scope": "project",
+      "added_on": "2026-12-23",
+      "prompt": "Make visuals look better. Up to 100 rounds, commit each. Keep the best version until one beats it. Stop if you go in circles. Original can win.",
+      "source": {
+        "url": "https://x.com/Voxyz_ai/status/2135435204915323197",
+        "author": "@Voxyz_ai",
+        "status": "verified"
+      }
     }
   ]
 }
