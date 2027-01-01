@@ -1,0 +1,47 @@
+name: newsletter
+
+# Builds the weekly email from prompts.json and metrics.json and hands it to
+# Bento. The schedule sends for real: Bento holds it for an hour first, so a
+# bad issue can still be cancelled in the Bento dashboard.
+on:
+  schedule:
+    - cron: "0 14 * * 1" # Mondays, 14:00 UTC
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: draft leaves it in Bento for review; send schedules it
+        type: choice
+        options: [draft, send]
+        default: draft
+
+permissions:
+  contents: read
+
+concurrency: newsletter
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: site/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+      - name: Build and hand to Bento
+        run: pnpm newsletter "--$MODE"
+        env:
+          MODE: ${{ inputs.mode || 'send' }}
+          BENTO_SITE_UUID: ${{ secrets.BENTO_SITE_UUID }}
+          BENTO_PUBLISHABLE_KEY: ${{ secrets.BENTO_PUBLISHABLE_KEY }}
+          BENTO_SECRET_KEY: ${{ secrets.BENTO_SECRET_KEY }}
+          BENTO_FROM_EMAIL: ${{ vars.BENTO_FROM_EMAIL }}
+          BENTO_INCLUSIVE_TAGS: ${{ vars.BENTO_INCLUSIVE_TAGS }}

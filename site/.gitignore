@@ -44,3 +44,6 @@ next-env.d.ts
 /public/prompts.json
 /public/feed.json
 /public/feed.xml
+
+# rendered by scripts/newsletter.tsx
+/.newsletter/

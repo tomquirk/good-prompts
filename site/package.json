@@ -6,6 +6,7 @@
     "dev": "node scripts/sync-data.mjs && next dev",
     "build": "node scripts/sync-data.mjs && next build && node scripts/csp.mjs",
     "start": "next start",
+    "newsletter": "tsx scripts/newsletter.tsx",
     "lint": "biome check",
     "format": "biome check --write",
     "typecheck": "next typegen && tsc --noEmit",
@@ -14,6 +15,8 @@
   "dependencies": {
     "@base-ui/react": "^1.9.0",
     "@lobehub/icons-static-svg": "1.103.0",
+    "@react-email/components": "^1.0.12",
+    "@react-email/render": "^2.3.2",
     "@vercel/analytics": "^2.0.1",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
@@ -34,6 +37,7 @@
     "geist": "1.9.2",
     "shadcn": "^4.23.0",
     "tailwindcss": "4.3.3",
+    "tsx": "^4.23.16",
     "typescript": "^5"
   },
   "packageManager": "pnpm@12.18.0"

@@ -2,8 +2,8 @@ import { ArrowUpRightIcon } from "lucide-react";
 import Link from "next/link";
 import { MascotArt } from "@/components/mascot-art";
 import { rawHtml } from "@/lib/html";
-import { EDIT_URL, REPO_URL, SKILLS_SH_URL } from "@/lib/prompts";
-import { SITE_NAME } from "@/lib/site";
+import { EDIT_URL, REPO_URL, SKILLS_SH_URL } from "@/lib/repo";
+import { LUCKY_PATH, SITE_NAME } from "@/lib/site";
 
 export function SiteHeader() {
   return (
@@ -15,6 +15,9 @@ export function SiteHeader() {
       <nav aria-label="Site" className="flex items-center gap-1 text-muted-foreground">
         <Link href="/#prompts" className="hidden px-2 py-2 transition-colors hover:text-foreground sm:inline">
           prompts
+        </Link>
+        <Link href={LUCKY_PATH} prefetch={false} className="px-2 py-2 transition-colors hover:text-foreground">
+          lucky
         </Link>
         <a
           href={SKILLS_SH_URL}

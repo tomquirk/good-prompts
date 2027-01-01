@@ -1,5 +1,6 @@
 import "server-only";
-import { getPrompts, type Prompt, REPO_URL } from "@/lib/prompts";
+import { getPrompts, type Prompt } from "@/lib/prompts";
+import { REPO_URL } from "@/lib/repo";
 import { absolute, formatDate, lastUpdated, promptPath, SITE_DESCRIPTION, SITE_NAME, scopeLabel } from "@/lib/site";
 
 /** One prompt's lines: a link and summary, plus the full text when `full`. */

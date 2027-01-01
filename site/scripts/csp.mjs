@@ -5,24 +5,30 @@
 import { createHash } from "node:crypto";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
+import process from "node:process";
 
 const OUT = new URL("../out/", import.meta.url).pathname;
 const INLINE_SCRIPT = /<script(?![^>]*\bsrc=)(?<attrs>[^>]*)>(?<body>[\s\S]*?)<\/script>/gu;
 const HEAD = /<head(?:\s[^>]*)?>/u;
 const DATA_TYPE = /\btype="application\/(?:ld\+)?json"/u;
 
+// The newsletter signup loads bento.js on submit. Its hosts are only allowed
+// when the signup is switched on (see components/subscribe-form.tsx).
+const BENTO = process.env.NEXT_PUBLIC_BENTO_SITE_KEY ? " https://*.bentonow.com" : "";
+const BENTO_SCRIPT = BENTO && " https://fast.bentonow.com";
+
 /** @param {string[]} hashes */
 const policy = (hashes) =>
   [
     "default-src 'self'",
-    `script-src 'self' ${hashes.join(" ")}`,
+    `script-src 'self'${BENTO_SCRIPT} ${hashes.join(" ")}`,
     "style-src 'self'",
     // React renders a few style="" attributes (mascot eyes, tweet embeds).
     "style-src-attr 'unsafe-inline'",
-    "img-src 'self' data: https://pbs.twimg.com https://abs.twimg.com",
+    `img-src 'self' data: https://pbs.twimg.com https://abs.twimg.com${BENTO}`,
     "media-src https://video.twimg.com",
     "font-src 'self'",
-    "connect-src 'self'",
+    `connect-src 'self'${BENTO}`,
     "object-src 'none'",
     "base-uri 'none'",
     "form-action 'none'",
