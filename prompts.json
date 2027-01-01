@@ -1423,6 +1423,27 @@
         "author": "@cyrilXBT",
         "status": "verified"
       }
+    },
+    {
+      "id": "audit-claude-code-config-against-changelog",
+      "title": "Find Claude Code commands and settings in your config that the changelog says are gone",
+      "category": "Agent workflows and retrospectives",
+      "tags": [
+        "claude-code",
+        "changelog",
+        "configuration",
+        "audit",
+        "read-only"
+      ],
+      "use_when": "Your CLAUDE.md, skills, commands, hooks or settings may still mention Claude Code commands, shortcuts or flags that later versions removed or replaced.",
+      "scope": "machine",
+      "added_on": "2026-12-30",
+      "prompt": "Clone https://github.com/anthropics/claude-code and use its CHANGELOG.md.\nThen go through my CLAUDE.md, skills, commands, hooks, settings and notes.\n- find every Claude Code command, setting, shortcut and flag I mention\n- check each one in the changelog, newest version first\n- the newest line wins, some things were removed and came back\n- give me a table: file and line, what I wrote, what changed, which version, what to use now\n- if the changelog doesn't say, write \"not found\", don't guess\n- don't edit anything yet",
+      "source": {
+        "url": "https://x.com/Nazik2053/status/2137481186683290041",
+        "author": "@Nazik2053",
+        "status": "verified"
+      }
     }
   ]
 }
