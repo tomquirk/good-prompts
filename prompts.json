@@ -1423,6 +1423,45 @@
         "author": "@cyrilXBT",
         "status": "verified"
       }
+    },
+    {
+      "id": "fix-docs-that-no-longer-match-code",
+      "title": "Fix every doc line that no longer matches the code",
+      "category": "Codebase audits and simplification",
+      "tags": [
+        "docs",
+        "documentation",
+        "drift"
+      ],
+      "use_when": "Your repo docs may have drifted from the code and you want an agent to read them and fix each line that no longer matches.",
+      "scope": "project",
+      "added_on": "2026-12-27",
+      "prompt": "Read every doc in the repo and fix each line that no longer matches the code.",
+      "source": {
+        "url": "https://x.com/viviancromwell/status/2136634784550093103",
+        "author": "@viviancromwell",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "upgrade-game-rendering-aaa",
+      "title": "Upgrade a game's rendering pipeline to AAA standards",
+      "category": "Design and experience",
+      "tags": [
+        "games",
+        "rendering",
+        "graphics",
+        "visual"
+      ],
+      "use_when": "A game you built with a coding agent looks cheap and you want it to upgrade lighting, materials, shadows and post-processing, then compare before and after screenshots.",
+      "scope": "project",
+      "added_on": "2026-12-27",
+      "prompt": "Upgrade the entire rendering pipeline to AAA standards. Implement HDRI-based image lighting, physically based materials with normal and roughness maps, realistic contact shadows, atmospheric depth, physically accurate reflections, cinematic tone mapping, subtle bloom, temporal anti-aliasing, velocity-based motion blur, and any other relevant post processing techniques.\nApply these consistently across every object in the scene. Preserve gameplay and optimise for real-time performance.\n\nTake screenshots from the same spot before and after, compare them, and keep going until the difference is obvious on a phone.",
+      "source": {
+        "url": "https://x.com/Voxyz_ai/status/2136258124826706415",
+        "author": "@Voxyz_ai",
+        "status": "verified"
+      }
     }
   ]
 }
