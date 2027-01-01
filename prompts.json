@@ -1423,6 +1423,27 @@
         "author": "@cyrilXBT",
         "status": "verified"
       }
+    },
+    {
+      "id": "polish-game-to-steam-quality",
+      "title": "Polish a game until it looks worth paying for on Steam",
+      "category": "Design and experience",
+      "tags": [
+        "games",
+        "visual",
+        "polish",
+        "playtest",
+        "review"
+      ],
+      "use_when": "A game built with a coding agent looks rough and you want it reviewed against real photos, playtested, and improved until it feels finished.",
+      "scope": "project",
+      "added_on": "2026-12-28",
+      "prompt": "Make this a game people would pay for on Steam. There's no rush, work for hours if it helps. I'm away, so don't wait for my answers, you're the director here.\n\nBefore you write code, look at photos of the real thing: the light, the colors, the sizes, the way it moves. Then make a rough version I can already play from start to finish.\n\nNow be hard on yourself. Take screenshots, zoom in and hold them next to the photos. Pick the one thing that looks the most fake, fix it and look again. Go through the frames one by one too and catch everything that flickers or moves in a weird way.\n\nI see small mistakes, even a fake tree or bad water far away. If a thing is still ugly after three tries, delete it and build it another way.\n\nThen add the small things that make a world feel alive. Something moves in the wind, wet things shine, a light is on in a window, every hit has a sound. Pick what fits this game.\n\nPlay it yourself. Press every key, crash into things, try to break it. It has to run smoothly and feel good.\n\nWhen it feels finished, that's only draft one. Start a fresh subagent, show it your screenshots and ask what a picky gamer would hate. Fix that list, then go over everything one more time.\n\nWork with fast previews and save time for one sharp final version. Check that one as well, then tell me honestly what still looks weak and what you couldn't test.",
+      "source": {
+        "url": "https://x.com/cryptowluha/status/2136819360966574233",
+        "author": "@cryptowluha",
+        "status": "verified"
+      }
     }
   ]
 }
