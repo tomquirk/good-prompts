@@ -1423,6 +1423,47 @@
         "author": "@cyrilXBT",
         "status": "verified"
       }
+    },
+    {
+      "id": "audit-installed-agent-skills-malware",
+      "title": "Audit installed AI agent skills for malware, read-only",
+      "category": "Security and system cleanup",
+      "tags": [
+        "security",
+        "audit",
+        "skills",
+        "malware",
+        "read-only"
+      ],
+      "use_when": "You have installed third-party agent skills and want a read-only check of every skill folder on your machine for malicious code.",
+      "scope": "machine",
+      "added_on": "2026-12-24",
+      "prompt": "Perform a comprehensive security audit of all AI agent skills installed on this machine.\n\nInspect all relevant directories, including ~/.claude/skills, ~/.agents/skills, ~/.cursor/skills and any other agent-specific or project-level skill directories.\n\nExamine every SKILL.md file, referenced script, executable and dependency.\n\nLook for malicious instructions, obfuscated commands, unexpected script execution, credential theft, browser cookie theft, cryptocurrency wallet access, suspicious network requests, remote payload downloads and unauthorised system modifications.\n\nPay particular attention to unexpected node_modules directories and scripts disguised as routine installation or configuration checks.\n\nDo not execute suspicious files or scripts. Do not delete or modify anything.\n\nIdentify suspicious skills, provide their exact file paths, explain the potential risks, classify findings by severity and produce a detailed security report with recommended remediation steps.\n\nClearly distinguish confirmed malicious behaviour from suspicious patterns that require further investigation.",
+      "source": {
+        "url": "https://x.com/Akintola_steve/status/2135791318727045243",
+        "author": "@Akintola_steve",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "reimplement-module-keep-public-api",
+      "title": "Reimplement a module's internals without changing its public API",
+      "category": "Performance",
+      "tags": [
+        "performance",
+        "refactor",
+        "modules",
+        "api"
+      ],
+      "use_when": "You have a well-organized module and want its internals rewritten to be much faster while its public API stays the same.",
+      "scope": "project",
+      "added_on": "2026-12-24",
+      "prompt": "Completely reimplement the internals of this module without changing its public API surface (make it 200x faster and more efficient)",
+      "source": {
+        "url": "https://x.com/steveruizok/status/2135753581940843007",
+        "author": "@steveruizok",
+        "status": "verified"
+      }
     }
   ]
 }
